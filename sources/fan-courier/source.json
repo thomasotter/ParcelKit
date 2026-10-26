@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Fan_Courier_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fan_Courier_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.fancourier.ro/wp-content/uploads/2023/03/logo.svg",
+      "page": "https://www.fancourier.ro/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q12727984",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.fancourier.ro/",
+    "colours": {
+      "theme": "#1D1D34",
+      "manifestTheme": "#1D1D34",
+      "manifestBackground": "#FFF"
+    },
+    "logo": "https://www.fancourier.ro/wp-content/uploads/2023/03/logo.svg",
+    "app": "https://www.fancourier.ro/wp-content/themes/fancourier/public/apple-touch-icon-1024x1024.png"
+  },
+  "bimi": null
+}

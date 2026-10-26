@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Croatian_Post_%28Hrvatska_po%C5%A1ta%29_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Croatian_Post_(Hrvatska_po%C5%A1ta)_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.posta.hr/img/logo-black.svg",
+      "page": "https://www.posta.hr/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.posta.hr/favicons/safari-pinned-tab.svg",
+      "page": "https://www.posta.hr/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q507289",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posta.hr/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#FFD400",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.posta.hr/img/logo-black.svg",
+    "app": "https://www.posta.hr/favicons/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

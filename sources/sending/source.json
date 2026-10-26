@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.sending.es/wp-content/uploads/2025/07/SENDING-BY-INPOST-LOGO-NORMAL-1.png",
+      "page": "https://www.sending.es/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sending.es/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.sending.es/wp-content/uploads/2025/07/cropped-Favicon-sending-192x192.png"
+  },
+  "bimi": null
+}

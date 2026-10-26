@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.atualcargas.com.br/",
+      "page": "https://www.atualcargas.com.br/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://atualcargas.com.br/wp-content/uploads/2023/01/icon.svg",
+      "page": "https://www.atualcargas.com.br/",
+      "rel": "shortcut icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.atualcargas.com.br/",
+    "colours": {},
+    "logo": "https://www.atualcargas.com.br/",
+    "app": "https://www.atualcargas.com.br/wp-content/uploads/2025/11/favicon-96x96-1.webp"
+  },
+  "bimi": null
+}

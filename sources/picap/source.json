@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.picap.app/icon.svg",
+      "page": "https://www.picap.app/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.picap.app/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.picap.app/icon.png"
+  },
+  "bimi": null
+}

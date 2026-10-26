@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://euentrego.com/wp-content/uploads/2023/10/logo-petz_rebranding-primary.svg",
+      "page": "https://euentrego.com/",
+      "license": "brand's own site"
+    },
+    "site-trace": {
+      "url": "https://euentrego.com/wp-content/uploads/2023/09/loho-eu-entrego-1.png",
+      "page": "https://euentrego.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://euentrego.com/",
+    "colours": {},
+    "logo": "https://euentrego.com/wp-content/uploads/2023/10/logo-petz_rebranding-primary.svg",
+    "app": "https://euentrego.com/wp-content/uploads/2023/10/cropped-loho-eu-entregowww-1-1-192x192.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 797.6 398.8">
+  <path fill="#1C9AD7" d="M324 99.7L99.7 398.8h149.6l149.5-199.4z"/>
+  <path fill="#1C9AD7" d="M124.6 199.4H0v199.4h99.7l93.5-124.6h-68.6z"/>
+  <linearGradient id="a" x1="41.9" x2="118.7" y1="135.8" y2="34.4" gradientTransform="matrix(1 0 0 -1 0 400)" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1c9ad7"/>
+    <stop offset=".2" stop-color="#1d95d4"/>
+    <stop offset=".4" stop-color="#2186cb"/>
+    <stop offset=".6" stop-color="#266cbc"/>
+    <stop offset=".9" stop-color="#2e4aa7"/>
+    <stop offset="1" stop-color="#339"/>
+  </linearGradient>
+  <path fill="url(#a)" d="M124.6 199.4H0v199.4h99.7l93.5-124.6h-68.6z"/>
+  <path fill="#1C9AD7" d="M249.3 0H99.7l149.6 199.4L324 99.7z"/>
+  <linearGradient id="b" x1="212" x2="286.5" y1="349.6" y2="251.1" gradientTransform="matrix(1 0 0 -1 0 400)" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1c9ad7"/>
+    <stop offset=".2" stop-color="#1d95d4"/>
+    <stop offset=".4" stop-color="#2186cb"/>
+    <stop offset=".6" stop-color="#266cbc"/>
+    <stop offset=".9" stop-color="#2e4aa7"/>
+    <stop offset="1" stop-color="#339"/>
+  </linearGradient>
+  <path fill="url(#b)" d="M249.3 0H99.7l149.6 199.4L324 99.7z"/>
+  <path fill="#1C9AD7" d="M124.6 200.2H0V0h99.7l93.5 124.6h-68.6z"/>
+  <linearGradient id="c" x1="41.6" x2="118.6" y1="878" y2="776.3" gradientTransform="translate(0 -743)" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1c9ad7"/>
+    <stop offset=".2" stop-color="#1d95d4"/>
+    <stop offset=".4" stop-color="#2186cb"/>
+    <stop offset=".6" stop-color="#266cbc"/>
+    <stop offset=".9" stop-color="#2e4aa7"/>
+    <stop offset="1" stop-color="#339"/>
+  </linearGradient>
+  <path fill="url(#c)" d="M124.6 200.2H0V0h99.7l93.5 124.6h-68.6z"/>
+  <path fill="#1C9AD7" d="M797.6 0H648.1L349 398.8h149.5zM648.1 398.8h149.5L648.1 199.4l-74.8 99.7z"/>
+  <linearGradient id="d" x1="-260" x2="-185.5" y1="1091.5" y2="993" gradientTransform="matrix(-1 0 0 1 425.4 -743)" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#009ee2"/>
+    <stop offset=".2" stop-color="#0399de"/>
+    <stop offset=".4" stop-color="#0a8ad4"/>
+    <stop offset=".6" stop-color="#1670c3"/>
+    <stop offset=".8" stop-color="#264eab"/>
+    <stop offset="1" stop-color="#339"/>
+  </linearGradient>
+  <path fill="url(#d)" d="M648.1 398.8h149.5L648.1 199.4l-74.8 99.7z"/>
+  <path fill="#1C9AD7" d="M498.5 0H349l149.5 199.4 74.8-99.7z"/>
+  <linearGradient id="e" x1="461.3" x2="535.7" y1="349.6" y2="251.1" gradientTransform="matrix(1 0 0 -1 0 400)" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1c9ad7"/>
+    <stop offset=".2" stop-color="#1d95d4"/>
+    <stop offset=".4" stop-color="#2186cb"/>
+    <stop offset=".6" stop-color="#266cbc"/>
+    <stop offset=".9" stop-color="#2e4aa7"/>
+    <stop offset="1" stop-color="#339"/>
+  </linearGradient>
+  <path fill="url(#e)" d="M498.5 0H349l149.5 199.4 74.8-99.7z"/>
+</svg>

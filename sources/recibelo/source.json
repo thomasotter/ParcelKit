@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.recibelo.cl/",
+      "page": "https://www.recibelo.cl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.recibelo.cl/",
+    "colours": {
+      "theme": "#663399",
+      "manifestTheme": "#663399",
+      "manifestBackground": "#663399"
+    },
+    "logo": null,
+    "app": "https://www.recibelo.cl/icons/icon-512x512.png?v=52869086c2ef14b1dfa3a8d1b84e62d1"
+  },
+  "bimi": null
+}

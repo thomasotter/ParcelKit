@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.dropoff.com/wp-content/uploads/2020/04/dropoff-logo.svg",
+      "page": "https://www.dropoff.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dropoff.com/",
+    "colours": {},
+    "logo": "https://www.dropoff.com/wp-content/uploads/2020/04/dropoff-logo.svg",
+    "app": "https://www.dropoff.com/wp-content/uploads/2020/04/favicon-196x196-1.png"
+  },
+  "bimi": null
+}

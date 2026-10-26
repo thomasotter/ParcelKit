@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Logo_4-72.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_4-72.svg",
+      "license": "CC BY-SA 4.0"
+    },
+    "site-logo": {
+      "url": "https://www.4-72.com.co/info/portal_472/media/bloque2.svg",
+      "page": "https://www.4-72.com.co/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q85800448",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.4-72.com.co/",
+    "colours": {},
+    "logo": "https://www.4-72.com.co/info/portal_472/media/bloque2.svg"
+  },
+  "bimi": null
+}

@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://venipak.com/wp-content/uploads/venipak-logo.svg",
+      "page": "https://venipak.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://venipak.com/",
+    "colours": {
+      "theme": "#9339F2"
+    },
+    "logo": "https://venipak.com/wp-content/uploads/venipak-logo.svg",
+    "app": "https://venipak.com/wp-content/uploads/venipak-fav-ico-1.png"
+  },
+  "bimi": null
+}

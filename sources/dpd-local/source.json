@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.dpdlocal.co.uk/asset_files/icon/safari-pinned-tab.svg",
+      "page": "https://www.dpdlocal.co.uk/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dpdlocal.co.uk/",
+    "colours": {
+      "theme": "#009ADF",
+      "pinned": "#009ADF",
+      "manifestTheme": "#009ADF"
+    },
+    "logo": null,
+    "app": "https://www.dpdlocal.co.uk/asset_files/icon/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

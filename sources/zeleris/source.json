@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.zeleris.com/wp-content/uploads/2023/12/LOGO-HORIZONTAL.svg",
+      "page": "https://www.zeleris.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zeleris.com/",
+    "colours": {},
+    "logo": "https://www.zeleris.com/wp-content/uploads/2023/12/LOGO-HORIZONTAL.svg",
+    "app": "https://www.zeleris.com/wp-content/uploads/2024/02/cropped-FAVICON-32X32-192x192.png"
+  },
+  "bimi": null
+}

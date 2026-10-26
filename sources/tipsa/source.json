@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Logotipo_TIPSA.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logotipo_TIPSA.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.tip-sa.com/themes/tipsa/logo.svg",
+      "page": "https://www.tip-sa.com/es",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q116948205",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.tip-sa.com/es",
+    "colours": {},
+    "logo": "https://www.tip-sa.com/themes/tipsa/logo.svg"
+  },
+  "bimi": null
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://smartenvios.com/wp-content/uploads/2023/01/536x156.png",
+      "page": "https://smartenvios.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://smartenvios.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://smartenvios.com/wp-content/uploads/2023/01/cropped-favicon-smartenvios-192x192.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

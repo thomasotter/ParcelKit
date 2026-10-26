@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.pocztex.pl/jowisz/themes/pocztex/pocztex.png",
+      "page": "https://www.pocztex.pl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.pocztex.pl/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

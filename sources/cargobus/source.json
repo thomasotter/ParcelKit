@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cargobus.ee/wp-content/uploads/2024/05/logo.svg",
+      "page": "https://www.cargobus.ee/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.cargobus.ee/",
+    "colours": {},
+    "logo": "https://cargobus.ee/wp-content/uploads/2024/05/logo.svg",
+    "app": "https://cargobus.ee/wp-content/uploads/2024/05/android-chrome-512x512-1-300x300.png"
+  },
+  "bimi": null
+}

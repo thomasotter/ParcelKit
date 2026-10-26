@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Logo_Packeta_s.r.o..png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Packeta_s.r.o..png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.packeta.com/",
+      "page": "https://www.packeta.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.packeta.com/favicon.svg",
+      "page": "https://www.packeta.com/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q67809905",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.packeta.com/",
+    "colours": {},
+    "logo": "https://www.packeta.com/"
+  },
+  "bimi": null
+}

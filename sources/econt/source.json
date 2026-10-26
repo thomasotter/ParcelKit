@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/EcontLogo1.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:EcontLogo1.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.econt.com/safari-pinned-tab.svg",
+      "page": "https://www.econt.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q12279603",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.econt.com/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#234182",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.econt.com/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

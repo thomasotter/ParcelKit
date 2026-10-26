@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/ServientregaCS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ServientregaCS.jpg",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-render": {
+      "url": "https://www.servientrega.com/wps/contenthandler/dav/fs-type1/themes/New-Theme-Servientrega/images/svg/logo-servientrega-blanco.svg",
+      "page": "https://www.servientrega.com/wps/portal",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q96094519",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.servientrega.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

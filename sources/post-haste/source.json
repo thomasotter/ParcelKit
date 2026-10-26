@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://posthaste.co.nz/",
+      "page": "https://posthaste.co.nz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://posthaste.co.nz/",
+    "colours": {},
+    "logo": null,
+    "app": "https://s49185.pcdn.co/wp-content/uploads/2026/01/cropped-favicon-300x300.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://pegaki.com.br/wp-content/uploads/2024/01/Logo-black.svg",
+      "page": "https://pegaki.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://pegaki.com.br/",
+    "colours": {},
+    "logo": "https://pegaki.com.br/wp-content/uploads/2024/01/Logo-black.svg",
+    "app": "https://pegaki.com.br/wp-content/uploads/2023/07/favicon-pegaki-4.png"
+  },
+  "bimi": null
+}

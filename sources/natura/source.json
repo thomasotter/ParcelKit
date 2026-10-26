@@ -5,11 +5,6 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Natura_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Natura_logo.svg",
       "license": "Public domain"
-    },
-    "site-logo": {
-      "url": "https://www.natura.com.br/",
-      "page": "https://www.natura.com.br/",
-      "license": "brand's own site"
     }
   },
   "wikidata": "Q3131210",
@@ -17,7 +12,7 @@
     "tried": "2026-10-26",
     "page": "https://www.natura.com.br/",
     "colours": {},
-    "logo": "https://www.natura.com.br/"
+    "logo": null
   },
   "bimi": null
 }

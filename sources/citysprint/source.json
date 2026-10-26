@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.citysprint.co.uk/",
+      "page": "https://www.citysprint.co.uk/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/962cfeda-7d59-47a1-b354-92f3d4b66221.svg",
+      "domain": "citysprint.co.uk",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.citysprint.co.uk/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#0194D3",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#0194D3"
+    },
+    "logo": "https://www.citysprint.co.uk/",
+    "app": "https://www.citysprint.co.uk/android-chrome-512x512.png"
+  },
+  "bimi": "https://vmc.digicert.com/962cfeda-7d59-47a1-b354-92f3d4b66221.svg"
+}

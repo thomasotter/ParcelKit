@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.kiwiexpress.co.nz/wp-content/uploads/Kiwi-Express-logo-142W.png",
+      "page": "https://www.kiwiexpress.co.nz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kiwiexpress.co.nz/",
+    "colours": {
+      "theme": "#35C2DE"
+    },
+    "logo": null,
+    "app": "https://www.kiwiexpress.co.nz/wp-content/uploads/Kiwi-Express-Favicon-60x60-1.png"
+  },
+  "bimi": null
+}

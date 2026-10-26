@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://unisend.lv/",
+      "page": "https://unisend.lv/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.unisend.lv/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.unisend.lv/apple-touch-icon.png"
+  },
+  "bimi": null
+}

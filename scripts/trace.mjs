@@ -32,9 +32,19 @@ export async function trace(png) {
     { numberofcolors: 6, colorquantcycles: 4, ltres: 0.5, qtres: 0.5, pathomit: 16, rightangleenhance: true, roundcoords: 1, viewbox: true, desc: false, strokewidth: 0, linefilter: true })
   // The tracer gives each colour the average opacity of its pixels: the transparent area and the
   // soft edges come out see-through. Drop what's mostly see-through, make the rest solid.
-  return svg
+  const solid = svg
     .replace(/<path[^>]*opacity="(0|0\.[0-4]\d*)"[^>]*\/>/g, '')
     .replace(/ opacity="[\d.]+"/g, '')
     .replace(/fill="rgb\((\d+),(\d+),(\d+)\)"/g, (_, r, g, b) => `fill="#${[r, g, b].map(v => (+v).toString(16).padStart(2, '0')).join('')}"`)
     .replace(/ stroke="[^"]*"| stroke-width="[^"]*"/g, '')
+  // Biggest shapes first, so a background never ends up on top of the letters: the tracer can
+  // leave out their holes in it, and then the order decides what shows.
+  const paths = [...solid.matchAll(/<path\b[^>]*\/>/g)].map(m => m[0])
+  const area = p => {
+    const n = (p.match(/\bd="([^"]*)"/)?.[1].match(/-?[\d.]+/g) ?? []).map(Number)
+    const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2 === 1)
+    return xs.length ? (Math.max(...xs) - Math.min(...xs)) * (Math.max(...ys) - Math.min(...ys)) : 0
+  }
+  paths.sort((a, b) => area(b) - area(a))
+  return solid.replace(/<path\b[^>]*\/>/g, '').replace(/<\/svg>\s*$/, paths.join('') + '</svg>')
 }

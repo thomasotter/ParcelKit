@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://assets-nowcouriers.ep-prod.freightways.co.nz/app/uploads/2020/10/NOW_primary_on_dark-1.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIATTZQSQPINTGKIHOV%2F20230110%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20230110T100207Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Signature=9a9356ea9db3bd6bf07929558123bf0de56564e617d5c2237857188fd699ad3f",
+      "page": "https://nowcouriers.co.nz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://nowcouriers.co.nz/",
+    "colours": {},
+    "logo": null,
+    "app": "https://assets-nowcouriers.ep-prod.freightways.co.nz/app/uploads/2020/12/cropped-android-chrome-512x512-1-5-192x192.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&#038;X-Amz-Algorithm=AWS4-HMAC-SHA256&#038;X-Amz-Credential=AKIATTZQSQPIMKCPAW7X%2F20261026%2Fap-southeast-2%2Fs3%2Faws4_request&#038;X-Amz-Date=20261026T185610Z&#038;X-Amz-SignedHeaders=host&#038;X-Amz-Expires=21600&#038;X-Amz-Signature=753d154355c6b891d6bb108000e7f7c0b0a07616ae97f09fb46f9a62ee349d1f"
+  },
+  "bimi": null
+}

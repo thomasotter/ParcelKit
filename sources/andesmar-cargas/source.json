@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.andesmarcargas.com/img/AndesmarCargas-andesmar-cargas-2.webp",
+      "page": "https://www.andesmarcargas.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.andesmarcargas.com/",
+    "colours": {
+      "theme": "#00519B"
+    },
+    "logo": null
+  },
+  "bimi": null
+}

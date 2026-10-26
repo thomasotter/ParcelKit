@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://lpexpress.lt/assets/fav-icon.svg",
+      "page": "https://lpexpress.lt/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://lpexpress.lt/",
+    "colours": {},
+    "logo": null,
+    "app": "https://lpexpress.lt/fav-icon-192x192.png"
+  },
+  "bimi": null
+}

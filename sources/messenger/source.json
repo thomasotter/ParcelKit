@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "messenger",
+      "title": "Messenger",
+      "hex": "0866FF",
+      "source": "https://about.meta.com/brand/resources/facebook/messenger-icon",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-render": {
+      "url": "https://messenger.cz/cs/assets/img/logo.svg",
+      "page": "https://messenger.cz/cs/home",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://messenger.cz/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

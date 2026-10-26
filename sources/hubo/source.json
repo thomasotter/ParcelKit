@@ -10,6 +10,13 @@
       "url": "https://www.hubo.nl/",
       "page": "https://www.hubo.nl/",
       "license": "brand's own site"
+    },
+    "manual": {
+      "url": "https://www.hubo.nl/",
+      "page": "https://www.hubo.nl/",
+      "license": "brand's own site",
+      "note": "the header logo as fetched on 2026-10-26",
+      "added": "2026-10-26"
     }
   },
   "wikidata": "Q3142153",

@@ -1,10 +1,9 @@
 {
   "fetched": "2026-10-26",
   "files": {
-    "site-logo": {
+    "site-render": {
       "url": "https://www.couriersplease.com.au/",
       "page": "https://www.couriersplease.com.au/",
-      "rendered": true,
       "license": "brand's own site"
     }
   },

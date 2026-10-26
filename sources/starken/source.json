@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://starken.cl/static/media/logo-q100.bac31f50de7b41338e6c.webp",
+      "page": "https://starken.cl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.starken.cl/",
+    "colours": {
+      "theme": "#000000",
+      "manifestTheme": "#000000",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.starken.cl/logo512.png"
+  },
+  "bimi": null
+}

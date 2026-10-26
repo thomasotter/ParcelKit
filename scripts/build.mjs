@@ -4,6 +4,11 @@
 import fs from 'node:fs/promises'
 import sharp from 'sharp'
 import { optimize } from 'svgo'
+import { trace } from './trace.mjs'
+
+// Tiles get rewritten under the same name while a brand falls back to another source, so sharp
+// mustn't serve an earlier version of a file from its cache.
+sharp.cache(false)
 
 const SIZE = 64              // tile is SIZE×SIZE, full bleed, square corners; platforms round it
 const AREA = 36              // a mark gets the visual area of an AREA×AREA square…
@@ -12,7 +17,9 @@ const LIGHT = 0.8            // tiles at or above this OKLCH lightness get a dar
 // Site logos last: the header logo is a fallback, mostly a wide wordmark, then the one from the
 // rendered page, then a PNG logo traced to an SVG.
 // BIMI right after a hand-picked SVG: it's the logo the brand itself publishes for mail apps.
-const ORDER = ['manual', 'bimi', 'simple-icons', 'site-icon', 'wikidata-small-logo', 'wikidata-icon', 'wikidata-logo', 'site-logo', 'site-render', 'site-trace']
+// The brand's own app icon, traced (app-trace), comes before what the site's header shows: it's
+// a square tile the brand made itself, where a header holds icons that are easily mistaken.
+const ORDER = ['manual', 'bimi', 'simple-icons', 'site-icon', 'wikidata-small-logo', 'wikidata-icon', 'wikidata-logo', 'app-trace', 'site-logo', 'site-render', 'site-trace']
 
 const brands = JSON.parse(await fs.readFile('brands.json', 'utf8'))
 const review = JSON.parse(await fs.readFile('review.json', 'utf8').catch(() => '{}'))
@@ -50,6 +57,8 @@ const markOn = bg => (lightness(bg) < LIGHT ? '#FFFFFF' : '#000000')
 // Wide-gamut colours (color(display-p3 …)) in styles are dropped for the hex fill next to them.
 function clean(svg) {
   svg = svg.replace(/\b(fill|stroke|stop-color)\s*:\s*color\([^)]*\)\s*;?/g, '')
+  // Illustrator wraps art in <switch> with a <foreignObject> for its own use: drop that part.
+  svg = svg.replace(/<foreignObject\b[\s\S]*?(?:\/>|<\/foreignObject>)/gi, '').replace(/<\/?switch\b[^>]*>/gi, '')
   return optimize(svg, {
     multipass: true,
     plugins: [{ name: 'preset-default', params: { overrides: { convertColors: { shortname: false, currentColor: false }, inlineStyles: { onlyMatchedOnce: false } } } },
@@ -58,6 +67,19 @@ function clean(svg) {
 }
 
 const KEEP_OFF_G = /^(xmlns(:\w+)?|viewBox|width|height|version|x|y|preserveAspectRatio|role|aria-[\w-]+|xml:space|enable-background|id|class)$/
+// The <svg> element at the start of markup, up to its own closing tag (nested ones counted),
+// or null when markup doesn't start with one. Favicon generators nest them several deep.
+function balancedSvg(markup) {
+  if (!/^<svg\b/.test(markup)) return null
+  let depth = 0
+  for (const t of markup.matchAll(/<svg\b[^>]*?(\/?)>|<\/svg>/g)) {
+    if (t[0].startsWith('</')) depth--
+    else if (!t[1]) depth++
+    if (depth === 0) return markup.slice(0, t.index + t[0].length)
+  }
+  return null
+}
+
 function parse(svg) {
   const m = svg.match(/<svg\b([^>]*)>([\s\S]*)<\/svg>\s*$/)
   if (!m) throw new Error('no <svg> root')
@@ -65,7 +87,7 @@ function parse(svg) {
   const vb = (attrs.viewBox ?? `0 0 ${parseFloat(attrs.width)} ${parseFloat(attrs.height)}`).split(/[\s,]+/).map(Number)
   const carry = Object.entries(attrs).filter(([k]) => !KEEP_OFF_G.test(k)).map(([k, v]) => `${k}="${v}"`).join(' ')
   // An <svg> that only wraps another <svg> (Belsimpel's favicon): use the inner one and its viewBox.
-  const nested = m[2].trim().match(/^<svg\b[^>]*>[\s\S]*?<\/svg>/)?.[0]
+  const nested = balancedSvg(m[2].trim())
   if (nested && !/<(path|rect|circle|ellipse|polygon|polyline|line|use|image|text)\b/.test(m[2].trim().slice(nested.length))) return parse(nested)
   return { vb, inner: m[2], carry }
 }
@@ -214,8 +236,11 @@ async function edgeColour(markup, vb) {
     b[0] += data[p * 4]; b[1] += data[p * 4 + 1]; b[2] += data[p * 4 + 2]; b[3]++
   }
   const top = [...buckets.values()].sort((a, b) => b[3] - a[3])[0]
-  if (!top || top[3] / ring.length < 0.5) return null
+  if (!top) return null
   const colour = top.slice(0, 3).map(v => v / top[3])
+  // Pixels close to it count too, so a soft gradient (DHL's yellow) is still one colour.
+  const near = ring.filter(p => data[p * 4 + 3] >= 240 && distance(data.subarray(p * 4, p * 4 + 3), colour) < 64).length
+  if (near / ring.length < 0.5) return null
   // The first ring from the outside that is mostly the edge colour: everything outside it is frame.
   // ponytail: ignores see-through rings, so rounded corners don't count as frame.
   let inset = 0
@@ -246,10 +271,15 @@ const bare = body => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SIZ
 
 await fs.rm('marks', { recursive: true, force: true })
 await fs.rm('mono', { recursive: true, force: true })
-await fs.mkdir('marks'); await fs.mkdir('mono')
+await fs.rm('symbols', { recursive: true, force: true })
+await fs.mkdir('marks'); await fs.mkdir('mono'); await fs.mkdir('symbols')
 
 const index = []
-for (const b of brands) {
+// Builds one brand's tile from the first source in order into out.marks (and out.mono) and
+// returns its entry for index.json.
+async function make(b, out = { marks: 'marks', mono: 'mono', order: ORDER }) {
+  let entry
+  try {
   const dir = `sources/${b.id}`
   const meta = JSON.parse(await fs.readFile(`${dir}/source.json`, 'utf8').catch(() => '{"files":{}}'))
   // Hand-set fields: brands.json for design decisions, review.json for fixes from the review page.
@@ -257,23 +287,26 @@ for (const b of brands) {
   // A site that sends you to another brand (CoolCat to Wehkamp, Formido to Praxis) or to a bot
   // wall says nothing about this one: its icons, logos, app icon and colours are left out.
   const landed = host(meta.site?.page ?? '')
-  const moved = landed && !b.domains.some(d => landed === d || landed.endsWith('.' + d)) ? landed : null
-  if (moved) b.skip = [...(b.skip ?? []), 'site-icon', 'site-logo', 'site-render', 'site-trace', 'app-icon']
+  // Landing on the parent brand's site (Parcel Pro on MyParcel's) is no move: it's the same house.
+  const home = [...b.domains, ...(brands.find(p => p.id === b.parent)?.domains ?? [])]
+  const moved = landed && !home.some(d => landed === d || landed.endsWith('.' + d)) ? landed : null
+  if (moved) b.skip = [...(b.skip ?? []), 'site-icon', 'site-logo', 'site-render', 'site-trace', 'app-icon', 'app-trace']
   const available = []
   // A bitmap wrapped in SVG can't be recoloured, so it doesn't count as a source.
   // skip: sources that belong to another brand, like StarTrack's site showing Australia Post.
-  for (const t of ORDER) if (!b.skip?.includes(t) && await exists(`${dir}/${t}.svg`) && !/<image\b/.test(await fs.readFile(`${dir}/${t}.svg`, 'utf8'))) available.push(t)
+  for (const t of out.order) if (!b.skip?.includes(t) && await exists(`${dir}/${t}.svg`) && !/<image\b/.test(await fs.readFile(`${dir}/${t}.svg`, 'utf8'))) available.push(t)
   const type = available.includes(b.use) ? b.use : available[0]
   const site = moved ? {} : { ...meta.site?.colours }
   // #5BBAD5 is the favicon generator's default pinned-tab colour, not the brand's.
   if (site.pinned === '#5BBAD5') delete site.pinned
   const hasApp = !b.skip?.includes('app-icon') && await exists(`${dir}/app-icon.png`)
   const app = hasApp ? await appColours(`${dir}/app-icon.png`) : null
-  const entry = { id: b.id, name: b.name, kind: b.kind, countries: b.countries, domains: b.domains,
+  // What apps need besides the tile: who it belongs to, how it mails, how to follow a parcel.
+  const about = Object.fromEntries(['aliases', 'group', 'parent', 'successor', 'mail', 'tracking', 'pickup'].filter(k => b[k] != null).map(k => [k, b[k]]))
+  entry = { id: b.id, name: b.name, kind: b.kind, countries: b.countries, domains: b.domains, ...about,
     mark: null, mono: null, source: null, available, brand: null, bg: null, fg: null, colours: null,
     appIcon: hasApp ? `${dir}/app-icon.png` : null, site: null, moved,
     checks: [], review: review[b.id] ?? null }
-  index.push(entry)
   // The brand colour, for apps that want to dress something in it: set by hand, else what the
   // site declares, else the first colourful one of the tile, the mark and the logo.
   const brandColour = (...more) => expand(b.brand ?? [site.pinned, site.theme, site.manifestTheme, ...more]
@@ -282,7 +315,7 @@ for (const b of brands) {
   if (!type) {
     entry.checks.push('missing')
     if (app || Object.values(site).some(Boolean)) entry.brand = brandColour(b.bg, app?.bg, app?.fg)
-    continue
+    return entry
   }
 
   const info = meta.files[type] ?? {}
@@ -290,10 +323,10 @@ for (const b of brands) {
   const raw = await fs.readFile(`${dir}/${type}.svg`, 'utf8')
   if (/<image\b/.test(raw)) entry.checks.push('raster')
   if (/<text\b/.test(raw)) entry.checks.push('text')
-  if (type === 'site-trace') entry.checks.push('traced')
+  if (type === 'site-trace' || type === 'app-trace') entry.checks.push('traced')
 
   let svg
-  try { svg = clean(raw) } catch (e) { entry.checks.push('broken'); continue }
+  try { svg = clean(raw) } catch (e) { entry.checks.push('broken'); return entry }
   let { vb, inner, carry } = parse(svg)
   // crop: use only this part [x, y, w, h] of the logo, e.g. the symbol next to a wordmark.
   if (b.crop) vb = b.crop
@@ -334,7 +367,10 @@ for (const b of brands) {
   // A logo colour the brand's app icon also shows, besides tile and mark, stays (Praxis' red).
   const accents = from !== 'app icon' ? [] : declared.filter(c => chroma(c) > 0.05 && !isCut(c) && contrast(c, bg) >= 1.5 && deltaE(c, fg) >= 0.08 &&
     app.palette.some(p => deltaE(p, c) < 0.08))
-  const kept = b.keep === 'all' ? 'all' : (b.keep ?? []).map(expand)
+  // A traced app icon with a background of its own is a whole tile already: drawn in its own
+  // colours. One without (a logo on transparent) is a mark like any other.
+  const ownTile = type === 'app-trace' && !b.keep && await edgeColour(`<g ${carry}>${inner}</g>`, vb)
+  const kept = b.keep === 'all' || ownTile ? 'all' : (b.keep ?? []).map(expand)
   let keep = kept === 'all' ? 'all' : [...kept, ...accents]
   const flat = (s, f, knock) => flatten(s, f, knock, isCut, keep)
   const clip = b.crop ? `<clipPath id="crop-${b.id}"><rect x="${vb[0]}" y="${vb[1]}" width="${vb[2]}" height="${vb[3]}"/></clipPath>` : ''
@@ -342,7 +378,7 @@ for (const b of brands) {
   const draw = (f, knock) => `${clip}<g fill="${keep === 'all' ? '#000000' : f}"${clip && ` clip-path="url(#crop-${b.id})"`}><g ${flat(carry, f, knock)}>${flat(art, f, knock)}</g></g>`
 
   const shape = await ink(draw('#000000', 'none'), vb)
-  if (!shape) { entry.checks.push('invisible'); continue }
+  if (!shape) { entry.checks.push('invisible'); return entry }
   const [, , w, h] = shape.box
   if (w / h > 2.5) entry.checks.push('wordmark')
   if (contrast(bg, fg) < 1.5) entry.checks.push('low-contrast')
@@ -377,9 +413,9 @@ for (const b of brands) {
       `<g transform="${fill(vb, bimiTile.bleed)}" clip-path="url(#bimi-${b.id})"><g fill="#000000"><g ${carry}>${inner}</g></g></g>`
     : block ? `${under}<g transform="${fill(shape.box, roundOwn ? 0.8 : single ? 1 : own?.bleed ?? 1)}">${draw(single ? bg : fg, single ? fg : bg)}</g>`
     : `<g transform="${at}">${draw(fg, bg)}</g>`
-  await fs.writeFile(`marks/${b.id}.svg`, tile(bg, body))
-  await fs.writeFile(`mono/${b.id}.svg`, bare(`<g transform="${at}">${draw('#000000', 'none')}</g>`))
-  Object.assign(entry, { mark: `marks/${b.id}.svg`, mono: `mono/${b.id}.svg`, bg, fg, brand: brandColour(bg, fg, logo),
+  await fs.writeFile(`${out.marks}/${b.id}.svg`, tile(bg, body))
+  if (out.mono) await fs.writeFile(`${out.mono}/${b.id}.svg`, bare(`<g transform="${at}">${draw('#000000', 'none')}</g>`))
+  Object.assign(entry, { mark: `${out.marks}/${b.id}.svg`, mono: out.mono && `${out.mono}/${b.id}.svg`, bg, fg, brand: brandColour(bg, fg, logo),
     colours: { from, shape: bimiTile ? 'bimi' : block ? 'block' : w / h > 2.5 ? 'wordmark' : w / h > 1.25 ? 'wide' : w / h < 0.8 ? 'tall' : 'square' } })
   if ((await fs.stat(entry.mark)).size > 30_000) entry.checks.push('heavy')
   // The tile's outer edge should be one colour; strips or corners in another one look like a frame.
@@ -392,6 +428,61 @@ for (const b of brands) {
     const match = [app.bg, app.fg].filter(Boolean).every(c => [bg, fg].some(o => deltaE(o, c) < 0.08))
     entry.site = { bg: app.bg, fg: app.fg, match }
     if (!match) entry.checks.push('site-differs')
+  }
+  } catch (e) {
+    // One broken file mustn't stop the build: that brand gets no tile and a check saying why.
+    console.warn(`${b.id}: ${e.message.split('\n')[0]}`)
+    if (entry) Object.assign(entry, { mark: null, mono: null }).checks.push('broken')
+  }
+  return entry
+}
+
+// A symbol for small sizes, where a wide wordmark turns to a thin line: the tile itself when it
+// isn't one, else the brand's own square mark from another source, last its traced app icon.
+const SYMBOL_ORDER = ['manual', 'bimi', 'site-icon', 'simple-icons', 'app-trace']
+// Whether a tile shows a mark at all: between 3% and 97% of it differs from the tile colour.
+// A trace that lost its thin white mark (Hans Anders' glasses) is one flat colour.
+async function shows(file, bg) {
+  const px = await sharp(file).resize(64, 64).removeAlpha().raw().toBuffer()
+  let ink = 0
+  for (let i = 0; i < px.length; i += 3) if (distance(px.subarray(i, i + 3), rgb(bg)) > 60) ink++
+  return ink / 4096 > 0.03 && ink / 4096 < 0.97
+}
+async function appTrace(b) {
+  const png = `sources/${b.id}/app-icon.png`, svg = `sources/${b.id}/app-trace.svg`
+  if (b.skip?.includes('app-icon') || !(await exists(png)) || await exists(svg)) return
+  const traced = await trace(await fs.readFile(png)).catch(() => null)
+  if (traced) await fs.writeFile(svg, traced)
+}
+
+for (const b of brands) {
+  await appTrace(b)
+  let entry = await make(b)
+  // A tile that shows nothing (white on white, a lost trace) falls back to the next source.
+  for (const t of entry?.available ?? []) {
+    if (!entry || !entry.mark || await shows(entry.mark, entry.bg)) break
+    if (t === entry.source?.type || (b.use && t !== b.use && entry.source?.type === b.use)) continue
+    const next = await make({ ...b, use: t })
+    if (next?.mark) { next.checks.push('fallback'); entry = next }
+  }
+  // Still nothing to see: no tile beats an empty one, so the brand shows its initials.
+  if (entry?.mark && !(await shows(entry.mark, entry.bg))) {
+    for (const f of [entry.mark, entry.mono]) if (f) await fs.rm(f, { force: true })
+    Object.assign(entry, { mark: null, mono: null }).checks.push('empty')
+  }
+  if (!entry) continue
+  index.push(entry)
+  if (entry.mark && entry.colours?.shape !== 'wordmark') {
+    await fs.copyFile(entry.mark, `symbols/${b.id}.svg`)
+    entry.symbol = `symbols/${b.id}.svg`
+    continue
+  }
+  for (const t of SYMBOL_ORDER) {
+    if (t === entry.source?.type || b.skip?.includes(t) || !(await exists(`sources/${b.id}/${t}.svg`))) continue
+    // The tuning (crop, kept colours, block) belongs to the main source; the colours stay.
+    const alt = await make({ ...b, use: t, crop: undefined, block: undefined, keep: t === 'app-trace' ? 'all' : undefined }, { marks: 'symbols', mono: null, order: [t] })
+    if (alt?.mark && alt.colours?.shape !== 'wordmark' && await shows(alt.mark, alt.bg)) { entry.symbol = alt.mark; entry.symbolSource = t; break }
+    await fs.rm(`symbols/${b.id}.svg`, { force: true })
   }
 }
 

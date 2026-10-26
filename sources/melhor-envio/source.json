@@ -1,0 +1,32 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://melhorenvio.com.br/nuxt-assets/images/logo/melhor-envio.svg",
+      "page": "https://melhorenvio.com.br/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://melhorenvio.com.br/nuxt-assets/images/favicons/safari-pinned-tab.svg",
+      "page": "https://melhorenvio.com.br/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://public.melhorenvio.com.br/bimi/logo-tiny-12-ps.svg",
+      "domain": "melhorenvio.com.br",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://melhorenvio.com.br/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#F3B331"
+    },
+    "logo": "https://melhorenvio.com.br/nuxt-assets/images/logo/melhor-envio.svg",
+    "app": "https://melhorenvio.com.br/nuxt-assets/images/favicons/apple-touch-icon.png"
+  },
+  "bimi": "https://public.melhorenvio.com.br/bimi/logo-tiny-12-ps.svg"
+}

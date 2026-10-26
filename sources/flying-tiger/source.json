@@ -5,11 +5,6 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Flying_Tiger_Copenhagen.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Flying_Tiger_Copenhagen.svg",
       "license": "Public domain"
-    },
-    "site-logo": {
-      "url": "https://flyingtiger.com/",
-      "page": "https://flyingtiger.com/",
-      "license": "brand's own site"
     }
   },
   "wikidata": "Q2786319",
@@ -17,7 +12,7 @@
     "tried": "2026-10-26",
     "page": "https://flyingtiger.com/",
     "colours": {},
-    "logo": "https://flyingtiger.com/"
+    "logo": null
   },
   "bimi": null
 }

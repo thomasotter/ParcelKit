@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo-99minutos.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo-99minutos.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/695ea0ff55e50a834d07fbe5/69b84c9aaadce960a750d255_Ceva.svg",
+      "page": "https://www.99minutos.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://brand.99minutos.com/99minutos_1602448709.svg",
+      "domain": "99minutos.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q48781965",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.99minutos.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/695ea0ff55e50a834d07fbe5/69b84c9aaadce960a750d255_Ceva.svg"
+  },
+  "bimi": "https://brand.99minutos.com/99minutos_1602448709.svg"
+}

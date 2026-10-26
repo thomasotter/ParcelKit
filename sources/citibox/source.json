@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://citibox.com/themes/citibox_theme/images/logo_tamano_optimo_120x56px.svg",
+      "page": "https://citibox.com/es",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://citibox.com/es",
+    "colours": {},
+    "logo": "https://citibox.com/themes/citibox_theme/images/logo_tamano_optimo_120x56px.svg"
+  },
+  "bimi": null
+}

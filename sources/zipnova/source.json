@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.zipnova.com/wp-content/uploads/2026/05/Zipnova.svg",
+      "page": "https://www.zipnova.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zipnova.com/",
+    "colours": {},
+    "logo": "https://www.zipnova.com/wp-content/uploads/2026/05/Zipnova.svg",
+    "app": "https://www.zipnova.com/wp-content/uploads/2026/05/favicon.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><style>#light-icon {
+      display: inline;
+    }
+    #dark-icon {
+      display: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #light-icon {
+        display: none;
+      }
+      #dark-icon {
+        display: inline;
+      }
+    }</style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(19.607843137254903,0,0,19.607843137254903,78.43137254901956,-5.684341886080802e-14)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="43" height="51"><svg xmlns="http://www.w3.org/2000/svg" width="43" height="51" fill="none" viewBox="0 0 43 51"><path fill="#94D600" class="avatar-bg" d="M21.498 0 0 12.75v25.5L21.498 51 43 38.25v-25.5L21.498 0Z"/><path fill="white" class="avatar-letter" d="m10.104 16.075 5.292 13.948a.291.291 0 0 0 .549-.003l5.276-14.456a.292.292 0 0 1 .552 0l5.18 14.469a.292.292 0 0 0 .549.01l5.631-13.978a.292.292 0 0 1 .272-.186h2.91c.21 0 .353.22.272.421l-9.22 22.544a.292.292 0 0 1-.55-.014l-5.044-14.28a.292.292 0 0 0-.552-.003l-5.26 14.297a.292.292 0 0 1-.55.006L6.647 16.3a.301.301 0 0 1 .275-.414h2.914c.123 0 .23.076.275.192"/></svg></svg></g></g></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(19.607843137254903,0,0,19.607843137254903,78.43137254901956,-5.684341886080802e-14)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="43" height="51"><svg xmlns="http://www.w3.org/2000/svg" width="43" height="51" fill="none" viewBox="0 0 43 51"><path fill="currentColor" class="avatar-bg" d="M21.498 0 0 12.75v25.5L21.498 51 43 38.25v-25.5L21.498 0Z"/><path fill="white" class="avatar-letter" d="m10.104 16.075 5.292 13.948a.291.291 0 0 0 .549-.003l5.276-14.456a.292.292 0 0 1 .552 0l5.18 14.469a.292.292 0 0 0 .549.01l5.631-13.978a.292.292 0 0 1 .272-.186h2.91c.21 0 .353.22.272.421l-9.22 22.544a.292.292 0 0 1-.55-.014l-5.044-14.28a.292.292 0 0 0-.552-.003l-5.26 14.297a.292.292 0 0 1-.55.006L6.647 16.3a.301.301 0 0 1 .275-.414h2.914c.123 0 .23.076.275.192"/></svg></svg></g></g></svg></g></svg>

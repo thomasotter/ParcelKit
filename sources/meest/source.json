@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Meest_Corporation_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Meest_Corporation_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://meest.com/assets/24ebf025/img/icon/logo.svg",
+      "page": "https://meest.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://meest.com/safari-pinned-tab.svg",
+      "page": "https://meest.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q25432124",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://meest.com/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://meest.com/assets/24ebf025/img/icon/logo.svg",
+    "app": "https://meest.com/android-chrome-192x192.png"
+  },
+  "bimi": null
+}

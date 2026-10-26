@@ -57,11 +57,14 @@ Tried in this order, and `use` picks another one:
 3. Simple Icons (one-colour symbols, CC0)
 4. The brand's site: an SVG favicon or pinned-tab icon
 5. Wikidata: small logo, icon, then logo
-6. The logo in the site's header (`site-logo`): an SVG image or inline SVG that carries the brand's name or says "logo", and isn't a social, search, cart, flag or payment icon. It comes late because it's mostly a wide wordmark and sometimes the wrong image.
-7. The logo on the rendered site (`site-render`): for a brand with no SVG at all, the fetch renders the site in a headless browser and takes the image, SVG or CSS background in the top 200px that links home or carries the name, with the colours the page's CSS gives it. Home is the root, a language root like `/nl` or `/nl/nl`, or the page itself.
-8. A traced PNG logo (`site-trace`): when that logo on the rendered site is only a PNG, it is traced to an SVG as a last resort. Flat logos come out well. The tile gets the `traced` check, so look at it, and replace it with a `manual.svg` when the brand has a real one.
+6. The brand's app icon, traced (`app-trace`): a square tile the brand made itself. With a background of its own it's drawn as it is; on transparent it's a mark like any other. It comes before the header logo, because a header also holds icons that are easily mistaken for the logo.
+7. The logo in the site's header (`site-logo`): an SVG image or inline SVG that carries the brand's name or says "logo", and isn't a social, search, cart, flag or payment icon. It comes late because it's mostly a wide wordmark and sometimes the wrong image. A square image without the brand's name in it is taken for an interface icon (a cart, a phone, a question mark, a menu) and skipped, and so are images whose names say they're one, in English, Dutch, German, French, Spanish and Portuguese.
+8. The logo on the rendered site (`site-render`): for a brand with no SVG at all, the fetch renders the site in a headless browser and takes the image, SVG or CSS background in the top 200px that links home or carries the name, with the colours the page's CSS gives it. Home is the root, a language root like `/nl` or `/nl/nl`, or the page itself.
+9. A traced PNG logo (`site-trace`): when that logo on the rendered site is only a PNG, it is traced to an SVG as a last resort. Flat logos come out well. The tile gets the `traced` check, so look at it, and replace it with a `manual.svg` when the brand has a real one.
 
 The site also gives the app icon (`app-icon.png`, used for colours only, never as the tile) and its declared colours (`source.json` → `site.colours`).
+
+A tile that shows nothing (under 3% of it differs from the tile colour, or over 97%) falls back to the next source. When no source shows anything, the brand gets no tile: initials beat an empty square.
 
 ## Setting a brand by hand
 
@@ -102,6 +105,8 @@ Shown on the review page:
 - `site-differs`: the tile's colours are not the ones on the app icon from the brand's site
 - `traced`: traced from a PNG logo, so check the shapes
 - `edge`: the tile's outer edge isn't one colour, so it shows strips or a frame
+- `fallback`: the first source showed nothing, so the tile comes from the next one
+- `empty`: no source showed anything, so the brand has no tile
 - `moved`: the brand's site sends you to another brand's site (CoolCat to Wehkamp) or a bot wall, so nothing from that site is used. The brand may be gone or renamed
 - `wordmark`: wider than 2.5:1, so small on a square tile
 - `low-contrast`: mark and tile under 1.5:1

@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Logo_Tiendanube_2025.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Tiendanube_2025.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.nuvemshop.com.br/",
+      "page": "https://www.nuvemshop.com.br/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://d2r9epyceweg5n.cloudfront.net/assets/blog_es/nuvemshop-vertical-nightblue(main).svg",
+      "domain": "nuvemshop.com.br",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q130337189",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.nuvemshop.com.br/",
+    "colours": {},
+    "logo": "https://www.nuvemshop.com.br/"
+  },
+  "bimi": "https://d2r9epyceweg5n.cloudfront.net/assets/blog_es/nuvemshop-vertical-nightblue(main).svg"
+}

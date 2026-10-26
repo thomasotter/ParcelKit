@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Po%C5%A1ta_Slovenije_logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Po%C5%A1ta_Slovenije_logo.jpg",
+      "license": "CC0",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.posta.si/Style%20Library/PostaSI/img/posta-logo.svg",
+      "page": "https://www.posta.si/zasebno",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q6522631",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posta.si/zasebno",
+    "colours": {},
+    "logo": "https://www.posta.si/Style%20Library/PostaSI/img/posta-logo.svg"
+  },
+  "bimi": null
+}

@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.whistl.co.uk/",
+      "page": "https://www.whistl.co.uk/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.whistl.co.uk/",
+    "colours": {
+      "theme": "#FD4F00",
+      "pinned": "#F70C36"
+    },
+    "logo": null,
+    "app": "https://www.whistl.co.uk/8815/5023/9174/smile-favicon_57x57.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

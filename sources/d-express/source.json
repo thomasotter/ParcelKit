@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.dexpress.rs/files/images/postani-kurir-bela.svg",
+      "page": "https://www.dexpress.rs/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dexpress.rs/",
+    "colours": {},
+    "logo": "https://www.dexpress.rs/files/images/postani-kurir-bela.svg"
+  },
+  "bimi": null
+}

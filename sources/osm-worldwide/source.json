@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.osmworldwide.com/wp-content/uploads/logo@2x-300x117.webp",
+      "page": "https://www.osmworldwide.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.osmworldwide.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.osmworldwide.com/wp-content/uploads/logo@2x.webp",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

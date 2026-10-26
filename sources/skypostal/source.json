@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/65b7a40df0b6bd112d4e6b1f/660fd4194dec140f700afab9_skypostal_logo.svg",
+      "page": "https://www.skypostal.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.skypostal.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/65b7a40df0b6bd112d4e6b1f/660fd4194dec140f700afab9_skypostal_logo.svg",
+    "app": "https://cdn.prod.website-files.com/65b7a40df0b6bd112d4e6b1f/65d2e68271047512b610e520_webflow.png"
+  },
+  "bimi": null
+}

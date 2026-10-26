@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.kronosexpress.com/wp-content/uploads/2019/02/cropped-kronos_express_logo_RGBweb.png",
+      "page": "https://www.kronosexpress.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kronosexpress.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.kronosexpress.com/wp-content/uploads/2019/02/cropped-kronosexpress_favicon-192x192.png"
+  },
+  "bimi": null
+}

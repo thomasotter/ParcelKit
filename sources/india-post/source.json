@@ -2,7 +2,7 @@
   "fetched": "2026-10-26",
   "files": {
     "site-logo": {
-      "url": "https://www.indiapost.gov.in/",
+      "url": "https://www.indiapost.gov.in/images/home/ashok-thumb-logo.svg",
       "page": "https://www.indiapost.gov.in/",
       "license": "brand's own site"
     }
@@ -11,7 +11,7 @@
     "tried": "2026-10-26",
     "page": "https://www.indiapost.gov.in/",
     "colours": {},
-    "logo": "https://www.indiapost.gov.in/"
+    "logo": "https://www.indiapost.gov.in/images/home/ashok-thumb-logo.svg"
   },
   "bimi": null
 }

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/6891dc3d6aafe2063f669663/6895ce72d9d7d99df1cd9709_Burd_Logo_1.svg",
+      "page": "https://burd.dk/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://burd.dk/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/6891dc3d6aafe2063f669663/6895ce72d9d7d99df1cd9709_Burd_Logo_1.svg",
+    "app": "https://cdn.prod.website-files.com/6891dc3d6aafe2063f669663/6899c2d141ff30c2a1a30ef3_webclip.png"
+  },
+  "bimi": null
+}

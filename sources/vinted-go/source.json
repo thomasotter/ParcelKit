@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.vintedgo.com/assets/home/how-to-ship-routes-by-vinted-go.svg",
+      "page": "https://www.vintedgo.com/nl?country=nl&region=europe",
+      "license": "brand's own site"
+    },
+    "site-render": {
+      "url": "https://www.vintedgo.com/assets/logo.svg",
+      "page": "https://www.vintedgo.com/nl?country=nl&region=europe",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vintedgo.com/nl?country=nl&region=europe",
+    "colours": {},
+    "logo": "https://www.vintedgo.com/assets/home/how-to-ship-routes-by-vinted-go.svg",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

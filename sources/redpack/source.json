@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.redpack.com.mx/wp-content/uploads/2021/07/logob.png",
+      "page": "https://www.redpack.com.mx/es/inicio/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.redpack.com.mx/es/inicio/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.redpack.com.mx/wp-content/uploads/2021/06/favicon.png"
+  },
+  "bimi": null
+}

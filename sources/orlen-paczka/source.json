@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Orlen_paczka_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Orlen_paczka_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.orlenpaczka.pl/wp-content/themes/orlenpaczka/img/logo.svg",
+      "page": "https://www.orlenpaczka.pl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.orlenpaczka.pl/wp-content/themes/orlenpaczka/img/logo.svg",
+      "page": "https://www.orlenpaczka.pl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.orlenpaczka.pl/wp-content/themes/orlenpaczka/img/logo.svg",
+      "domain": "orlenpaczka.pl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q110457879",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.orlenpaczka.pl/",
+    "colours": {},
+    "logo": "https://www.orlenpaczka.pl/wp-content/themes/orlenpaczka/img/logo.svg",
+    "app": "https://www.orlenpaczka.pl/wp-content/uploads/2021/09/cropped-logo-192x192.png"
+  },
+  "bimi": "https://www.orlenpaczka.pl/wp-content/themes/orlenpaczka/img/logo.svg"
+}

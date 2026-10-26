@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.borderexpress.com.au/wp-content/themes/border-express/assets/images/logo/logo-stacked.svg",
+      "page": "https://www.borderexpress.com.au/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.borderexpress.com.au/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://www.borderexpress.com.au/wp-content/themes/border-express/assets/images/logo/logo-stacked.svg",
+    "app": "https://www.borderexpress.com.au/wp-content/themes/border-express/assets/favicon/android-icon-192x192.png"
+  },
+  "bimi": null
+}

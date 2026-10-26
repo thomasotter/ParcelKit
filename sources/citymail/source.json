@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.citymail.se/wp-content/uploads/2026/02/logo-citymail.svg",
+      "page": "https://www.citymail.se/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.citymail.se/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.citymail.se/wp-content/uploads/2026/02/siteicon-citymail-300x300.png"
+  },
+  "bimi": null
+}

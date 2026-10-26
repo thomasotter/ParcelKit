@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://alfatransportes.com.br/media/imagensConfiguracaoWebsite/Logo_Alfa_RGB_Hz0Gy5S.svg",
+      "page": "https://alfatransportes.com.br/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://alfatransportes.com.br/media/imagensConfiguracaoWebsite/Favicon_WTNxpvB.svg",
+      "page": "https://alfatransportes.com.br/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://alfatransportes.com.br/",
+    "colours": {},
+    "logo": "https://alfatransportes.com.br/media/imagensConfiguracaoWebsite/Logo_Alfa_RGB_Hz0Gy5S.svg"
+  },
+  "bimi": null
+}

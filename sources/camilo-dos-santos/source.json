@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.camilodossantos.com.br/wp-content/uploads/2024/03/Logo-sem-40anos-sem-frase-v2.png",
+      "page": "https://www.camilodossantos.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.camilodossantos.com.br/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.camilodossantos.com.br/wp-content/uploads/2024/10/cropped-camilo-icone-192x192.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

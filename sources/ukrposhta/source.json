@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ukrposhta-ua-icon.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ukrposhta-ua-icon.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ukrposhta.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ukrposhta.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2470783",
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

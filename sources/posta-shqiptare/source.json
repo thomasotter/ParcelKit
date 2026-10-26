@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Posta_Shqiptare.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Posta_Shqiptare.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.postashqiptare.al/media/60dd9bbf9bd4d.svg",
+      "page": "https://www.postashqiptare.al/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1334419",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.postashqiptare.al/",
+    "colours": {},
+    "logo": "https://www.postashqiptare.al/media/60dd9bbf9bd4d.svg"
+  },
+  "bimi": null
+}

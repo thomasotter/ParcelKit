@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://celeritastransporte.com/",
+      "page": "https://celeritastransporte.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://celeritastransporte.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://celeritastransporte.com/wp-content/uploads/2024/08/cropped-celeritas-cuadro-logo-300x300.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

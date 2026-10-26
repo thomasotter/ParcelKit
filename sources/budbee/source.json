@@ -1,8 +1,8 @@
 {
   "fetched": "2026-10-26",
   "files": {
-    "site-logo": {
-      "url": "https://budbee.com/wp-content/uploads/2022/06/green-parcel.svg",
+    "site-trace": {
+      "url": "https://budbee.com/wp-content/uploads/2022/06/logo-green-11.png",
       "page": "https://budbee.com/",
       "license": "brand's own site"
     }
@@ -13,8 +13,9 @@
     "colours": {
       "theme": "#41CDA5"
     },
-    "logo": "https://budbee.com/wp-content/uploads/2022/06/green-parcel.svg",
-    "app": "https://budbee.com/wp-content/uploads/2022/10/cropped-budbeeavatargreen-1-192x192.png"
+    "logo": null,
+    "app": "https://budbee.com/wp-content/uploads/2022/10/cropped-budbeeavatargreen-1-192x192.png",
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }

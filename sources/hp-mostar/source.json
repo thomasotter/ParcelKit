@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Hrvatska_po%C5%A1ta_d.o.o..png",
+      "page": "https://commons.wikimedia.org/wiki/File:Hrvatska_po%C5%A1ta_d.o.o..png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q5307025",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.ba/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

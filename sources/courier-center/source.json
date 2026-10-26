@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://reroute.cleverpoint.gr/logo_header.svg",
+      "page": "https://www.courier.gr/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.courier.gr/",
+    "colours": {},
+    "logo": "https://reroute.cleverpoint.gr/logo_header.svg"
+  },
+  "bimi": null
+}

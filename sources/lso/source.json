@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/610bd2c21f6eaa53c3ceab9f/610bd2c21f6eaa3c85ceabdb_Vector.svg",
+      "page": "https://www.lso.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.lso.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/610bd2c21f6eaa53c3ceab9f/610bd2c21f6eaa3c85ceabdb_Vector.svg",
+    "app": "https://cdn.prod.website-files.com/610bd2c21f6eaa53c3ceab9f/611cb9181769a37f93e757d0_lso-icon-2.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.shippify.co/web/images/rebranding/Shippify_logo-fullcolor-rgb.svg",
+      "page": "https://www.shippify.co/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.shippify.co/",
+    "colours": {},
+    "logo": "https://cdn.shippify.co/web/images/rebranding/Shippify_logo-fullcolor-rgb.svg"
+  },
+  "bimi": null
+}

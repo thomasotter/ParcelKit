@@ -1,8 +1,8 @@
 {
   "fetched": "2026-10-26",
   "files": {
-    "site-logo": {
-      "url": "https://loods5.nl/",
+    "site-trace": {
+      "url": "https://webshopcdn.loods5.nl/cms-uploads/assets/cms-uploads/assets/LOODS_5_iconen_mobiel_06_2974d01668.png",
       "page": "https://loods5.nl/",
       "license": "brand's own site"
     }
@@ -15,8 +15,9 @@
       "manifestTheme": "#828474",
       "manifestBackground": "#F3F3F3"
     },
-    "logo": "https://loods5.nl/",
-    "app": "https://loods5.nl/app-icons/512.png"
+    "logo": null,
+    "app": "https://loods5.nl/app-icons/512.png",
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }

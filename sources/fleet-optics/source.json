@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://fleetopticsinc.com/wp-content/uploads/2025/04/FO_Logos_White_1-1536x363.png",
+      "page": "https://fleetopticsinc.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://fleetopticsinc.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://fleetopticsinc.com/wp-content/uploads/2023/02/cropped-pie-chart-192x192.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://bussgods.se/wp-content/uploads/2024/03/Bussgods.svg",
+      "page": "https://bussgods.se/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://bussgods.se/",
+    "colours": {},
+    "logo": "https://bussgods.se/wp-content/uploads/2024/03/Bussgods.svg",
+    "app": "https://bussgods.se/wp-content/uploads/2026/01/cropped-bussgods-favicon-192x192.png"
+  },
+  "bimi": null
+}

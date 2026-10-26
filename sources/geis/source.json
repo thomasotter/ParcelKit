@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.geis-group.cz/img/butt-language-arrow.svg",
+      "page": "https://www.geis-group.cz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.geis-group.cz/",
+    "colours": {
+      "manifestBackground": "#FFF"
+    },
+    "logo": null,
+    "app": "https://www.geis-group.cz/favicon192x192.png"
+  },
+  "bimi": null
+}

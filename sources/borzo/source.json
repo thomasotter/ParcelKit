@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://borzodelivery.com/img/global/big-logo.svg",
+      "page": "https://borzodelivery.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://borzodelivery.com/",
+    "colours": {
+      "theme": "#0048FF",
+      "manifestTheme": "#0048FF",
+      "manifestBackground": "#0048FF"
+    },
+    "logo": "https://borzodelivery.com/img/global/big-logo.svg",
+    "app": "https://borzodelivery.com/img/favicon/global.png"
+  },
+  "bimi": null
+}

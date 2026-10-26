@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.airmee.com/en/",
+      "page": "https://www.airmee.com/en/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.airmee.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.airmee.com/assets/favicon/favicon-196x196.png"
+  },
+  "bimi": null
+}

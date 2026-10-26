@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://sameday.hu/app/themes/samedaytwo/public/images/logo/logo-sameday-square.svg",
+      "page": "https://sameday.hu/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://sameday.hu/",
+    "colours": {
+      "theme": "#FFF"
+    },
+    "logo": "https://sameday.hu/app/themes/samedaytwo/public/images/logo/logo-sameday-square.svg",
+    "app": "https://sameday.hu/app/themes/samedaytwo/public/images/favicon/android-icon-192x192.png"
+  },
+  "bimi": null
+}

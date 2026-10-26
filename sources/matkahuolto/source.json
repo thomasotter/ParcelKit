@@ -1,0 +1,34 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Matkahuollon_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Matkahuollon_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.matkahuolto.fi/",
+      "page": "https://www.matkahuolto.fi/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.matkahuolto.fi/favicon.svg?v=70ae47b1635fca3d52bb986c69bb76c9",
+      "page": "https://www.matkahuolto.fi/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q2740294",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.matkahuolto.fi/",
+    "colours": {
+      "theme": "#001E60",
+      "manifestTheme": "#001E60",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.matkahuolto.fi/",
+    "app": "https://www.matkahuolto.fi/icons/icon-512x512.png?v=70ae47b1635fca3d52bb986c69bb76c9"
+  },
+  "bimi": null
+}

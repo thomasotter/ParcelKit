@@ -1,17 +1,12 @@
 {
   "fetched": "2026-10-26",
-  "files": {
-    "site-logo": {
-      "url": "https://www.royalmail.com/sites/royalmail.com/files/2025-08/footerrmg.svg",
-      "page": "https://www.royalmail.com/",
-      "license": "brand's own site"
-    }
-  },
+  "files": {},
   "site": {
     "tried": "2026-10-26",
     "page": "https://www.royalmail.com/",
     "colours": {},
-    "logo": "https://www.royalmail.com/sites/royalmail.com/files/2025-08/footerrmg.svg"
+    "logo": null,
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }

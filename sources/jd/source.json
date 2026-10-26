@@ -1,12 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
+  "files": {
+    "site-trace": {
+      "url": "https://img12.360buyimg.com/img/jfs/t1/109080/21/58367/14698/675171baFb8b7a6d2/22ad515c81c73261.png",
+      "page": "https://global.jd.com/",
+      "license": "brand's own site"
+    }
+  },
   "site": {
     "tried": "2026-10-26",
     "page": "https://global.jd.com/",
     "colours": {},
-    "logo": null,
-    "rendered": "2026-10-26"
+    "logo": null
   },
   "bimi": null
 }

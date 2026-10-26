@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://fastdrop.mt/wp-content/uploads/2024/03/FastDrop_logo.png",
+      "page": "https://fastdrop.mt/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://fastdrop.mt/",
+    "colours": {},
+    "logo": null,
+    "app": "https://fastdrop.mt/wp-content/uploads/2024/03/cropped-Favicon-192x192.png"
+  },
+  "bimi": null
+}

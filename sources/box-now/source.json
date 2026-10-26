@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.boxnow.gr/BoxNow.Theme/img/boxnow-logo.svg",
+      "page": "https://www.boxnow.gr/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.boxnow.gr/BoxNow.Theme/img/favicons/safari-pinned-tab.svg",
+      "page": "https://www.boxnow.gr/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.boxnow.gr/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#44D62C",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.boxnow.gr/BoxNow.Theme/img/boxnow-logo.svg",
+    "app": "https://www.boxnow.gr/BoxNow.Theme/img/favicons/apple-touch-icon.png"
+  },
+  "bimi": null
+}

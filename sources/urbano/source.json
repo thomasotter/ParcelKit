@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.urbano.com.ar/images/urbn.svg",
+      "page": "https://www.urbano.com.ar/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.urbano.com.ar/",
+    "colours": {
+      "theme": "#DC0814"
+    },
+    "logo": "https://www.urbano.com.ar/images/urbn.svg",
+    "app": "https://www.urbano.com.ar/images/logo.png"
+  },
+  "bimi": null
+}

@@ -190,9 +190,26 @@ async function site(b) {
 // The logo in the site's header: an <img> of an SVG, or an inline <svg>, that says "logo" or the
 // brand's name, itself or in the link or element right around it. Pages that only build their
 // header with JavaScript have none to find.
-const NOT_LOGO = /insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|whatsapp|social|search|zoek|cart|winkelwagen|basket|bag|menu|flag|country|account|user|usp|close|arrow|chevron|payment|ideal|klarna|paypal|thuiswinkel|trustpilot|kiyoh|award|keurmerk|app-?store|google-?play|magazine|blog|wish|favou?rite|favoriet|heart|verlanglijst|mail|newsletter|nieuwsbrief|envelope|contact|phone|chat|help|klantenservice/i
+// Words that mark an interface icon rather than a logo, in English and the languages of the
+// sites in the kit: carts, accounts, search, help, contact, maps, media, alerts, menus.
+const UI_ICON = 'search|zoek|busca|pesquis|suche|recherche|cart|winkelwagen|carrinho|carrito|warenkorb|panier|basket|bag|bolsa|' +
+  'menu|hamburger|burger|toggle|close|arrow|chevron|caret|external|account|user|person|profile|avatar|login|log-?in|logout|sign-?in|' +
+  'inloggen|entrar|anmelden|flag|country|language|lang-|globe|location|marker|map-|maps|locator|store-?finder|pin-|' +
+  'phone|tel-|call|whatsapp|chat|mail|envelope|newsletter|nieuwsbrief|contact|help|faq|question|support|headset|klantenservice|' +
+  'play|video|camera|eye|view|alert|warning|notice|info-|cookie|truck|delivery-icon|factory|calendar|clock|wish|favou?rite|favoriet|heart|verlanglijst'
+const NOT_LOGO = new RegExp(`insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|social|usp|payment|ideal|klarna|paypal|thuiswinkel|trustpilot|kiyoh|capterra|award|keurmerk|rating|review|app-?store|google-?play|magazine|blog|${UI_ICON}`, 'i')
+// Header logos are wide (a wordmark); a square image that doesn't carry the brand's name is an
+// interface icon: a cart, a phone, a question mark, a menu. Square logos come from BIMI, the
+// favicon or the app icon instead.
+function squareIcon(svg) {
+  const vb = svg.match(/<svg\b[^>]*\bviewBox=["']\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)/i)
+  const wh = svg.match(/<svg\b[^>]*\bwidth=["']([\d.]+)[^"']*["'][^>]*\bheight=["']([\d.]+)/i)
+  const [w, h] = (vb ?? wh ?? []).slice(1).map(Number)
+  return w > 0 && h > 0 && w / h > 0.75 && w / h < 1.33
+}
+
 // Never a logo, even when it links home: other companies' marks.
-const OTHER_MARK = /insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|whatsapp|paypal|klarna|ideal|thuiswinkel|trustpilot|kiyoh|app-?store|google-?play/i
+const OTHER_MARK = /insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|whatsapp|paypal|klarna|ideal|thuiswinkel|trustpilot|kiyoh|capterra|app-?store|google-?play|hamburger|burger|toggle|menu-?(icon|button|toggle)/i
 async function siteLogo(html, page, b) {
   const name = new RegExp(b.name.replace(/[^\p{L}\p{N}]+/gu, '.?'), 'iu')
   const said = s => NOT_LOGO.test(s) ? 0 : (/logo/i.test(s) ? 1 : 0) + (name.test(s) ? 2 : 0)
@@ -223,6 +240,7 @@ async function siteLogo(html, page, b) {
   found.sort((x, y) => y.score - x.score || x.at - y.at)
   for (const f of found.slice(0, 3)) {
     const svg = f.svg ?? await fetch(f.url, { headers: BROWSER, signal: AbortSignal.timeout(10000) }).then(r => r.ok ? r.text() : '').catch(() => '')
+    if (squareIcon(svg) && f.score < 2) continue
     if (/<svg\b/i.test(svg) && svg.length < 200_000) return { url: f.url ?? page, svg: f.svg ? svg.replace(/^<svg\b(?![^>]*xmlns=)/i, '<svg xmlns="http://www.w3.org/2000/svg"') : svg }
   }
   return null
@@ -379,7 +397,10 @@ async function rendered(browser, b) {
       })
       const name = new RegExp(b.name.replace(/[^\p{L}\p{N}]+/gu, '.?'), 'iu')
       // A home link in the menu bar is usually the logo, so only other companies' marks rule it out.
-      const scored = found.map(f => ({ ...f, score: (f.home ? OTHER_MARK : NOT_LOGO).test(f.about) ? 0 : (f.home ? 3 : 0) + (name.test(f.about) ? 2 : 0) + (/logo/i.test(f.about) ? 1 : 0) }))
+      // A small square image without the brand's name is an interface icon (a cart, a phone, an
+      // eye) even inside the home link; logos are wider or bigger.
+      const icon = f => f.w / f.h > 0.75 && f.w / f.h < 1.33
+      const scored = found.map(f => ({ ...f, score: (f.home ? OTHER_MARK : NOT_LOGO).test(f.about) || (icon(f) && !name.test(f.about)) ? 0 : (f.home ? 3 : 0) + (name.test(f.about) ? 2 : 0) + (/logo/i.test(f.about) ? 1 : 0) }))
         .filter(f => f.score).sort((x, y) => y.score - x.score || x.top - y.top || x.left - y.left)
       let raster = null
       for (const f of scored.slice(0, 3)) {

@@ -1,0 +1,32 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Rhenus-logistics.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rhenus-logistics.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.rhenus.group/_assets/92de7c66e8c1a14d5aad03a12efc2a38/Icons/favicon.svg",
+      "page": "https://www.rhenus.group/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://assets.easydmarc.com/fcaa44de99/bimi-rhenus-com-665a36dd.svg",
+      "domain": "rhenus.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q699628",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rhenus.group/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.rhenus.group/_assets/92de7c66e8c1a14d5aad03a12efc2a38/Icons/favicons/favicon_192x192.png"
+  },
+  "bimi": "https://assets.easydmarc.com/fcaa44de99/bimi-rhenus-com-665a36dd.svg"
+}

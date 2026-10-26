@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.ecoscooting.com/logo.png",
+      "page": "https://www.ecoscooting.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ecoscooting.com/",
+    "colours": {
+      "theme": "#000000",
+      "manifestTheme": "#000000",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.ecoscooting.com/web-app-manifest-512x512.png"
+  },
+  "bimi": null
+}

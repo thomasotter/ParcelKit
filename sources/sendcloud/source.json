@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.sendcloud.com/",
+      "page": "https://www.sendcloud.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.eu/2f35662a-7d82-4011-88d5-04d322e95010.svg",
+      "domain": "sendcloud.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sendcloud.com/",
+    "colours": {},
+    "logo": "https://www.sendcloud.com/",
+    "app": "https://framerusercontent.com/images/prlm5ywcyJBE7DyF4DgXNRNXtg.png"
+  },
+  "bimi": "https://vmc.digicert.eu/2f35662a-7d82-4011-88d5-04d322e95010.svg"
+}

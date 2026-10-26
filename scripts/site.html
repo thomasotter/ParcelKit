@@ -1,0 +1,220 @@
+<title>Parcelkit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a sorting table for parcels. A sticky filter bar, a dense grid of tiles, and a side
+   sheet that reads like a shipping label: fields, codes and colours you can copy. */
+:root {
+  --bg: #f3f4f6; --surface: #ffffff; --ink: #14171c; --dim: #5d6470; --line: #dde0e5;
+  --accent: #1559c9; --accent-ink: #ffffff; --soft: #e9ebef; --ok: #17804a;
+  --display: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --tile: 64px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0e1013; --surface: #171a1f; --ink: #eceef2; --dim: #9aa1ad; --line: #2a2f37; --accent: #6ea2ff; --accent-ink: #0b1220; --soft: #1f242b; --ok: #4cc583; color-scheme: dark }
+}
+:root[data-theme="dark"] { --bg: #0e1013; --surface: #171a1f; --ink: #eceef2; --dim: #9aa1ad; --line: #2a2f37; --accent: #6ea2ff; --accent-ink: #0b1220; --soft: #1f242b; --ok: #4cc583; color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); -webkit-font-smoothing: antialiased }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+button, input, select { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line) }
+.bar { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; padding-block: 14px }
+h1 { font: 700 20px/1 var(--display); letter-spacing: -0.01em; margin: 0 8px 0 0 }
+h1 small { font: 500 12px var(--mono); color: var(--dim); margin-left: 6px; letter-spacing: 0 }
+.field { height: 34px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface) }
+#q { width: min(240px, 100%) }
+.seg { display: inline-flex; padding: 2px; border-radius: 9px; background: var(--soft) }
+.seg button { border: 0; background: none; height: 30px; padding: 0 11px; border-radius: 7px; color: var(--dim); cursor: pointer }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .12) }
+#count { margin-left: auto; color: var(--dim); font: 500 12px var(--mono); font-variant-numeric: tabular-nums }
+
+main { padding-block: 20px 56px }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px }
+.tile { display: grid; justify-items: center; gap: 8px; padding: 12px 4px 10px; border: 0; border-radius: 12px; background: none; cursor: pointer; min-width: 0 }
+.tile:hover { background: var(--surface) }
+.tile img, .tile .none { width: var(--tile); height: var(--tile); border-radius: 22%; display: block; box-shadow: 0 0 0 1px rgb(127 127 127 / .14) }
+.tile .none { display: grid; place-items: center; color: var(--dim); font: 600 18px var(--display); background: var(--soft); box-shadow: none; border: 1px dashed var(--line) }
+.tile span { font-size: 12px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.empty { color: var(--dim); padding: 40px 0 }
+
+section.use { margin-top: 48px; display: grid; gap: 16px; max-width: 980px }
+h2 { font: 650 18px/1.2 var(--display); margin: 0; text-wrap: balance }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 8px; min-width: 0 }
+.card h3 { margin: 0; font: 600 13px var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--dim) }
+pre { margin: 0; overflow-x: auto; font: 12.5px/1.55 var(--mono); background: var(--soft); border-radius: 8px; padding: 10px 12px }
+.note { color: var(--dim); font-size: 13px; max-width: 70ch }
+
+dialog { border: 0; padding: 0; margin: 0 0 0 auto; height: 100%; max-height: 100%; width: min(480px, 100%); background: var(--surface); color: var(--ink); box-shadow: -12px 0 40px rgb(0 0 0 / .18) }
+dialog::backdrop { background: rgb(10 12 16 / .38) }
+.sheet { padding: calc(20px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) 20px; display: grid; gap: 20px }
+.head { display: flex; gap: 12px; align-items: start }
+.head h2 { font-size: 24px; flex: 1 }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px }
+.chip { font: 500 11px var(--mono); padding: 2px 7px; border-radius: 99px; background: var(--soft); color: var(--dim) }
+.x { width: 32px; height: 32px; border-radius: 99px; border: 0; background: var(--soft); cursor: pointer; font-size: 15px }
+.stage { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+.stage div { display: flex; gap: 12px; align-items: end; justify-content: center; padding: 18px 8px; border-radius: 12px }
+.stage .light { background: #eef0f3 } .stage .dark { background: #050608 }
+.stage img { display: block; border-radius: 22% }
+.stage img.mono { border-radius: 0 }
+.stage .dark img.mono { filter: invert(1) }
+.swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px }
+.swatch { display: grid; gap: 4px; border: 1px solid var(--line); border-radius: 10px; padding: 8px; background: none; cursor: pointer; text-align: left }
+.swatch i { height: 36px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgb(127 127 127 / .2) }
+.swatch b { font: 600 11px var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--dim) }
+.swatch code { font: 500 12px var(--mono) }
+dl { display: grid; grid-template-columns: 112px 1fr; gap: 8px 12px; margin: 0; font-size: 14px }
+dt { color: var(--dim); font: 600 11px/1.9 var(--display); text-transform: uppercase; letter-spacing: .06em }
+dd { margin: 0; min-width: 0; overflow-wrap: anywhere }
+dd code { font: 12.5px var(--mono); background: var(--soft); padding: 1px 5px; border-radius: 4px }
+dd a, .link { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; background: none; border: 0; padding: 0 }
+.row { display: flex; flex-wrap: wrap; gap: 8px }
+.btn { height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); cursor: pointer }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink) }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 99px; font-size: 13px; z-index: 20 }
+@media (max-width: 560px) { #count { width: 100%; margin-left: 0 } .stage { grid-template-columns: 1fr } dl { grid-template-columns: 1fr } dt { line-height: 1.2 } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } }
+</style>
+
+<header><div class="wrap bar">
+  <h1>Parcelkit <small id="ver"></small></h1>
+  <input id="q" class="field" type="search" placeholder="Search name, domain or group" aria-label="Search">
+  <div class="seg" role="group" aria-label="Kind" id="kind">
+    <button data-v="" aria-pressed="true">All</button><button data-v="carrier" aria-pressed="false">Carriers</button><button data-v="shop" aria-pressed="false">Shops</button><button data-v="platform" aria-pressed="false">Platforms</button>
+  </div>
+  <select id="country" class="field" aria-label="Country"><option value="">All countries</option></select>
+  <div class="seg" role="group" aria-label="Show" id="variant">
+    <button data-v="mark" aria-pressed="true">Tile</button><button data-v="symbol" aria-pressed="false">Symbol</button><button data-v="mono" aria-pressed="false">Mono</button>
+  </div>
+  <span id="count"></span>
+</div></header>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <section class="use" aria-labelledby="use-h">
+    <h2 id="use-h">Use it in an app</h2>
+    <p class="note">The same data and tiles ship for the web, iOS and Android: recognise who sent a mail, find tracking numbers in it, link to the carrier's tracking page, and show the tile, the symbol for small sizes, or the mono mark to tint.</p>
+    <div class="cols">
+      <div class="card"><h3>Web</h3><pre>npm install github:thomasotter/parcelkit
+
+import { fromEmail, findTracking, trackingUrl, file } from 'parcelkit'
+const brand = fromEmail('PostNL &lt;noreply@mail.postnl.nl&gt;')
+const [hit] = findTracking(mailText)
+trackingUrl(hit.brand, hit.code, { postcode })
+file(brand, 'symbol') // 'symbols/postnl.svg'</pre></div>
+      <div class="card"><h3>iOS and macOS</h3><pre>// Swift Package: github.com/thomasotter/parcelkit
+import ParcelKit
+let brand = ParcelKit.brand(forEmail: sender)
+let hits = ParcelKit.trackingNumbers(in: body)
+ParcelKit.trackingURL(for: hits[0].brand, code: hits[0].code)
+Image(uiImage: brand?.image(.symbol) ?? UIImage())</pre></div>
+      <div class="card"><h3>Android</h3><pre>// Gradle module: android/ in the repo
+val brand = ParcelKit.brandForEmail(context, sender)
+val hits = ParcelKit.trackingNumbers(context, body)
+ParcelKit.trackingUrl(hits[0].first, hits[0].second)
+ParcelKit.drawable(context, brand!!, "symbol")</pre></div>
+    </div>
+    <p class="note">Logos are trademarks of their owners. Use a tile only to point at that carrier or shop, and keep this kit inside Spoke.</p>
+  </section>
+</main>
+
+<dialog id="sheet" aria-labelledby="sheet-name"></dialog>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const DATA = /*DATA*/null
+const regions = new Intl.DisplayNames(['en'], { type: 'region' })
+const place = c => c === 'world' ? 'Worldwide' : (regions.of(c) ?? c)
+const $ = s => document.querySelector(s)
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
+const url = svg => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg)
+const initials = n => n.replace(/[^\p{L}\p{N} ]/gu, '').split(' ').filter(Boolean).map(w => w[0]).join('').slice(0, 2).toUpperCase()
+const byId = new Map(DATA.brands.map(b => [b.id, b]))
+let kind = '', variant = 'mark'
+
+$('#ver').textContent = 'v' + DATA.version + ' · ' + DATA.built
+const countries = [...new Set(DATA.brands.flatMap(b => b.countries))].sort((a, b) => (a === 'world') - (b === 'world') || place(a).localeCompare(place(b)))
+$('#country').innerHTML += countries.map(c => '<option value="' + c + '">' + esc(place(c)) + '</option>').join('')
+
+const art = (b, v) => v === 'symbol' ? (b.symbol ?? b.mark) : b[v]
+function list() {
+  const q = $('#q').value.trim().toLowerCase(), c = $('#country').value
+  return DATA.brands.filter(b =>
+    (!q || [b.name, b.id, b.group, ...(b.aliases ?? []), ...b.domains].some(s => s && s.toLowerCase().includes(q))) &&
+    (!kind || b.kind.includes(kind)) &&
+    (!c || b.countries.includes(c) || (c !== 'world' && b.countries.includes('world'))))
+    .sort((a, b) => !art(a, variant) - !art(b, variant))
+}
+function render() {
+  const l = list(), withArt = l.filter(b => art(b, variant)).length
+  $('#grid').innerHTML = l.length ? l.map(b => '<button class="tile" data-id="' + b.id + '">' +
+    (art(b, variant) ? '<img src="' + url(art(b, variant)) + '" alt="" width="64" height="64" loading="lazy"' + (variant === 'mono' ? ' style="border-radius:0;box-shadow:none"' : '') + '>' : '<span class="none" aria-hidden="true">' + esc(initials(b.name)) + '</span>') +
+    '<span>' + esc(b.name) + '</span></button>').join('') : '<p class="empty">No brands match. Clear the search or pick another country.</p>'
+  $('#count').textContent = l.length + ' brands · ' + (l.length - withArt) + ' without a ' + ({ mark: 'tile', symbol: 'symbol', mono: 'mono mark' })[variant]
+}
+
+function toast(t) { const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 1600) }
+async function copy(text, what) {
+  try { await navigator.clipboard.writeText(text); toast(what + ' copied') }
+  catch { const ta = document.createElement('textarea'); ta.value = text; document.body.append(ta); ta.select(); toast('Select and copy the text'); setTimeout(() => ta.remove(), 4000) }
+}
+
+function sheet(id) {
+  const b = byId.get(id); if (!b) return
+  const stage = cls => '<div class="' + cls + '">' + [['mark', 64], ['mark', 32], ['symbol', 32], ['mono', 32]].filter(([v]) => art(b, v))
+    .map(([v, s]) => '<img class="' + v + '" src="' + url(art(b, v)) + '" width="' + s + '" height="' + s + '" alt="' + v + '">').join('') + '</div>'
+  const c = b.colors
+  const sw = c ? '<div class="swatches">' + [['Brand', c.brand], ['Tile', c.tile], ['Mark', c.mark]].filter(x => x[1])
+    .map(([k, v]) => '<button class="swatch" data-copy="' + v + '" data-what="' + k + ' colour"><i style="background:' + v + '"></i><b>' + k + '</b><code>' + v + '</code></button>').join('') + '</div>' : ''
+  const link = id => byId.has(id) ? '<button class="link" data-open="' + id + '">' + esc(byId.get(id).name) + '</button>' : esc(id)
+  const t = b.tracking
+  const rows = [
+    ['Countries', b.countries.map(place).join(', ')],
+    ['Group', esc(b.group)],
+    ['Part of', b.parent && link(b.parent)],
+    ['Brands in it', DATA.brands.filter(x => x.parent === b.id).map(x => link(x.id)).join(', ')],
+    ['Became', esc(b.successor)],
+    ['Also called', esc(b.aliases?.join(', '))],
+    ['Websites', b.domains.map(d => '<code>' + esc(d) + '</code>').join(' ')],
+    ['Mails from', b.mail?.map(d => '<code>' + esc(d) + '</code>').join(' ')],
+    ['Tracking', t?.patterns?.map(p => '<code>' + esc(p.example) + '</code>' + (p.weak ? ' <span class="chip">only with name</span>' : '')).join(' ')],
+    ['Tracking page', t?.url && '<code>' + esc(t.url) + '</code>'],
+    ['Pickup points', b.pickup && (esc(b.pickup.name) + (b.pickup.finder ? ' · <a href="' + esc(b.pickup.finder) + '" target="_blank" rel="noreferrer">Find one</a>' : ''))],
+  ].filter(r => r[1])
+  $('#sheet').innerHTML = '<div class="sheet">' +
+    '<div class="head"><div><h2 id="sheet-name">' + esc(b.name) + '</h2><div class="chips">' + b.kind.map(k => '<span class="chip">' + k + '</span>').join('') + '<span class="chip">' + esc(b.id) + '</span></div></div><button class="x" aria-label="Close">✕</button></div>' +
+    (b.mark ? '<div class="stage">' + stage('light') + stage('dark') + '</div>' : '<p class="note">No tile yet. It needs an SVG from the brand.</p>') + sw +
+    '<dl>' + rows.map(([k, v]) => '<dt>' + k + '</dt><dd>' + v + '</dd>').join('') + '</dl>' +
+    '<div class="row">' + ['mark', 'symbol', 'mono'].filter(v => art(b, v)).map((v, i) => '<button class="btn' + (i ? '' : ' primary') + '" data-copy-svg="' + v + '">Copy ' + ({ mark: 'tile', symbol: 'symbol', mono: 'mono' })[v] + ' SVG</button>').join('') +
+    '<button class="btn" data-copy="' + b.id + '" data-what="Id">Copy id</button></div></div>'
+  $('#sheet').dataset.id = id
+  if (!$('#sheet').open) $('#sheet').showModal()
+  $('#sheet').scrollTop = 0
+}
+
+$('#grid').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) sheet(t.dataset.id) })
+$('#sheet').addEventListener('click', e => {
+  if (e.target === $('#sheet') || e.target.closest('.x')) return $('#sheet').close()
+  const o = e.target.closest('[data-open]'); if (o) return sheet(o.dataset.open)
+  const c = e.target.closest('[data-copy]'); if (c) return copy(c.dataset.copy, c.dataset.what)
+  const s = e.target.closest('[data-copy-svg]'); if (s) return copy(art(byId.get($('#sheet').dataset.id), s.dataset.copySvg), 'SVG')
+})
+for (const [el, set] of [['#kind', v => kind = v], ['#variant', v => variant = v]]) $(el).addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return
+  set(b.dataset.v); $(el).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); render()
+})
+$('#q').addEventListener('input', render)
+$('#country').addEventListener('input', render)
+render()
+if (location.hash && byId.has(location.hash.slice(1))) sheet(location.hash.slice(1))
+</script>

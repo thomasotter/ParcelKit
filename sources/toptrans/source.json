@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.toptrans.cz/_nuxt/logo.e9ca4bc8.svg",
+      "page": "https://www.toptrans.cz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.toptrans.cz/",
+    "colours": {},
+    "logo": "https://www.toptrans.cz/_nuxt/logo.e9ca4bc8.svg"
+  },
+  "bimi": null
+}

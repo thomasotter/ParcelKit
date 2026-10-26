@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.alliedexpress.com.au/wp-content/uploads/2025/12/allied_logo-high-res.png",
+      "page": "https://www.alliedexpress.com.au/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.alliedexpress.com.au/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.alliedexpress.com.au/wp-content/uploads/2022/09/cropped-allied-express-favicon-192x192.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://zedify.co.uk/wp-content/themes/alula/img/underline.svg",
+      "page": "https://zedify.co.uk/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://zedify.co.uk/wp-content/uploads/Favicon.svg",
+      "page": "https://zedify.co.uk/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://zedify.co.uk/",
+    "colours": {},
+    "logo": "https://zedify.co.uk/wp-content/themes/alula/img/underline.svg"
+  },
+  "bimi": null
+}

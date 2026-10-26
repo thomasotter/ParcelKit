@@ -5,11 +5,6 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tommy_hilfig_vectorlogo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Tommy_hilfig_vectorlogo.svg",
       "license": "Public domain"
-    },
-    "site-logo": {
-      "url": "https://nl.tommy.com/",
-      "page": "https://nl.tommy.com/",
-      "license": "brand's own site"
     }
   },
   "wikidata": "Q634881",
@@ -21,7 +16,7 @@
       "manifestTheme": "#00174F",
       "manifestBackground": "#FFF"
     },
-    "logo": "https://nl.tommy.com/",
+    "logo": null,
     "app": "https://nl.tommy.com/prod/live/th/shared-assets/active/icons/th/TH_512x512.png"
   },
   "bimi": null

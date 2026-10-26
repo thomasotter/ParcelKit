@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.post.lu/newpostlu/babel-theme/assets/images/logo-post.svg",
+      "page": "https://www.post.lu/fr/particuliers",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.lu/fr/particuliers",
+    "colours": {},
+    "logo": "https://cdn.post.lu/newpostlu/babel-theme/assets/images/logo-post.svg"
+  },
+  "bimi": null
+}
