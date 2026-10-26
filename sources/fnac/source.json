@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fnac_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Fnac_Logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/cf06d019-1aaa-40c9-82f7-300b25cbba45.svg",
+      "domain": "fnac.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q676585",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/cf06d019-1aaa-40c9-82f7-300b25cbba45.svg"
 }

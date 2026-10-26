@@ -6,8 +6,25 @@
       "page": "https://commons.wikimedia.org/wiki/File:Chewy_Pet_Food_Logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.chewy.com/",
+      "page": "https://www.chewy.com/",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/00e51a92-eac6-49dd-a5d6-1222233fa3f5.svg",
+      "domain": "chewy.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q28130158",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/00e51a92-eac6-49dd-a5d6-1222233fa3f5.svg"
 }

@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:COS_Logo.png",
       "license": "CC BY-SA 4.0",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/1b285593-8800-4600-aad0-efb57a154cf8.svg",
+      "domain": "cos.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q60772401",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/1b285593-8800-4600-aad0-efb57a154cf8.svg"
 }

@@ -1,5 +1,23 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "bimi": {
+      "url": "https://vmc.digicert.com/15a2dbe3-9921-4315-9925-4d38289f3739.svg",
+      "domain": "relaiscolis.com",
+      "license": "brand's own (BIMI)"
+    },
+    "site-trace": {
+      "url": "https://www.relaiscolis.com/assets/front/img/logo.png",
+      "page": "https://www.relaiscolis.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.relaiscolis.com/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/15a2dbe3-9921-4315-9925-4d38289f3739.svg"
 }

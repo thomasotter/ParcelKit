@@ -1,5 +1,23 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/home.page",
+      "page": "https://www.canadapost-postescanada.ca/cpc/en/home.page",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.entrust.net/canadapost.ca/logo.svg",
+      "domain": "canadapost.ca",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi.entrust.net/canadapost.ca/logo.svg"
 }

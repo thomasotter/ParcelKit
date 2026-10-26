@@ -5,8 +5,27 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Coolblue_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Coolblue_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.coolblue.nl/",
+      "page": "https://www.coolblue.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.eu.dmarcmanager.app/eu-rhqk4jcm/default/logo.svg",
+      "domain": "coolblue.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q4992516",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.coolblue.nl/",
+    "colours": {
+      "theme": "#0090E3"
+    },
+    "logo": "https://www.coolblue.nl/",
+    "app": "https://assets.coolblue.nl/images/favicons/apple-touch-icon.version1.png"
+  },
+  "bimi": "https://bimi.eu.dmarcmanager.app/eu-rhqk4jcm/default/logo.svg"
 }

@@ -6,8 +6,24 @@
       "page": "https://commons.wikimedia.org/wiki/File:Logo_SEUR_y_DPDgroup.png",
       "license": "CC BY-SA 4.0",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.seur.com/images/svg/logo-miseur.svg",
+      "page": "https://www.seur.com/es/index.html",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.seur.com/bimi/seur_bimi.svg",
+      "domain": "seur.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q9076554",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.seur.com/es/index.html",
+    "colours": {},
+    "logo": "https://www.seur.com/images/svg/logo-miseur.svg"
+  },
+  "bimi": "https://www.seur.com/bimi/seur_bimi.svg"
 }

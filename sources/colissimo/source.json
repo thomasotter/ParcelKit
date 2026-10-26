@@ -1,5 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/root/h7f/hb5/10645031190558/logo_colissimo-horizontal/logo-colissimo-horizontal.svg",
+      "page": "https://www.laposte.fr/colissimo",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.laposte.fr/colissimo",
+    "colours": {},
+    "logo": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/root/h7f/hb5/10645031190558/logo_colissimo-horizontal/logo-colissimo-horizontal.svg"
+  },
+  "bimi": null
 }

@@ -10,8 +10,21 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Casas_Bahia_logo_2020.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Casas_Bahia_logo_2020.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://imgs.casasbahia.com.br/images/CasasBahia/brand/logo.svg",
+      "page": "https://www.casasbahia.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q5048048",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.casasbahia.com.br/",
+    "colours": {
+      "theme": "#0033C6"
+    },
+    "logo": "https://imgs.casasbahia.com.br/images/CasasBahia/brand/logo.svg"
+  },
+  "bimi": null
 }

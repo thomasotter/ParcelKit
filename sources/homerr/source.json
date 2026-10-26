@@ -1,5 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-trace": {
+      "url": "https://vintedgo.com/homerr/assets/images/logo.png",
+      "page": "https://vintedgo.com/homerr",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://vintedgo.com/homerr",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

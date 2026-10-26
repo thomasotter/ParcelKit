@@ -11,8 +11,20 @@
       "page": "https://www.c-and-a.com/nl/nl/shop?showCountrySelector=true",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.cea.com.br/",
+      "page": "https://www.cea.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q701338",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.cea.com.br/",
+    "colours": {},
+    "logo": "https://www.cea.com.br/",
+    "app": "https://www.cea.com.br/arquivos/cea-2025-favicon-96x96.png"
+  },
+  "bimi": null
 }

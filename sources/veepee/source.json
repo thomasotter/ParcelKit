@@ -7,7 +7,28 @@
       "hex": "EC008C",
       "source": "https://www.veepee.fr",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-logo": {
+      "url": "https://static.vente-privee.com/vp5/_web/site/vp/_common/logos/veepee-white.svg",
+      "page": "https://www.veepee.fr/gr/home/default",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://static.vente-privee.com/vp5/_web/site/vp/_common/logos/vente-_privee_com_sa_1433976178.svg",
+      "domain": "veepee.fr",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.veepee.fr/gr/home/default",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#EC008C",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://static.vente-privee.com/vp5/_web/site/vp/_common/logos/veepee-white.svg",
+    "app": "https://www.veepee.fr/gr/icons/veepee/android-chrome-512x512.png"
+  },
+  "bimi": "https://static.vente-privee.com/vp5/_web/site/vp/_common/logos/vente-_privee_com_sa_1433976178.svg"
 }

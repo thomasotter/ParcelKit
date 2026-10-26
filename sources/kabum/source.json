@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Logotipo_da_KaBuM%21.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logotipo_da_KaBuM!.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://static.kabum.com.br/conteudo/icons/logo.svg",
+      "page": "https://www.kabum.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q55361070",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kabum.com.br/",
+    "colours": {},
+    "logo": "https://static.kabum.com.br/conteudo/icons/logo.svg"
+  },
+  "bimi": null
 }

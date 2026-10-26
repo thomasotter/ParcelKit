@@ -12,8 +12,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/DPD_logo_%282015%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:DPD_logo_(2015).svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.dpd.com/wp-content/themes/DPD_NoLogin/images/DPD_logo_redgrad_rgb_responsive.svg",
+      "page": "https://www.dpd.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/08524aad-ca9b-449b-bfa5-a864eaebd19f.svg",
+      "domain": "dpd.co.uk",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q541030",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dpd.com/",
+    "colours": {},
+    "logo": "https://www.dpd.com/wp-content/themes/DPD_NoLogin/images/DPD_logo_redgrad_rgb_responsive.svg",
+    "app": "https://www.dpd.com/apple-touch-icon.png"
+  },
+  "bimi": "https://vmc.digicert.com/08524aad-ca9b-449b-bfa5-a864eaebd19f.svg"
 }

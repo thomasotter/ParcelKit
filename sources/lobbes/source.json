@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://images.lobbes.nl/images/layout/svg/lobbes.svg",
+      "page": "https://www.lobbes.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

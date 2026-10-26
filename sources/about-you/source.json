@@ -11,8 +11,23 @@
       "page": "https://www.aboutyou.nl/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://cdn.aboutyou.de/assets/fb3876918455d99a1cc391084ad5530b.svg",
+      "domain": "aboutyou.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q51844714",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.aboutyou.nl/",
+    "colours": {
+      "manifestTheme": "#E6E6E7",
+      "manifestBackground": "#E6E6E7"
+    },
+    "logo": null,
+    "app": "https://www.aboutyou.nl/icon-512.png"
+  },
+  "bimi": "https://cdn.aboutyou.de/assets/fb3876918455d99a1cc391084ad5530b.svg"
 }

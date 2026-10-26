@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Zara_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Zara_Logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/465e1d3e-24f0-4328-98ee-c27a4e9b4ddc.svg",
+      "domain": "zara.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q147662",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zara.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/465e1d3e-24f0-4328-98ee-c27a4e9b4ddc.svg"
 }

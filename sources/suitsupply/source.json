@@ -2,11 +2,30 @@
   "fetched": "2026-10-26",
   "files": {
     "site-icon": {
-      "url": "https://cdn.shopify.com/oxygen-v2/53570/135172/276997/4854459/assets/favicon-light-C_RV13To.svg",
+      "url": "https://cdn.shopify.com/oxygen-v2/53570/135172/276997/4856334/assets/favicon-light-C_RV13To.svg",
       "page": "https://suitsupply.com/en-nl/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://suitsupply.com/en-nl/",
+      "page": "https://suitsupply.com/en-nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/917fb976-3eda-4098-a5c3-1095a4b7ce8a.svg",
+      "domain": "suitsupply.com",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://suitsupply.com/en-nl/",
+    "colours": {
+      "theme": "#FFF"
+    },
+    "logo": "https://suitsupply.com/en-nl/",
+    "app": "https://cdn.shopify.com/oxygen-v2/53570/135172/276997/4856334/assets/android-chrome-256x256-5YNJ4rg-.png"
+  },
+  "bimi": "https://vmc.digicert.com/917fb976-3eda-4098-a5c3-1095a4b7ce8a.svg"
 }

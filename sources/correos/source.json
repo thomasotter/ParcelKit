@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Correos_2019.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_Correos_2019.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.correos.es/content/dam/correos/imagenes/ilustraciones/big/login.svg",
+      "page": "https://www.correos.es/es/es/particulares",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q776605",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.correos.es/es/es/particulares",
+    "colours": {},
+    "logo": "https://www.correos.es/content/dam/correos/imagenes/ilustraciones/big/login.svg"
+  },
+  "bimi": null
 }

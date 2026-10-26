@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/PLUS_supermarket_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:PLUS_supermarket_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q1978981",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.plus.nl/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

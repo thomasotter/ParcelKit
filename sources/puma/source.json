@@ -15,5 +15,12 @@
     }
   },
   "wikidata": "Q157064",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://eu.puma.com/nl/nl",
+    "colours": {},
+    "logo": null,
+    "app": "https://eu.puma.com/assets/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

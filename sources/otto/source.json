@@ -21,5 +21,16 @@
     }
   },
   "wikidata": "Q466688",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.otto.de/",
+    "colours": {
+      "theme": "#F0F0F0",
+      "manifestTheme": "#D4021D",
+      "manifestBackground": "#D4021D"
+    },
+    "logo": null,
+    "app": "https://www.otto.de/static-proxy/assets-static/global-favicons/android-icon-512x512.png"
+  },
+  "bimi": null
 }

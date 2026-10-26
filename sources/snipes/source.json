@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Snipes_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snipes_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q42306166",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.snipes.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.snipes.com/assets/concepts/SNI/icons/apple-touch-icon-180x180.png"
+  },
+  "bimi": null
+}

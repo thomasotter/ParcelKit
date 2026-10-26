@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lowes_Companies_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Lowes_Companies_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.lowes.com/",
+      "page": "https://www.lowes.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://amplify.valimail.com/bimi/lowes/ICgsVp1d_OI-lf_llc_1547822039.svg",
+      "domain": "lowes.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1373493",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.lowes.com/",
+    "colours": {},
+    "logo": "https://www.lowes.com/"
+  },
+  "bimi": "https://amplify.valimail.com/bimi/lowes/ICgsVp1d_OI-lf_llc_1547822039.svg"
 }

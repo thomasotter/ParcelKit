@@ -15,5 +15,11 @@
     }
   },
   "wikidata": "Q316004",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rossmann.de/de/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

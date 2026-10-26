@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://crisp.nl/asset/44gJIIeoSIq8GvG0",
+      "page": "https://crisp.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://crisp.nl/.well-known/bimi-icon.svg",
+      "domain": "crisp.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://crisp.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://crisp.nl/asset/iCVvaoObj8cSakRg",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://crisp.nl/.well-known/bimi-icon.svg"
+}

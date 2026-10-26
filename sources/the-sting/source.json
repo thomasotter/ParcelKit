@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.thesting.com/nl-nl/home",
+      "page": "https://www.thesting.com/nl-nl/home",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.thesting.com/nl-nl/home",
+    "colours": {
+      "theme": "#231F20",
+      "manifestTheme": "#231F20",
+      "manifestBackground": "#231F20"
+    },
+    "logo": "https://www.thesting.com/nl-nl/home",
+    "app": "https://www.thesting.com/on/demandware.static/Sites-TheSting-Site/-/default/dwcba2e5f1/assets/favicons/thesting/apple-touch-icon-1024x1024.png"
+  },
+  "bimi": null
+}

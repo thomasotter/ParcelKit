@@ -1,5 +1,13 @@
 {
   "fetched": "2026-10-26",
   "files": {},
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.woolworths.com.au/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.woolworths.com.au/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

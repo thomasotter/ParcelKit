@@ -9,5 +9,13 @@
     }
   },
   "wikidata": "Q3402847",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.costco.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.costco.com/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

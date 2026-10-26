@@ -6,7 +6,22 @@
       "page": "https://intelcom.ca/fr/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://intelcom.ca/fr/",
+      "page": "https://intelcom.ca/fr/",
+      "license": "brand's own site"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://intelcom.ca/fr/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#000000"
+    },
+    "logo": "https://intelcom.ca/fr/",
+    "app": "https://intelcom.ca/apple-touch-icon.png"
+  },
+  "bimi": null
 }

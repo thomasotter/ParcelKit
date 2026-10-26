@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Prenatal_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Prenatal_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.prenatal.nl/static/version1792995545/frontend/Valantic/base/default/images/logo.svg",
+      "page": "https://www.prenatal.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q105961413",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.prenatal.nl/",
+    "colours": {},
+    "logo": "https://www.prenatal.nl/static/version1792995545/frontend/Valantic/base/default/images/logo.svg"
+  },
+  "bimi": null
+}

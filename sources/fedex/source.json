@@ -15,5 +15,11 @@
     }
   },
   "wikidata": "Q459477",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.fedex.com/global/choose-location.html",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/TNT_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:TNT_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.tnt.com/dam/campaign/iccampaign/logo-ipfs-2-01.svg",
+      "page": "https://www.tnt.com/express/nl_nl/site/home.html",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1105744",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.tnt.com/express/nl_nl/site/home.html",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5"
+    },
+    "logo": "https://www.tnt.com/dam/campaign/iccampaign/logo-ipfs-2-01.svg"
+  },
+  "bimi": null
 }

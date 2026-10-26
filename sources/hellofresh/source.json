@@ -7,7 +7,25 @@
       "hex": "99CC33",
       "source": "https://www.hellofreshgroup.com/en/newsroom/press-material/brand",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-logo": {
+      "url": "https://www.hellofresh.com/",
+      "page": "https://www.hellofresh.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/ddf8c197-9f00-4218-a200-97d3f48bca4f.svg",
+      "domain": "hellofresh.com",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hellofresh.com/",
+    "colours": {
+      "theme": "#FAF8F3"
+    },
+    "logo": "https://www.hellofresh.com/"
+  },
+  "bimi": "https://vmc.digicert.com/ddf8c197-9f00-4218-a200-97d3f48bca4f.svg"
 }

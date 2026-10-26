@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:PcComponentes.png",
       "license": "CC BY-SA 1.0",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/e7a96ff2-407d-4e7a-a02f-1930cf1207f8.svg",
+      "domain": "pccomponentes.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q77720596",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/e7a96ff2-407d-4e7a-a02f-1930cf1207f8.svg"
 }

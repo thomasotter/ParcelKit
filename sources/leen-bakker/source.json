@@ -12,8 +12,25 @@
       "page": "https://www.leenbakker.nl/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://static.leenbakker.nl/leenbakker-logo.svg",
+      "page": "https://www.leenbakker.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3333662",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.leenbakker.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://static.leenbakker.nl/leenbakker-logo.svg",
+    "app": "https://www.leenbakker.nl/images/favicons/android-chrome-256x256.png"
+  },
+  "bimi": null
 }

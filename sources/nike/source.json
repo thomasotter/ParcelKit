@@ -17,8 +17,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.nike.com/nl/",
+      "page": "https://www.nike.com/nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q483915",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.nike.com/nl/",
+    "colours": {},
+    "logo": "https://www.nike.com/nl/",
+    "app": "https://www.nike.com/android-icon-192x192.png"
+  },
+  "bimi": null
 }

@@ -18,8 +18,28 @@
       "page": "https://www.deutschepost.de/de.html",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.deutschepost.de/.resources/dpag/webresources/assets/img/logo/brand-logo.svg",
+      "page": "https://www.deutschepost.de/de.html",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.dhl.de/int-static/deutsche_post_bimi.svg",
+      "domain": "deutschepost.de",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q5266289",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.deutschepost.de/de.html",
+    "colours": {
+      "theme": "#FC0",
+      "pinned": "#000000"
+    },
+    "logo": "https://www.deutschepost.de/.resources/dpag/webresources/assets/img/logo/brand-logo.svg",
+    "app": "https://www.deutschepost.de/.resources/dpag/webresources/assets/icons/favicons/android-chrome-192x192.png"
+  },
+  "bimi": "https://www.dhl.de/int-static/deutsche_post_bimi.svg"
 }

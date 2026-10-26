@@ -17,8 +17,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/United_Parcel_Service_logo_2014.svg",
       "page": "https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://bimi-assets.has.pphosted.com/default._bimi.ups.com.svg",
+      "domain": "ups.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q155026",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ups.com/global",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi-assets.has.pphosted.com/default._bimi.ups.com.svg"
 }

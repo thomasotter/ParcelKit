@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/H%26M-Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:H%26M-Logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/96cfc8b7-6d6c-404a-b950-b6456484f912.svg",
+      "domain": "hm.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q188326",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/96cfc8b7-6d6c-404a-b950-b6456484f912.svg"
 }

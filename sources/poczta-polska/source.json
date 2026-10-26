@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Poczta_Polska.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Poczta_Polska.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.poczta-polska.pl/wp-content/uploads/2022/11/pp-logo-svg.svg",
+      "page": "https://www.poczta-polska.pl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q168833",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.poczta-polska.pl/",
+    "colours": {},
+    "logo": "https://www.poczta-polska.pl/wp-content/uploads/2022/11/pp-logo-svg.svg",
+    "app": "https://www.poczta-polska.pl/wp-content/uploads/2022/11/cropped-cropped-favicon-192x192.png"
+  },
+  "bimi": null
 }

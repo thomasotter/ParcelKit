@@ -8,5 +8,14 @@
     }
   },
   "wikidata": "Q1381966",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.flipkart.com/",
+    "colours": {
+      "theme": "#2874F0"
+    },
+    "logo": null,
+    "app": "https://static-assets-web.flixcart.com/apex-static/images/fk-lite-assets/app-icons/app-icon_512x512.png"
+  },
+  "bimi": null
 }

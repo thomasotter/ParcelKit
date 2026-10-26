@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.anwb.nl/common/assets/safari-pinned-tab.svg",
+      "page": "https://www.anwb.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://static.anwb.nl/poncho/navigation/images/logo.svg",
+      "page": "https://www.anwb.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.anwb.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#003C85"
+    },
+    "logo": "https://static.anwb.nl/poncho/navigation/images/logo.svg",
+    "app": "https://www.anwb.nl/common/assets/anwb-icon-512.png"
+  },
+  "bimi": null
+}

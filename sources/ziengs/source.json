@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.ziengs.nl/",
+      "page": "https://www.ziengs.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ziengs.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.ziengs.nl/logo-512.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

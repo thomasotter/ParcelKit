@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Logo_Chronopost.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_Chronopost.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://static.chronopost.fr/bimi/bimichr.svg",
+      "domain": "chronopost.fr",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2967313",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://static.chronopost.fr/bimi/bimichr.svg"
 }

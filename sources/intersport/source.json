@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Intersport_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Intersport_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://intersport.nl/cdn/shop/t/279/assets/safari-pinned-tab.svg?v=146998900711254093981793004268",
+      "page": "https://intersport.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://intersport.nl/cdn/shop/t/279/assets/intersport-logo.svg?v=172557263039771480651793004268",
+      "page": "https://intersport.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q666888",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://intersport.nl/",
+    "colours": {
+      "theme": "#164196",
+      "pinned": "#164196",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://intersport.nl/cdn/shop/t/279/assets/intersport-logo.svg?v=172557263039771480651793004268",
+    "app": "https://intersport.nl/cdn/shop/t/279/assets/android-chrome-192x192.png?v=9100630326630348481793004268"
+  },
+  "bimi": null
+}

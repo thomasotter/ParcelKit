@@ -1,5 +1,23 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://media.krefel.be/static/logo/krefel/logo_nl.svg",
+      "page": "https://www.krefel.be/",
+      "rendered": true,
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.krefel.be/nl",
+    "colours": {
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.krefel.be/apple-icon.png?apple-icon.1fv_74qzg0kzm.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

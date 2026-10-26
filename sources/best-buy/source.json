@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Best_Buy_logo_2018.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Best_Buy_logo_2018.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.bestbuy.com/~assets/bby/_intl/landing_page/images/maps/usa.svg",
+      "page": "https://www.bestbuy.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.globalsign.com/CEVMC260914792495/logo.svg",
+      "domain": "bestbuy.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q533415",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bestbuy.com/",
+    "colours": {},
+    "logo": "https://www.bestbuy.com/~assets/bby/_intl/landing_page/images/maps/usa.svg"
+  },
+  "bimi": "https://vmc.globalsign.com/CEVMC260914792495/logo.svg"
 }

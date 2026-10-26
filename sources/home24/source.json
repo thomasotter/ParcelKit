@@ -1,5 +1,27 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-icon": {
+      "url": "https://www.home24.de/corgi/pageapps/prepurchase/_next/static/media/safari-pinned-tab.208ac0c1.svg",
+      "page": "https://www.home24.de/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.home24.de/corgi/pageapps/prepurchase/_next/static/media/home-24-logo.192e9885.svg",
+      "page": "https://www.home24.de/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.home24.de/",
+    "colours": {
+      "pinned": "#DB3A1B",
+      "manifestTheme": "#FFFFFF"
+    },
+    "logo": "https://www.home24.de/corgi/pageapps/prepurchase/_next/static/media/home-24-logo.192e9885.svg",
+    "app": "https://cdn1.home24.net/corgi/static/icons/android/icon_512x512.png"
+  },
+  "bimi": null
 }

@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.welkoop.nl/",
+      "page": "https://www.welkoop.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.welkoop.nl/",
+    "colours": {
+      "theme": "#0176D3",
+      "manifestTheme": "#4E439B",
+      "manifestBackground": "#FFF"
+    },
+    "logo": "https://www.welkoop.nl/",
+    "app": "https://www.welkoop.nl/mobify/bundle/982/static/img/global/app-icon-512.png"
+  },
+  "bimi": null
+}

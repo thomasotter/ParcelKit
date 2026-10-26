@@ -6,8 +6,21 @@
       "page": "https://commons.wikimedia.org/wiki/File:Kuroneko_Yamato_text_logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://hostedbimi.com/66511/a40018a9-f8fe-47c8-acd1-9a16060574fe.svg",
+      "domain": "kuronekoyamato.co.jp",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q6584353",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kuronekoyamato.co.jp/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.kuronekoyamato.co.jp/app-files/img/symbol/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://hostedbimi.com/66511/a40018a9-f8fe-47c8-acd1-9a16060574fe.svg"
 }

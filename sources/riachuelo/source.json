@@ -5,8 +5,30 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logotipo_da_Riachuelo_%282026%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logotipo_da_Riachuelo_(2026).svg",
       "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://midia.fotos-riachuelo.com.br/spa-storefront/public/images/favicon.svg",
+      "page": "https://www.riachuelo.com.br/",
+      "rel": "shortcut icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://midia.fotos-riachuelo.com.br/spa-storefront/public/images/midway-ico.svg",
+      "page": "https://www.riachuelo.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q6668462",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.riachuelo.com.br/",
+    "colours": {
+      "theme": "#FFF",
+      "manifestTheme": "#FFF",
+      "manifestBackground": "#000"
+    },
+    "logo": "https://midia.fotos-riachuelo.com.br/spa-storefront/public/images/midway-ico.svg",
+    "app": "https://midia.fotos-riachuelo.com.br/spa-storefront/public/images/logo-512x512.png"
+  },
+  "bimi": null
 }

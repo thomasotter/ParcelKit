@@ -8,5 +8,11 @@
     }
   },
   "wikidata": "Q685926",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hornbach.de/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Darty.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Darty.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/a2bcb3d2-5f6d-49e5-85df-43a40440e0a2.svg",
+      "domain": "darty.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2439098",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/a2bcb3d2-5f6d-49e5-85df-43a40440e0a2.svg"
 }

@@ -5,8 +5,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Shein_Logo_2017.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Shein_Logo_2017.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://nl.shein.com/?cdn_rsite=ak&ref=www&rep=dir&ret=nl",
+      "page": "https://nl.shein.com/?cdn_rsite=ak&ref=www&rep=dir&ret=nl",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/c4329a6a-9275-483a-8c2d-3c47a3b3f279.svg",
+      "domain": "shein.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q107377209",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://nl.shein.com/?cdn_rsite=ak&ref=www&rep=dir&ret=nl",
+    "colours": {},
+    "logo": "https://nl.shein.com/?cdn_rsite=ak&ref=www&rep=dir&ret=nl",
+    "app": "https://sc.ltwebstatic.com/she_dist/images/touch-icon-ipad-144-47ceee2d97.png"
+  },
+  "bimi": "https://vmc.digicert.com/c4329a6a-9275-483a-8c2d-3c47a3b3f279.svg"
 }

@@ -9,5 +9,12 @@
     }
   },
   "wikidata": "Q7000343",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.netshoes.com.br/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

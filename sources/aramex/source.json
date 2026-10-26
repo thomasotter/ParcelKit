@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Aramex_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Aramex_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.aramex.com/ae/en",
+      "page": "https://www.aramex.com/ae/en",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q4120390",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.aramex.com/ae/en",
+    "colours": {},
+    "logo": "https://www.aramex.com/ae/en"
+  },
+  "bimi": null
 }

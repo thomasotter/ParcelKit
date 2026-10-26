@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.swisssense.nl/safari-pinned-tab.svg",
+      "page": "https://www.swisssense.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.swisssense.nl/remote-image/v3/assets/blt670a670838016ca3/blt8e9eb9ef1ebae0ce/65b3a66dae0ab2040abb61ff/logo.svg?format=webply&auto=webp&width=384&quality=80",
+      "page": "https://www.swisssense.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.swisssense.nl/",
+    "colours": {
+      "theme": "#1C2125",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#1C2125",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.swisssense.nl/remote-image/v3/assets/blt670a670838016ca3/blt8e9eb9ef1ebae0ce/65b3a66dae0ab2040abb61ff/logo.svg?format=webply&auto=webp&width=384&quality=80",
+    "app": "https://www.swisssense.nl/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

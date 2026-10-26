@@ -6,8 +6,30 @@
       "page": "https://commons.wikimedia.org/wiki/File:Wehkamp_Logo.jpg",
       "license": "CC BY 4.0",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.wehkamp.nl/",
+      "page": "https://www.wehkamp.nl/",
+      "license": "brand's own site"
+    },
+    "site-render": {
+      "url": "https://www.wehkamp.nl/",
+      "page": "https://www.wehkamp.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2644526",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.wehkamp.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FF5555",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.wehkamp.nl/",
+    "app": "https://images.wehkamp.nl/i/wehkamp/pwa-logo-wehkamp.png?w=512",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

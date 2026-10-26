@@ -12,8 +12,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Picnic_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Picnic_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://d2jxuf8ovdiw8x.cloudfront.net/uploads/sites/18/2020/11/logo.svg",
+      "page": "https://picnic.app/nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://assets.easydmarc.com/65e207d8a1/bimi-picnic-nl-6783c1be.svg",
+      "domain": "picnic.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q32414703",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://picnic.app/nl/",
+    "colours": {},
+    "logo": "https://d2jxuf8ovdiw8x.cloudfront.net/uploads/sites/18/2020/11/logo.svg",
+    "app": "https://d2jxuf8ovdiw8x.cloudfront.net/uploads/sites/18/2020/11/cropped-logo-300x300.png"
+  },
+  "bimi": "https://assets.easydmarc.com/65e207d8a1/bimi-picnic-nl-6783c1be.svg"
 }

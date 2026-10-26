@@ -1,5 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-trace": {
+      "url": "https://keen-orca-155.convex.cloud/api/storage/47232d18-c03b-4c13-8e5b-6982e591f284",
+      "page": "https://www.sendle.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sendle.com/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

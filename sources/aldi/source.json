@@ -1,0 +1,21 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/AldiNord-WorldwideLogo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:AldiNord-WorldwideLogo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q125054",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.aldi.nl/",
+    "colours": {
+      "theme": "#00B4DC"
+    },
+    "logo": null,
+    "app": "https://play-lh.googleusercontent.com/SacQDsmttU6UOYjVLls5a7mvUYCS5yMEZt5XF6m0zUq34mrSf9O5vZBDPazxk4RBPCA=w240-h480"
+  },
+  "bimi": null
+}

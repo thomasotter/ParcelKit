@@ -11,8 +11,22 @@
       "page": "https://www.sportchek.ca/en.html",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://media-www.sportchek.ca/logo/sportchek-white-red-logo-notag-nobox_06e765bf-fbd2-4ebd-88d1-5dc7a5b2451c.svg",
+      "page": "https://www.sportchek.ca/en.html",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3494037",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sportchek.ca/en.html",
+    "colours": {
+      "pinned": "#5BBAD5"
+    },
+    "logo": "https://media-www.sportchek.ca/logo/sportchek-white-red-logo-notag-nobox_06e765bf-fbd2-4ebd-88d1-5dc7a5b2451c.svg",
+    "app": "https://www.sportchek.ca/etc.clientlibs/ctcweb-sc/clientlibs/clientlib-base/resources/favicons/apple-touch-512x512.png"
+  },
+  "bimi": null
 }

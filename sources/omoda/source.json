@@ -1,0 +1,36 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Omoda_Logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Omoda_Logo.jpg",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.omoda.nl/on/demandware.static/Sites-omoda-nl-Site/-/default/dwf9337eac/images/favicon/safari-pinned-tab.svg",
+      "page": "https://www.omoda.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.omoda.nl/on/demandware.static/Sites-omoda-nl-Site/-/default/dw8d5743e6/images/logo.svg",
+      "page": "https://www.omoda.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q64139027",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.omoda.nl/",
+    "colours": {
+      "theme": "#F7F7F7",
+      "pinned": "#000000",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.omoda.nl/on/demandware.static/Sites-omoda-nl-Site/-/default/dw8d5743e6/images/logo.svg",
+    "app": "https://www.omoda.nl/on/demandware.static/Sites-omoda-nl-Site/-/default/dw5c6d7d5f/images/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
+}

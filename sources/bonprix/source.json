@@ -11,8 +11,20 @@
       "page": "https://www.bonprix.nl/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/53704f92-c104-4e96-8260-39df6ff4c355.svg",
+      "domain": "bonprix.de",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q892852",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bonprix.de/",
+    "colours": {},
+    "logo": null,
+    "app": "https://image01.bonprix.de/bonprixbilder/allgemein/logos/apple-touch/bonprix-180x180-white.png"
+  },
+  "bimi": "https://vmc.digicert.com/53704f92-c104-4e96-8260-39df6ff4c355.svg"
 }

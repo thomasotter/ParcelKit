@@ -1,5 +1,21 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.obi.de/assets/icons/logos/obi-logo-orange.svg",
+      "page": "https://www.obi.de/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.obi.de/",
+    "colours": {
+      "manifestTheme": "#F56600",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.obi.de/assets/icons/logos/obi-logo-orange.svg",
+    "app": "https://www.obi.de/assets/discover/head-fragment/public/de_DE/apple-touch-icon-1024x1024.png"
+  },
+  "bimi": null
 }

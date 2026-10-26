@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo_BRT.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_BRT.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.brt.it/wp-content/themes/DPD_NoLogin/images/x-black.svg",
+      "page": "https://www.brt.it/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3632250",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.brt.it/",
+    "colours": {},
+    "logo": "https://www.brt.it/wp-content/themes/DPD_NoLogin/images/x-black.svg",
+    "app": "https://www.brt.it/wp-content/uploads/sites/275/2019/02/cropped-favicon-194x194-192x192.png"
+  },
+  "bimi": null
 }

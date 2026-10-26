@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.connox.be/cdn/shop/files/connox-favicon.svg?crop=center&height=32&v=1778086554&width=32",
+      "page": "https://www.connox.be/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.connox.be/cdn/shop/files/FermLiving_Logo_Primary_Black.svg?v=1782136612&width=150",
+      "page": "https://www.connox.be/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.connox.be/",
+    "colours": {},
+    "logo": "https://www.connox.be/cdn/shop/files/FermLiving_Logo_Primary_Black.svg?v=1782136612&width=150"
+  },
+  "bimi": null
+}

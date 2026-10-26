@@ -8,5 +8,12 @@
     }
   },
   "wikidata": "Q174310",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.nordstrom.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.nordstrom.com/apple-touch-icon.png"
+  },
+  "bimi": null
 }

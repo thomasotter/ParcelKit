@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.brekz.be/",
+      "page": "https://www.brekz.be/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.brekz.be/",
+    "colours": {
+      "theme": "#008000",
+      "manifestTheme": "#008000",
+      "manifestBackground": "#008000"
+    },
+    "logo": "https://www.brekz.be/",
+    "app": "https://www.brekz.be/themes/brekz-2017/img/webapp/brekzwebicon.png"
+  },
+  "bimi": null
+}

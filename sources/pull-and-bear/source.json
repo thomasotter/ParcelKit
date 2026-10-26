@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pull%26Bear_logo_2023.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Pull%26Bear_logo_2023.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8b71f988-f175-4ded-bb9e-960020de7103.svg",
+      "domain": "pullandbear.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q691029",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.pullandbear.com/nl/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/8b71f988-f175-4ded-bb9e-960020de7103.svg"
 }

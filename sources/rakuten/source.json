@@ -12,8 +12,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rakuten_Global_Brand_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Rakuten_Global_Brand_Logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://r.r10s.jp/com/bimi/r_crimsonred/r_crimsonred.svg",
+      "domain": "rakuten.co.jp",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q7286825",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rakuten.co.jp/",
+    "colours": {},
+    "logo": null,
+    "app": "https://r.r10s.jp/com/img/home/logo/touch_google.png"
+  },
+  "bimi": "https://r.r10s.jp/com/bimi/r_crimsonred/r_crimsonred.svg"
 }

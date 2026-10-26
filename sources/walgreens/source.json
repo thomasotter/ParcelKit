@@ -15,8 +15,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Walgreens_2020_primary_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_primary_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.walgreens.com/content/dam/connectedassets/walgreens/us/en/homepage/images/20260419_HP_HealthPills_OptimizedIconCard_1.svg",
+      "page": "https://www.walgreens.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1591889",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.walgreens.com/",
+    "colours": {},
+    "logo": "https://www.walgreens.com/content/dam/connectedassets/walgreens/us/en/homepage/images/20260419_HP_HealthPills_OptimizedIconCard_1.svg",
+    "app": "https://www.walgreens.com/apple-touch-icon.png"
+  },
+  "bimi": null
 }

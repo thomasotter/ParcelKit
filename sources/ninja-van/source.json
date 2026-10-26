@@ -14,5 +14,15 @@
     }
   },
   "wikidata": "Q107272402",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ninjavan.co/",
+    "colours": {
+      "pinned": "#E00000",
+      "manifestBackground": "#E00000"
+    },
+    "logo": null,
+    "app": "https://www.ninjavan.co/favicon/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

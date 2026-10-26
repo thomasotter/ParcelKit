@@ -5,8 +5,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Nintendo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.nintendo.com/nl-nl/",
+      "page": "https://www.nintendo.com/nl-nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/65355fda-eb9a-45c6-a1ad-cffe29c4643f.svg",
+      "domain": "nintendo.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q20651008",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.nintendo.com/nl-nl/",
+    "colours": {},
+    "logo": "https://www.nintendo.com/nl-nl/",
+    "app": "https://www.nintendo.com/eu/app/media/images/01_website_elements/icons/Nintendo_Website_icon_144x144.png"
+  },
+  "bimi": "https://vmc.digicert.com/65355fda-eb9a-45c6-a1ad-cffe29c4643f.svg"
 }

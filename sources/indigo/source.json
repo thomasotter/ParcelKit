@@ -7,7 +7,23 @@
       "hex": "09009B",
       "source": "https://www.goindigo.in",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-logo": {
+      "url": "https://www.indigo.ca/cdn/shop/files/global_header_logo.svg?v=1746733738&width=600",
+      "page": "https://www.indigo.ca/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/ef4cc676-b9da-42e1-bb00-589fb8e8b73d.svg",
+      "domain": "indigo.ca",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.indigo.ca/",
+    "colours": {},
+    "logo": "https://www.indigo.ca/cdn/shop/files/global_header_logo.svg?v=1746733738&width=600"
+  },
+  "bimi": "https://vmc.digicert.com/ef4cc676-b9da-42e1-bb00-589fb8e8b73d.svg"
 }

@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Saturn-Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Saturn-Logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/406cf970-d20a-47e3-b5d1-211ac0a67c85.svg",
+      "domain": "saturn.de",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2543504",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/406cf970-d20a-47e3-b5d1-211ac0a67c85.svg"
 }

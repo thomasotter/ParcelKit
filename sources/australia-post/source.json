@@ -11,8 +11,28 @@
       "page": "https://auspost.com.au/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://auspost.com.au/content/dam/global/new-svg-icons/AP_horn.svg",
+      "page": "https://auspost.com.au/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/c2b8b3b2-aec2-4641-b472-ee66d9241eaa.svg",
+      "domain": "auspost.com.au",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1142936",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://auspost.com.au/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#DC1928"
+    },
+    "logo": "https://auspost.com.au/content/dam/global/new-svg-icons/AP_horn.svg",
+    "app": "https://auspost.com.au/etc.clientlibs/auspost-aemaacs-program/clientlibs/clientlib-site/resources/images/favicons/apple-touch-icon.png"
+  },
+  "bimi": "https://vmc.digicert.com/c2b8b3b2-aec2-4641-b472-ee66d9241eaa.svg"
 }

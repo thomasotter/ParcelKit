@@ -5,8 +5,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/PostNL_logo_outline.svg",
       "page": "https://commons.wikimedia.org/wiki/File:PostNL_logo_outline.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cdn.postnl.nl/images/icons/svg/logo-postnl-outline.svg",
+      "page": "https://www.postnl.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.eu.dmarcmanager.app/eu-m9sha5zi/default/logo.svg",
+      "domain": "postnl.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q5921598",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.postnl.nl/",
+    "colours": {},
+    "logo": "https://cdn.postnl.nl/images/icons/svg/logo-postnl-outline.svg",
+    "app": "https://www.postnl.nl/favicon-postnl-384.png"
+  },
+  "bimi": "https://bimi.eu.dmarcmanager.app/eu-m9sha5zi/default/logo.svg"
 }

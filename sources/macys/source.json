@@ -13,8 +13,19 @@
       "page": "https://commons.wikimedia.org/wiki/File:Famous_Barr_s.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://bimi.trust-provider.com/3272237094/current/logo.svg",
+      "domain": "macys.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q5433436",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi.trust-provider.com/3272237094/current/logo.svg"
 }

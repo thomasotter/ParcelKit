@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sephora_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Sephora_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/9eabb040-1b4e-442a-ac28-e087e250d41b.svg",
+      "domain": "sephora.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2408041",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/9eabb040-1b4e-442a-ac28-e087e250d41b.svg"
 }

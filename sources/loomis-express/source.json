@@ -1,5 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.loomis-express.com/loomship/Home/Home",
+      "page": "https://www.loomis-express.com/loomship/Home/Home",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.loomis-express.com/loomship/Home/Home",
+    "colours": {},
+    "logo": "https://www.loomis-express.com/loomship/Home/Home",
+    "app": "https://www.loomis-express.com/loomship/wp-content/themes/canpar/assets/favicon/196x196.png"
+  },
+  "bimi": null
 }

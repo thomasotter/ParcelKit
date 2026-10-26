@@ -1,5 +1,20 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.couriersplease.com.au/",
+      "page": "https://www.couriersplease.com.au/",
+      "rendered": true,
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.couriersplease.com.au/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.couriersplease.com.au/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

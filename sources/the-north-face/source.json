@@ -12,8 +12,30 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/TheNorthFace_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg",
       "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.thenorthface.com/favicon.svg",
+      "page": "https://www.thenorthface.com/nl-nl",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://assets.thenorthface.eu/image/upload/v1768818691/default.svg",
+      "page": "https://www.thenorthface.com/nl-nl",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q152784",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.thenorthface.com/nl-nl",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://assets.thenorthface.eu/image/upload/v1768818691/default.svg",
+    "app": "https://www.thenorthface.com/pwa/lg.png?v=2"
+  },
+  "bimi": null
 }

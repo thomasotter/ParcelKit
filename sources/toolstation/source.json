@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Toolstation-Logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Toolstation-Logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://cdn.toolstation.nl/website/images/logos/toolstation-logo-halo.svg",
+      "page": "https://www.toolstation.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q7824103",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.toolstation.nl/",
+    "colours": {},
+    "logo": "https://cdn.toolstation.nl/website/images/logos/toolstation-logo-halo.svg"
+  },
+  "bimi": null
+}

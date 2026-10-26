@@ -18,8 +18,24 @@
       "page": "https://www.dm.de/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://assets.dm.de/mail-assets/dm-logo-mail.svg",
+      "domain": "dm.de",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q266572",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dm.de/",
+    "colours": {
+      "pinned": "#002878",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.dm.de/icon-512.png"
+  },
+  "bimi": "https://assets.dm.de/mail-assets/dm-logo-mail.svg"
 }

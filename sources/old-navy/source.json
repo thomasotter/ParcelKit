@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Old_Navy_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Old_Navy_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://oldnavy.gap.com/CookieFailure.do",
+      "page": "https://oldnavy.gap.com/CookieFailure.do",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.trust-provider.com/3324707069/current/logo.svg",
+      "domain": "oldnavy.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2735242",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://oldnavy.gap.com/CookieFailure.do",
+    "colours": {},
+    "logo": "https://oldnavy.gap.com/CookieFailure.do"
+  },
+  "bimi": "https://bimi.trust-provider.com/3324707069/current/logo.svg"
 }

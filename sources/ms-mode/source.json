@@ -1,0 +1,31 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/MS_Mode_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:MS_Mode_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.msmode.nl/on/demandware.static/Sites-MSMode-Site/-/default/dw80531477/images/favicons/safari-pinned-tab.svg",
+      "page": "https://www.msmode.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q6718117",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.msmode.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.msmode.nl/on/demandware.static/Sites-MSMode-Site/-/default/dw6e987de1/images/favicons/favicon-196x196.png"
+  },
+  "bimi": null
+}

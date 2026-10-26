@@ -1,5 +1,24 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.jdsports.co.uk/",
+      "page": "https://www.jdsports.co.uk/",
+      "license": "brand's own site"
+    },
+    "site-render": {
+      "url": "https://www.jdsports.co.uk/",
+      "page": "https://www.jdsports.co.uk/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.jdsports.co.uk/",
+    "colours": {},
+    "logo": "https://www.jdsports.co.uk/",
+    "app": "https://www.jdsports.co.uk/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

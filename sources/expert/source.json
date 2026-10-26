@@ -1,0 +1,36 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Expert_%C3%96sterreich_Logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Expert_%C3%96sterreich_Logo.jpg",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.expert.nl/safari-pinned-tab.svg",
+      "page": "https://www.expert.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.expert.nl/area/web/default/assets/images/logo.svg",
+      "page": "https://www.expert.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q680990",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.expert.nl/",
+    "colours": {
+      "theme": "#EC660D",
+      "pinned": "#EC660D",
+      "manifestTheme": "#EC660D",
+      "manifestBackground": "#EC660D"
+    },
+    "logo": "https://www.expert.nl/area/web/default/assets/images/logo.svg",
+    "app": "https://www.expert.nl/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

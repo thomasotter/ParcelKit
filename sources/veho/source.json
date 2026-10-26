@@ -6,7 +6,18 @@
       "page": "https://www.shipveho.com/",
       "rel": "apple-touch-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/64b6109384d27e4bfd13e97e/64cb3d218282eeb99229daa4_hungryroot.svg",
+      "page": "https://www.shipveho.com/",
+      "license": "brand's own site"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.shipveho.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/64b6109384d27e4bfd13e97e/64cb3d218282eeb99229daa4_hungryroot.svg"
+  },
+  "bimi": null
 }

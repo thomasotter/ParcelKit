@@ -11,8 +11,19 @@
       "page": "https://www.purolator.com/en",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.trust-provider.com/3203124576/current/logo.svg",
+      "domain": "purolator.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q7261372",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi.trust-provider.com/3203124576/current/logo.svg"
 }

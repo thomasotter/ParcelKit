@@ -1,5 +1,22 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.evri.com/",
+      "page": "https://www.evri.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/b2f4802d-897b-49c5-ad9e-7336d175c6a0.svg",
+      "domain": "evri.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.evri.com/",
+    "colours": {},
+    "logo": "https://www.evri.com/"
+  },
+  "bimi": "https://vmc.digicert.com/b2f4802d-897b-49c5-ad9e-7336d175c6a0.svg"
 }

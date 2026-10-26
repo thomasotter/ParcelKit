@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Patagonia_%28Unternehmen%29_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Patagonia_(Unternehmen)_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://eu.patagonia.com/on/demandware.static/-/Library-Sites-PatagoniaShared/default/dwf66bcf4c/quality/S24-Brand-Evergreen-Icons-ironclad.svg",
+      "page": "https://eu.patagonia.com/gb/en/home/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1660552",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://eu.patagonia.com/gb/en/home/",
+    "colours": {},
+    "logo": "https://eu.patagonia.com/on/demandware.static/-/Library-Sites-PatagoniaShared/default/dwf66bcf4c/quality/S24-Brand-Evergreen-Icons-ironclad.svg",
+    "app": "https://eu.patagonia.com/on/demandware.static/Sites-patagonia-eu-Site/-/default/dw7a8a7911/images/patagonia-touch-icon.png"
+  },
+  "bimi": null
 }

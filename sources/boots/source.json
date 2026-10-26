@@ -9,5 +9,11 @@
       "license": "CC0-1.0 (Simple Icons)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.boots.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

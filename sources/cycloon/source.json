@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.cycloon.eu/assets/img/logo-cycloon.svg",
+      "page": "https://www.cycloon.eu/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://cdn.cycloon.eu/cycloon_eu/uploads/icon_cycloon.svg",
+      "domain": "cycloon.eu",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.cycloon.eu/",
+    "colours": {},
+    "logo": "https://www.cycloon.eu/assets/img/logo-cycloon.svg",
+    "app": "https://www.cycloon.eu/assets/favicons/android-chrome-192x192.png"
+  },
+  "bimi": "https://cdn.cycloon.eu/cycloon_eu/uploads/icon_cycloon.svg"
+}

@@ -10,8 +10,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Walmart_logo_%282025%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Walmart_logo_(2025).svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://i5.walmartimages.com/dfw/63fd9f59-14e2/9d304ce6-96de-4331-b8ec-c5191226d378/v1/spark-icon.svg",
+      "page": "https://www.walmart.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q483551",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.walmart.com/",
+    "colours": {},
+    "logo": "https://i5.walmartimages.com/dfw/63fd9f59-14e2/9d304ce6-96de-4331-b8ec-c5191226d378/v1/spark-icon.svg",
+    "app": "https://www.walmart.com/apple-touch-icon.png"
+  },
+  "bimi": null
 }

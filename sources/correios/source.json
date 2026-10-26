@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Correios_%282014%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Correios_(2014).svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.correios.com.br/++theme++tema-do-portal-correios/static/imagens/correios.svg",
+      "page": "https://www.correios.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3375004",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.correios.com.br/",
+    "colours": {},
+    "logo": "https://www.correios.com.br/++theme++tema-do-portal-correios/static/imagens/correios.svg"
+  },
+  "bimi": null
 }

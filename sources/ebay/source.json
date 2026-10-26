@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:EBay_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.svg",
+      "domain": "ebay.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q58024",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.svg"
 }

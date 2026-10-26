@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Asendia_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Asendia_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.asendia.com/hubfs/Enterprise/watg-63489d8e157e92bc26bbac78fca22420ff810aead8c4c0faef14bf51af8386f4.svg",
+      "page": "https://www.asendia.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q723691",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.asendia.com/",
+    "colours": {},
+    "logo": "https://www.asendia.com/hubfs/Enterprise/watg-63489d8e157e92bc26bbac78fca22420ff810aead8c4c0faef14bf51af8386f4.svg",
+    "app": "https://www.asendia.com/hubfs/Favicon-Asendia-96x96.png"
+  },
+  "bimi": null
 }

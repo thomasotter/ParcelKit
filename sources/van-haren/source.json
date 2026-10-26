@@ -1,0 +1,21 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://asset.vanharen.nl/f_auto,q_100,d_fallback-vha.png/g_west,c_fill,w_248,h_40/if_md:!is_ai_generated!_eq_!true!/l_ai_icon/fl_layer_apply,g_south_west,w_24,x_24,y_24/if_end/dpr_1.0/vanharen-px",
+      "page": "https://www.vanharen.nl/nl-nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vanharen.nl/nl-nl/",
+    "colours": {
+      "theme": "#FF5E1F"
+    },
+    "logo": null,
+    "app": "https://www.vanharen.nl/nl-nl/assets/concepts/VHA/icons/apple-touch-icon-180x180.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

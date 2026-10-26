@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/New_Gap_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:New_Gap_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://digitalassets.gapinc.com/AssetLink/27sa8pnhgbtb7t3y1pp521jp612nsil8.svg?TP=GAP2",
+      "page": "https://www.gap.com/Asset_Archive/AllBrands/franchiseLandingPages/gap/franchiseLanding-gap-nl.html",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.trust-provider.com/3324675433/current/logo.svg",
+      "domain": "gap.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q124981193",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.gap.com/Asset_Archive/AllBrands/franchiseLandingPages/gap/franchiseLanding-gap-nl.html",
+    "colours": {},
+    "logo": "https://digitalassets.gapinc.com/AssetLink/27sa8pnhgbtb7t3y1pp521jp612nsil8.svg?TP=GAP2"
+  },
+  "bimi": "https://bimi.trust-provider.com/3324675433/current/logo.svg"
 }

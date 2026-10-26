@@ -7,7 +7,35 @@
       "hex": "000000",
       "source": "https://www.galaxus.de",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-icon": {
+      "url": "https://static03.galaxus.com/static/images/galaxus/pwa/safari-pinned-tab.6b53b696.svg",
+      "page": "https://www.galaxus.ch/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.galaxus.ch/",
+      "page": "https://www.galaxus.ch/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8d037233-4832-4be1-b669-c57efeffd461.svg",
+      "domain": "galaxus.ch",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.galaxus.ch/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#333333",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.galaxus.ch/",
+    "app": "https://static03.galaxus.com/static/images/galaxus/pwa/android-chrome-512x512.696ca956.png"
+  },
+  "bimi": "https://vmc.digicert.com/8d037233-4832-4be1-b669-c57efeffd461.svg"
 }

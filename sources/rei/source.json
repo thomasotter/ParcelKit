@@ -1,5 +1,29 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-icon": {
+      "url": "https://www.rei.com/rei-co-op-logo-black.svg",
+      "page": "https://www.rei.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.rei.com/",
+      "page": "https://www.rei.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.rei.com/brand-vmc/REI_logo.svg",
+      "domain": "rei.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rei.com/",
+    "colours": {},
+    "logo": "https://www.rei.com/",
+    "app": "https://www.rei.com/icon-192x192.png"
+  },
+  "bimi": "https://www.rei.com/brand-vmc/REI_logo.svg"
 }

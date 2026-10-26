@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Foot_Locker_wordmark_1988.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Foot_Locker_wordmark_1988.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.footlocker.nl/images/FL/logo.svg",
+      "page": "https://www.footlocker.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://images.footlocker.com/content/dam/Resources/shared/icons/fl-bimi.svg",
+      "domain": "footlocker.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q63335",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.footlocker.nl/",
+    "colours": {},
+    "logo": "https://www.footlocker.nl/images/FL/logo.svg",
+    "app": "https://www.footlocker.nl/images/FLEU/icon-512.png"
+  },
+  "bimi": "https://images.footlocker.com/content/dam/Resources/shared/icons/fl-bimi.svg"
+}

@@ -1,5 +1,24 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-trace": {
+      "url": "https://www.alternate.nl/mobile/jakarta.faces.resource/pix/headerlogo/alt.png.xhtml",
+      "page": "https://www.alternate.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://include.alternate.nl/logo_alternate.svg",
+      "domain": "alternate.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.alternate.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.alternate.nl/resources/pix/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://include.alternate.nl/logo_alternate.svg"
 }

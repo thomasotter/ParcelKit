@@ -9,5 +9,12 @@
     }
   },
   "wikidata": "Q23767821",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mrw.es/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
 }

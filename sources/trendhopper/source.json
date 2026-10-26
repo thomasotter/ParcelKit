@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.trendhopper.nl/themes/default/images/trendhopper.png",
+      "page": "https://www.trendhopper.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.trendhopper.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.trendhopper.nl/themes/default/images/apple-touch-icon-57x57-precomposed.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

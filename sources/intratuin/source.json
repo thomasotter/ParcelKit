@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.intratuin.nl/static/version1792563427/frontend/ISM/intratuin/nl_NL/images/logo.svg",
+      "page": "https://www.intratuin.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.intratuin.nl/",
+    "colours": {},
+    "logo": "https://www.intratuin.nl/static/version1792563427/frontend/ISM/intratuin/nl_NL/images/logo.svg"
+  },
+  "bimi": null
+}

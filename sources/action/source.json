@@ -1,0 +1,32 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Action_Nederland_Logo_2020.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Action_Nederland_Logo_2020.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.action.com/",
+      "page": "https://www.action.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://asset.action.com/image/upload/v1739174532/Action_All_Icon_BrandIconLogo_Action_2020_vrlo3h.svg",
+      "domain": "action.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q2634111",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.action.com/",
+    "colours": {
+      "manifestTheme": "#001489",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.action.com/",
+    "app": "https://www.action.com/favicons/favicon-540x540.png"
+  },
+  "bimi": "https://asset.action.com/image/upload/v1739174532/Action_All_Icon_BrandIconLogo_Action_2020_vrlo3h.svg"
+}

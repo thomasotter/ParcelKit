@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Vanden_Borre_logo_%282017%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Vanden_Borre_logo_(2017).svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://image.vandenborre.be/WEBV3/assets/images/logos/logo_vdb_lg_NL.svg?v=1",
+      "page": "https://www.vandenborre.be/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3554485",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vandenborre.be/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#E90324",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://image.vandenborre.be/WEBV3/assets/images/logos/logo_vdb_lg_NL.svg?v=1",
+    "app": "https://www.vandenborre.be/WEBV3/assets/images/favicons/512_maskable.png"
+  },
+  "bimi": null
 }

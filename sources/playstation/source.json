@@ -18,8 +18,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/PlayStation_Wordmark.svg",
       "page": "https://commons.wikimedia.org/wiki/File:PlayStation_Wordmark.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.playstation.com/content/dam/global_pdc/en/services/ps-plus/ps-plus-rebrand-(spartacus)/logos-and-icons/plan-badges/ps-plus-premium-plan-badge-01-12may22$en.svg?$100px$",
+      "page": "https://www.playstation.com/nl-nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q10677",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.playstation.com/nl-nl/",
+    "colours": {},
+    "logo": "https://www.playstation.com/content/dam/global_pdc/en/services/ps-plus/ps-plus-rebrand-(spartacus)/logos-and-icons/plan-badges/ps-plus-premium-plan-badge-01-12may22$en.svg?$100px$",
+    "app": "https://gmedia.playstation.com/is/image/SIEPDC/ps-logo-favicon?$icon-196-196--t$"
+  },
+  "bimi": null
 }

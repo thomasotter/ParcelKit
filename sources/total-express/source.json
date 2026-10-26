@@ -1,5 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.totalexpress.com.br/themes/custom/total_express/logo.svg",
+      "page": "https://www.totalexpress.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.totalexpress.com.br/",
+    "colours": {},
+    "logo": "https://www.totalexpress.com.br/themes/custom/total_express/logo.svg"
+  },
+  "bimi": null
 }

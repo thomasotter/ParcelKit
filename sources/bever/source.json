@@ -6,8 +6,21 @@
       "page": "https://commons.wikimedia.org/wiki/File:Bever_Logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-trace": {
+      "url": "https://www.bever.nl/content/dam/bever/logo/logo-new.png",
+      "page": "https://www.bever.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q123596881",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bever.nl/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": null
+  },
+  "bimi": null
 }
