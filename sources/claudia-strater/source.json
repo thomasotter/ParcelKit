@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Claudia-strater-logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Claudia-strater-logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.claudiastrater.com/images/logo.svg",
+      "page": "https://www.claudiastrater.com/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q52903369",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.claudiastrater.com/",
+    "colours": {},
+    "logo": "https://www.claudiastrater.com/images/logo.svg"
+  },
+  "bimi": null
+}

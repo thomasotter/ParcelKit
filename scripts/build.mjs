@@ -254,25 +254,31 @@ for (const b of brands) {
   const meta = JSON.parse(await fs.readFile(`${dir}/source.json`, 'utf8').catch(() => '{"files":{}}'))
   // Hand-set fields: brands.json for design decisions, review.json for fixes from the review page.
   Object.assign(b, Object.fromEntries(['use', 'bg', 'fg', 'brand'].filter(k => review[b.id]?.[k]).map(k => [k, review[b.id][k]])))
+  // A site that sends you to another brand (CoolCat to Wehkamp, Formido to Praxis) or to a bot
+  // wall says nothing about this one: its icons, logos, app icon and colours are left out.
+  const landed = host(meta.site?.page ?? '')
+  const moved = landed && !b.domains.some(d => landed === d || landed.endsWith('.' + d)) ? landed : null
+  if (moved) b.skip = [...(b.skip ?? []), 'site-icon', 'site-logo', 'site-render', 'site-trace', 'app-icon']
   const available = []
   // A bitmap wrapped in SVG can't be recoloured, so it doesn't count as a source.
   // skip: sources that belong to another brand, like StarTrack's site showing Australia Post.
   for (const t of ORDER) if (!b.skip?.includes(t) && await exists(`${dir}/${t}.svg`) && !/<image\b/.test(await fs.readFile(`${dir}/${t}.svg`, 'utf8'))) available.push(t)
   const type = available.includes(b.use) ? b.use : available[0]
-  const site = { ...meta.site?.colours }
+  const site = moved ? {} : { ...meta.site?.colours }
   // #5BBAD5 is the favicon generator's default pinned-tab colour, not the brand's.
   if (site.pinned === '#5BBAD5') delete site.pinned
   const hasApp = !b.skip?.includes('app-icon') && await exists(`${dir}/app-icon.png`)
   const app = hasApp ? await appColours(`${dir}/app-icon.png`) : null
   const entry = { id: b.id, name: b.name, kind: b.kind, countries: b.countries, domains: b.domains,
     mark: null, mono: null, source: null, available, brand: null, bg: null, fg: null, colours: null,
-    appIcon: hasApp ? `${dir}/app-icon.png` : null, site: null,
+    appIcon: hasApp ? `${dir}/app-icon.png` : null, site: null, moved,
     checks: [], review: review[b.id] ?? null }
   index.push(entry)
   // The brand colour, for apps that want to dress something in it: set by hand, else what the
   // site declares, else the first colourful one of the tile, the mark and the logo.
   const brandColour = (...more) => expand(b.brand ?? [site.pinned, site.theme, site.manifestTheme, ...more]
     .find(c => c && !isNeutral(expand(c))) ?? more.find(Boolean) ?? '#000000')
+  if (moved) entry.checks.push('moved')
   if (!type) {
     entry.checks.push('missing')
     if (app || Object.values(site).some(Boolean)) entry.brand = brandColour(b.bg, app?.bg, app?.fg)
@@ -393,4 +399,4 @@ await fs.writeFile('index.json', JSON.stringify(index, null, 1) + '\n')
 const count = k => index.filter(e => e.checks.includes(k)).length
 const from = k => index.filter(e => e.colours?.from === k).length
 console.log(`${index.length} brands, ${index.filter(e => e.mark).length} tiles, ${index.filter(e => e.site?.match).length}/${index.filter(e => e.site).length} match their site's app icon; colours from app icon ${from('app icon')}, logo ${from('logo')}, by hand ${from('set by hand')}; ` +
-  ['missing', 'raster', 'text', 'wordmark', 'low-contrast', 'invisible', 'other-site', 'site-differs', 'traced', 'edge', 'heavy', 'broken'].map(k => `${k} ${count(k)}`).join(', '))
+  ['missing', 'raster', 'text', 'wordmark', 'low-contrast', 'invisible', 'other-site', 'site-differs', 'traced', 'edge', 'moved', 'heavy', 'broken'].map(k => `${k} ${count(k)}`).join(', '))

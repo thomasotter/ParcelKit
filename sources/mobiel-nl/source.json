@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://mobiel-frontend-next.imgix.net/images/blueLogo.svg?auto=compress%2Cformat&fit=max&w=366&trim=none&q=95",
+      "page": "https://www.mobiel.nl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.mobiel.nl/images/favicon.svg",
+      "page": "https://www.mobiel.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.mobiel.nl/images/bimi-icon.svg",
+      "domain": "mobiel.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mobiel.nl/",
+    "colours": {
+      "theme": "#1D3A8F"
+    },
+    "logo": "https://mobiel-frontend-next.imgix.net/images/blueLogo.svg?auto=compress%2Cformat&fit=max&w=366&trim=none&q=95"
+  },
+  "bimi": "https://www.mobiel.nl/images/bimi-icon.svg"
+}

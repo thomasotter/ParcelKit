@@ -1,0 +1,31 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hoogvliet_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Hoogvliet_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://hoogvliet.nl/_next/static/media/mainLogo.c7501e3c.svg",
+      "page": "https://hoogvliet.nl/",
+      "license": "brand's own site"
+    },
+    "site-render": {
+      "url": "https://hoogvliet.nl/_next/static/media/mainLogo.c7501e3c.svg",
+      "page": "https://hoogvliet.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q2770647",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://hoogvliet.nl/",
+    "colours": {},
+    "logo": "https://hoogvliet.nl/_next/static/media/mainLogo.c7501e3c.svg",
+    "app": "https://hoogvliet.nl/_next/static/media/appLogo.3121f44a.png?width=1024&bg-color=fff&canvas=1024,1024",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

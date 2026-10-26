@@ -191,6 +191,8 @@ async function site(b) {
 // brand's name, itself or in the link or element right around it. Pages that only build their
 // header with JavaScript have none to find.
 const NOT_LOGO = /insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|whatsapp|social|search|zoek|cart|winkelwagen|basket|bag|menu|flag|country|account|user|usp|close|arrow|chevron|payment|ideal|klarna|paypal|thuiswinkel|trustpilot|kiyoh|award|keurmerk|app-?store|google-?play|magazine|blog|wish|favou?rite|favoriet|heart|verlanglijst|mail|newsletter|nieuwsbrief|envelope|contact|phone|chat|help|klantenservice/i
+// Never a logo, even when it links home: other companies' marks.
+const OTHER_MARK = /insta|facebook|twitter|tiktok|youtube|linkedin|pinterest|whatsapp|paypal|klarna|ideal|thuiswinkel|trustpilot|kiyoh|app-?store|google-?play/i
 async function siteLogo(html, page, b) {
   const name = new RegExp(b.name.replace(/[^\p{L}\p{N}]+/gu, '.?'), 'iu')
   const said = s => NOT_LOGO.test(s) ? 0 : (/logo/i.test(s) ? 1 : 0) + (name.test(s) ? 2 : 0)
@@ -330,8 +332,17 @@ async function rendered(browser, b) {
       const found = await page.evaluate(() => {
         // Painted colours to hex; gradients (url(#…)) stay as they are.
         const hex = c => { if (c.startsWith('url')) return null; const m = c.match(/\d+(\.\d+)?/g); return m && !/rgba\(.*,\s*0\)/.test(c) ? '#' + m.slice(0, 3).map(v => Math.round(+v).toString(16).padStart(2, '0')).join('') : 'none' }
-        const isHome = a => { try { const u = new URL(a.href, location.href); return u.origin === location.origin && /^\/([a-z]{2}([-_][a-z]{2})?\/?)?$/i.test(u.pathname) } catch { return false } }
+        // Home: the root, a language root like /nl or /nl/nl, or this very page.
+        const isHome = a => { try { const u = new URL(a.href, location.href); return u.origin === location.origin && (u.pathname === location.pathname || /^\/(([a-z]{2}([-_][a-z]{2})?)\/?){0,2}$/i.test(u.pathname)) } catch { return false } }
         const out = []
+        // A logo set as a CSS background (Albelli's) in or on the home link.
+        for (const a of document.querySelectorAll('a')) {
+          if (!isHome(a)) continue
+          for (const el of [a, ...a.querySelectorAll('*')]) {
+            const r = el.getBoundingClientRect(), url = getComputedStyle(el).backgroundImage.match(/url\("?([^")]+)"?\)/)?.[1]
+            if (url && r.top < 200 && r.width >= 24 && r.height >= 10) out.push({ tag: 'bg', src: new URL(url, location.href).href, svg: null, home: true, about: el.className + ' ' + a.className, top: r.top, left: r.left, w: r.width, h: r.height })
+          }
+        }
         for (const el of document.querySelectorAll('svg, img')) {
           const r = el.getBoundingClientRect(), tag = el.tagName.toLowerCase()
           if (r.width < 24 || r.height < 10 || r.top > 200 || r.bottom < 0 || (tag === 'svg' && el.parentElement?.closest('svg'))) continue
@@ -367,7 +378,8 @@ async function rendered(browser, b) {
         return out
       })
       const name = new RegExp(b.name.replace(/[^\p{L}\p{N}]+/gu, '.?'), 'iu')
-      const scored = found.map(f => ({ ...f, score: NOT_LOGO.test(f.about) ? 0 : (f.home ? 3 : 0) + (name.test(f.about) ? 2 : 0) + (/logo/i.test(f.about) ? 1 : 0) }))
+      // A home link in the menu bar is usually the logo, so only other companies' marks rule it out.
+      const scored = found.map(f => ({ ...f, score: (f.home ? OTHER_MARK : NOT_LOGO).test(f.about) ? 0 : (f.home ? 3 : 0) + (name.test(f.about) ? 2 : 0) + (/logo/i.test(f.about) ? 1 : 0) }))
         .filter(f => f.score).sort((x, y) => y.score - x.score || x.top - y.top || x.left - y.left)
       let raster = null
       for (const f of scored.slice(0, 3)) {

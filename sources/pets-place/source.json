@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pets_Place_logo_01.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Pets_Place_logo_01.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.petsplace.nl/static/version1792483315/frontend/ISM/ijsvogel/nl_NL/images/logo.svg",
+      "page": "https://www.petsplace.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q116951772",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.petsplace.nl/",
+    "colours": {},
+    "logo": "https://www.petsplace.nl/static/version1792483315/frontend/ISM/ijsvogel/nl_NL/images/logo.svg"
+  },
+  "bimi": null
+}

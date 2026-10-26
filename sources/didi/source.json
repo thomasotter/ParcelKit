@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.nextchapter-ecommerce.com/Public/didi_nl/Images/logo.svg",
+      "page": "https://www.didi.nl/nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.didi.nl/nl/",
+    "colours": {},
+    "logo": "https://cdn.nextchapter-ecommerce.com/Public/didi_nl/Images/logo.svg",
+    "app": "https://cdn.nextchapter-ecommerce.com/Public/didi_nl/Images/homescreen_tablet_retina.png"
+  },
+  "bimi": null
+}

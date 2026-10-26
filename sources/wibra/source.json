@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wibra_Wallonie_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Wibra_Wallonie_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.wibra.nl/",
+      "page": "https://www.wibra.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q943405",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.wibra.nl/",
+    "colours": {
+      "theme": "#F0291A"
+    },
+    "logo": "https://www.wibra.nl/",
+    "app": "https://www.wibra.nl/wp-content/uploads/sites/3/2021/09/cropped-favicon-192x192.png"
+  },
+  "bimi": null
+}

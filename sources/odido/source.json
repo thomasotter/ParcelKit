@@ -1,0 +1,32 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "odido",
+      "title": "Odido",
+      "hex": "2C72FF",
+      "source": "https://www.odido.nl",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odido_2023_Logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Odido_2023_Logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.odido.nl/Assets/Lfwd/Static/odido-logo-white.svg?v=2026.1",
+      "page": "https://www.odido.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q28406140",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.odido.nl/",
+    "colours": {},
+    "logo": "https://www.odido.nl/Assets/Lfwd/Static/odido-logo-white.svg?v=2026.1",
+    "app": "https://www.odido.nl/Assets/Lfwd/Favicons/apple-touch-icon-1024x1024.png"
+  },
+  "bimi": null
+}

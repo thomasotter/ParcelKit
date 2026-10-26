@@ -1,0 +1,37 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Logo_kpn.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_kpn.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://static.kpn.com/ssi/svg/kpn-logo.svg",
+      "page": "https://www.kpn.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.kpn.com/_nuxt_public/assets/images/favicons/favicon.svg",
+      "page": "https://www.kpn.com/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/fc41cd85-bdea-434d-8191-0bb93a35edd8.svg",
+      "domain": "kpn.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q338633",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kpn.com/",
+    "colours": {
+      "theme": "#00C300"
+    },
+    "logo": "https://static.kpn.com/ssi/svg/kpn-logo.svg",
+    "app": "https://www.kpn.com/_nuxt_public/assets/images/favicons/favicon-512x512.png"
+  },
+  "bimi": "https://vmc.digicert.com/fc41cd85-bdea-434d-8191-0bb93a35edd8.svg"
+}

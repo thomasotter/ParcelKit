@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.schuurman-schoenen.nl/on/demandware.static/-/Library-Sites-schuurman-shared/default/dw710474f7/Schuurman-Schoenen-Logo.svg",
+      "page": "https://www.schuurman-schoenen.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.schuurman-schoenen.nl/on/demandware.static/-/Library-Sites-schuurman-shared/default/dw05057ac8/schuurmanlogobimi01.svg",
+      "domain": "schuurman-schoenen.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.schuurman-schoenen.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.schuurman-schoenen.nl/on/demandware.static/-/Library-Sites-schuurman-shared/default/dw710474f7/Schuurman-Schoenen-Logo.svg",
+    "app": "https://www.schuurman-schoenen.nl/on/demandware.static/Sites-schuurman-nl-Site/-/default/dw1b76acd2/images/favicon/apple-touch-icon.png"
+  },
+  "bimi": "https://www.schuurman-schoenen.nl/on/demandware.static/-/Library-Sites-schuurman-shared/default/dw05057ac8/schuurmanlogobimi01.svg"
+}

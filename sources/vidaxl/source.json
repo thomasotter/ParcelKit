@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.vidaxl.nl/on/demandware.static/Sites-vidaxl-nl-Site/-/nl_NL/dwb61643d6/images/vidaXL_logo.svg",
+      "page": "https://www.vidaxl.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vidaxl.nl/",
+    "colours": {},
+    "logo": "https://www.vidaxl.nl/on/demandware.static/Sites-vidaxl-nl-Site/-/nl_NL/dwb61643d6/images/vidaXL_logo.svg",
+    "app": "https://www.vidaxl.nl/on/demandware.static/Sites-vidaxl-nl-Site/-/default/dw16b53ba5/images/favicons/favicon-196x196.png"
+  },
+  "bimi": null
+}

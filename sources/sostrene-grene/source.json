@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://assets.sostrenegrene.com/client/dist/favicon/safari-pinned-tab.svg",
+      "page": "https://sostrenegrene.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://sostrenegrene.com/",
+    "colours": {
+      "theme": "#FFFEF7",
+      "pinned": "#504139",
+      "manifestTheme": "#FFFEF7",
+      "manifestBackground": "#FFFEF7"
+    },
+    "logo": null,
+    "app": "https://assets.sostrenegrene.com/client/dist/favicon/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

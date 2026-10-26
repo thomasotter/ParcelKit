@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.drukwerkdeal.nl/favicon.svg",
+      "page": "https://www.drukwerkdeal.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.drukwerkdeal.nl/",
+    "colours": {
+      "theme": "#E8712C",
+      "manifestTheme": "#E8712C",
+      "manifestBackground": "#E8712C"
+    },
+    "logo": null,
+    "app": "https://www.drukwerkdeal.nl/icons/icon-512x512.png?v=7d2db38fd739244d07efd2416b6d4b7d"
+  },
+  "bimi": null
+}

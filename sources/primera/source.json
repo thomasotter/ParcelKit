@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.primera.nl/static/version1792563476/frontend/ISM/primera/nl_NL/images/logo.svg",
+      "page": "https://www.primera.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.primera.nl/",
+    "colours": {},
+    "logo": "https://www.primera.nl/static/version1792563476/frontend/ISM/primera/nl_NL/images/logo.svg"
+  },
+  "bimi": null
+}

@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://fr-fr.bakker.com/cdn/shop/files/logo-bakker.svg?v=1781860334&width=1000",
+      "page": "https://fr-fr.bakker.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://fr-fr.bakker.com/cdn/shop/files/favicon.svg?v=1780928932&width=96",
+      "page": "https://fr-fr.bakker.com/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://fr-fr.bakker.com/",
+    "colours": {},
+    "logo": "https://fr-fr.bakker.com/cdn/shop/files/logo-bakker.svg?v=1781860334&width=1000",
+    "app": "https://fr-fr.bakker.com/cdn/shop/files/favicon-bakker.png?v=1780928997&width=180"
+  },
+  "bimi": null
+}

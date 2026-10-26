@@ -36,6 +36,7 @@
   },
   "appIcon": "sources/postnl/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -81,6 +82,7 @@
    "fg": "#E3660B",
    "match": false
   },
+  "moved": null,
   "checks": [
    "wordmark",
    "other-site",
@@ -134,6 +136,7 @@
    "fg": null,
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -184,6 +187,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -224,6 +228,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -260,6 +265,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -298,6 +304,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -343,6 +350,7 @@
    "fg": "#FDFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -380,6 +388,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -395,29 +404,20 @@
   "domains": [
    "homerr.com"
   ],
-  "mark": "marks/homerr.svg",
-  "mono": "mono/homerr.svg",
-  "source": {
-   "type": "site-trace",
-   "license": "brand's own site",
-   "page": "https://vintedgo.com/homerr",
-   "wikidata": null
-  },
-  "available": [
-   "site-trace"
-  ],
-  "brand": "#02D1AE",
-  "bg": "#02D1AE",
-  "fg": "#FFFFFF",
-  "colours": {
-   "from": "logo",
-   "shape": "wordmark"
-  },
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": "vintedgo.com",
   "checks": [
-   "traced",
-   "wordmark"
+   "moved",
+   "missing"
   ],
   "review": null
  },
@@ -443,6 +443,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -482,6 +483,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -521,6 +523,7 @@
   },
   "appIcon": "sources/deutsche-post/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "edge"
   ],
@@ -566,6 +569,7 @@
    "fg": "#FEFFFF",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -602,6 +606,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -629,6 +634,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -656,6 +662,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -694,6 +701,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -719,9 +727,11 @@
   "bg": null,
   "fg": null,
   "colours": null,
-  "appIcon": "sources/an-post/app-icon.png",
+  "appIcon": null,
   "site": null,
+  "moved": "validate.perfdrive.com",
   "checks": [
+   "moved",
    "missing"
   ],
   "review": null
@@ -759,6 +769,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -774,7 +785,8 @@
    "FR"
   ],
   "domains": [
-   "colissimo.fr"
+   "colissimo.fr",
+   "laposte.fr"
   ],
   "mark": "marks/colissimo.svg",
   "mono": "mono/colissimo.svg",
@@ -796,6 +808,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -833,6 +846,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -877,6 +891,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -915,6 +930,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -956,6 +972,7 @@
    "fg": "#010101",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -992,6 +1009,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1028,6 +1046,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1056,6 +1075,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -1094,6 +1114,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1132,6 +1153,7 @@
   },
   "appIcon": "sources/ctt/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1172,6 +1194,7 @@
    "fg": "#0249BA",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1212,6 +1235,7 @@
    "fg": null,
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1247,6 +1271,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1283,6 +1308,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1318,6 +1344,7 @@
   },
   "appIcon": "sources/austrian-post/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1360,6 +1387,7 @@
   },
   "appIcon": "sources/inpost/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1397,6 +1425,7 @@
   },
   "appIcon": "sources/poczta-polska/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1435,6 +1464,7 @@
   },
   "appIcon": "sources/postnord/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1479,6 +1509,7 @@
    "fg": "#FFB4AE",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -1519,6 +1550,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1554,6 +1586,7 @@
   },
   "appIcon": "sources/ontrac/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1592,6 +1625,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1632,6 +1666,7 @@
    "fg": "#F99D1C",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1672,6 +1707,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1713,6 +1749,7 @@
    "fg": "#23397D",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1750,6 +1787,7 @@
   },
   "appIcon": "sources/canpar/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1788,6 +1826,7 @@
   },
   "appIcon": "sources/intelcom/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1820,6 +1859,7 @@
   "colours": null,
   "appIcon": "sources/loomis-express/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "invisible"
   ],
@@ -1858,6 +1898,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1885,6 +1926,7 @@
   "colours": null,
   "appIcon": "sources/jadlog/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -1926,6 +1968,7 @@
    "fg": "#FEFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -1961,6 +2004,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -1988,6 +2032,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2033,6 +2078,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2070,6 +2116,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2114,6 +2161,7 @@
    "fg": "#DD1324",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2133,13 +2181,15 @@
   "mono": null,
   "source": null,
   "available": [],
-  "brand": "#DC1928",
+  "brand": null,
   "bg": null,
   "fg": null,
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": "auspost.com.au",
   "checks": [
+   "moved",
    "missing"
   ],
   "review": null
@@ -2177,6 +2227,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -2219,6 +2270,7 @@
    "fg": "#C21B32",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2257,6 +2309,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2301,6 +2354,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2338,6 +2392,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2381,6 +2436,7 @@
    "fg": "#CB0101",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2423,6 +2479,7 @@
    "fg": "#FBCE01",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -2464,6 +2521,7 @@
    "fg": "#FDFDFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2489,6 +2547,7 @@
   "colours": null,
   "appIcon": "sources/korea-post/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2516,6 +2575,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2543,6 +2603,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2571,6 +2632,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2608,6 +2670,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2643,6 +2706,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -2671,6 +2735,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2709,6 +2774,7 @@
   },
   "appIcon": "sources/asendia/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2746,6 +2812,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2781,6 +2848,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2808,6 +2876,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -2845,6 +2914,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -2888,6 +2958,7 @@
   },
   "appIcon": "sources/ninja-van/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2939,6 +3010,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -2976,6 +3048,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark",
    "other-site"
@@ -3014,6 +3087,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3057,6 +3131,7 @@
    "fg": "#FDFDFD",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3101,6 +3176,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3137,6 +3213,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3179,6 +3256,7 @@
    "fg": "#676767",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -3218,6 +3296,7 @@
   },
   "appIcon": "sources/google-store/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3259,6 +3338,7 @@
    "fg": "#FEFEFF",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3302,6 +3382,7 @@
    "fg": "#FFFEFD",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3339,6 +3420,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3382,6 +3464,7 @@
    "fg": "#FEF6F7",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3423,6 +3506,7 @@
    "fg": "#241F21",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3458,6 +3542,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3496,6 +3581,7 @@
   },
   "appIcon": "sources/ikea/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3533,6 +3619,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3570,6 +3657,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3606,6 +3694,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3644,6 +3733,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3680,6 +3770,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3715,6 +3806,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3753,6 +3845,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3790,6 +3883,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3829,6 +3923,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3867,6 +3962,7 @@
   },
   "appIcon": "sources/nike/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -3908,6 +4004,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3948,6 +4045,7 @@
    "fg": "#FEFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -3986,6 +4084,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4021,6 +4120,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4059,6 +4159,7 @@
   },
   "appIcon": "sources/the-north-face/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4095,6 +4196,7 @@
   },
   "appIcon": "sources/patagonia/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4132,6 +4234,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4169,6 +4272,7 @@
   },
   "appIcon": "sources/asos/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4224,6 +4328,7 @@
   },
   "appIcon": "sources/zalando/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4270,6 +4375,7 @@
    "fg": "#FEFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4308,6 +4414,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4347,6 +4454,7 @@
    "fg": "#C6C6C6",
    "match": true
   },
+  "moved": null,
   "checks": [
    "heavy"
   ],
@@ -4389,6 +4497,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4439,6 +4548,7 @@
   },
   "appIcon": "sources/lidl/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4492,6 +4602,7 @@
    "fg": "#FEFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4538,6 +4649,7 @@
    "fg": "#FEFEFE",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -4577,6 +4689,7 @@
   },
   "appIcon": "sources/shop-app/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4617,6 +4730,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4656,6 +4770,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4699,6 +4814,7 @@
   },
   "appIcon": "sources/coolblue/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4734,6 +4850,7 @@
   },
   "appIcon": "sources/wehkamp/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4777,6 +4894,7 @@
   },
   "appIcon": "sources/albert-heijn/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4819,6 +4937,7 @@
    "fg": "#FFFFFE",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -4865,6 +4984,7 @@
    "fg": "#FFFDFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -4906,6 +5026,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4943,6 +5064,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -4992,6 +5114,7 @@
   },
   "appIcon": "sources/mediamarkt/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5027,6 +5150,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5071,6 +5195,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5111,6 +5236,7 @@
   },
   "appIcon": "sources/kruidvat/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5153,6 +5279,7 @@
    "fg": "#FDFDFD",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5190,6 +5317,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5233,6 +5361,7 @@
    "fg": "#78797C",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5268,6 +5397,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5306,6 +5436,7 @@
   },
   "appIcon": "sources/leen-bakker/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5352,6 +5483,7 @@
   },
   "appIcon": "sources/jysk/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5377,6 +5509,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -5420,6 +5553,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5461,6 +5595,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5496,6 +5631,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5542,6 +5678,7 @@
    "fg": "#E20714",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5577,6 +5714,7 @@
   },
   "appIcon": "sources/megekko/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5616,6 +5754,7 @@
    "fg": "#2B3B4D",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5661,6 +5800,7 @@
    "fg": "#035298",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5698,6 +5838,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -5744,6 +5885,7 @@
    "fg": "#450518",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5789,6 +5931,7 @@
    "fg": "#FDFDFD",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -5830,6 +5973,7 @@
    "fg": "#010101",
    "match": false
   },
+  "moved": null,
   "checks": [
    "wordmark",
    "site-differs"
@@ -5869,6 +6013,7 @@
   },
   "appIcon": "sources/vanden-borre/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5910,6 +6055,7 @@
    "fg": "#FEFFFF",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -5953,6 +6099,7 @@
    "fg": "#EB0019",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark",
    "other-site"
@@ -5993,6 +6140,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6035,6 +6183,7 @@
    "fg": "#C0A469",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -6075,6 +6224,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "other-site"
   ],
@@ -6114,6 +6264,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6158,6 +6309,7 @@
    "fg": "#FDC501",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -6201,6 +6353,7 @@
    "fg": "#FEFFFF",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6245,6 +6398,7 @@
   },
   "appIcon": "sources/galaxus/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6284,6 +6438,7 @@
   },
   "appIcon": "sources/home24/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6327,6 +6482,7 @@
    "fg": "#020202",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6365,6 +6521,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6407,6 +6564,7 @@
    "fg": "#FFFEFD",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6447,6 +6605,7 @@
   },
   "appIcon": "sources/hornbach/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "edge"
   ],
@@ -6486,6 +6645,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6523,6 +6683,7 @@
   },
   "appIcon": "sources/john-lewis/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6558,6 +6719,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6595,6 +6757,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6637,6 +6800,7 @@
    "fg": "#010101",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6674,6 +6838,7 @@
   },
   "appIcon": "sources/marks-and-spencer/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6711,6 +6876,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "other-site"
   ],
@@ -6748,6 +6914,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6775,6 +6942,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -6812,6 +6980,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6839,6 +7008,7 @@
   "colours": null,
   "appIcon": "sources/jd-sports/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -6882,6 +7052,7 @@
    "fg": "#FEFEFF",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -6923,6 +7094,7 @@
    "fg": "#FEFEFD",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6960,6 +7132,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -6994,6 +7167,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "broken"
   ],
@@ -7035,6 +7209,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7072,6 +7247,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7108,6 +7284,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7150,6 +7327,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7189,6 +7367,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "other-site"
   ],
@@ -7226,6 +7405,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7268,6 +7448,7 @@
   },
   "appIcon": "sources/veepee/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7310,6 +7491,7 @@
    "fg": "#011650",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -7350,6 +7532,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7385,6 +7568,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -7424,6 +7608,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7463,6 +7648,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -7508,6 +7694,7 @@
    "fg": "#FCF8F4",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -7551,6 +7738,7 @@
   },
   "appIcon": "sources/walmart/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7591,6 +7779,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7630,6 +7819,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7662,6 +7852,7 @@
   "colours": null,
   "appIcon": "sources/costco/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -7703,6 +7894,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7740,6 +7932,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7776,6 +7969,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7812,6 +8006,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark",
    "heavy"
@@ -7854,6 +8049,7 @@
    "fg": "#FEFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -7894,6 +8090,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7932,6 +8129,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -7968,6 +8166,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8007,6 +8206,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8021,6 +8221,7 @@
    "CA"
   ],
   "domains": [
+   "oldnavy.gap.com",
    "oldnavy.com",
    "oldnavy.ca"
   ],
@@ -8046,6 +8247,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8084,6 +8286,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8119,6 +8322,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8157,6 +8361,7 @@
   },
   "appIcon": "sources/walgreens/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8198,6 +8403,7 @@
    "fg": "#010100",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8235,6 +8441,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8276,6 +8483,7 @@
    "fg": "#FDFDFD",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8313,6 +8521,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8351,6 +8560,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8389,6 +8599,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8427,6 +8638,7 @@
   },
   "appIcon": "sources/canadian-tire/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8464,6 +8676,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8505,6 +8718,7 @@
    "fg": "#E71F1F",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8544,6 +8758,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8582,6 +8797,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "other-site"
   ],
@@ -8619,6 +8835,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8656,6 +8873,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8707,6 +8925,7 @@
    "fg": "#FEFEFE",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -8745,6 +8964,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8783,6 +9003,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -8822,6 +9043,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8871,6 +9093,7 @@
    "fg": null,
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -8896,6 +9119,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -8923,6 +9147,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -8964,6 +9189,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9007,6 +9233,7 @@
    "fg": "#FCFCFC",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -9049,6 +9276,7 @@
   },
   "appIcon": "sources/c-and-a/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -9074,6 +9302,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -9112,6 +9341,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9139,6 +9369,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -9173,6 +9404,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "invisible"
   ],
@@ -9210,6 +9442,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9247,6 +9480,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9285,6 +9519,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -9327,6 +9562,7 @@
    "fg": "#FEFFFD",
    "match": false
   },
+  "moved": null,
   "checks": [
    "wordmark",
    "site-differs"
@@ -9368,6 +9604,7 @@
   },
   "appIcon": "sources/jb-hi-fi/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -9404,6 +9641,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9446,6 +9684,7 @@
    "fg": "#1D1D1D",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9474,6 +9713,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -9501,6 +9741,7 @@
   "colours": null,
   "appIcon": "sources/woolworths/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -9538,6 +9779,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9579,6 +9821,7 @@
    "fg": "#243BE1",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9623,6 +9866,7 @@
    "fg": "#BE0101",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -9662,6 +9906,7 @@
    "fg": "#1742B9",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark",
    "heavy"
@@ -9707,6 +9952,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9745,6 +9991,7 @@
   },
   "appIcon": "sources/tokopedia/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9783,6 +10030,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9825,6 +10073,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "other-site"
   ],
@@ -9866,6 +10115,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -9894,6 +10144,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -9932,6 +10183,7 @@
   },
   "appIcon": "sources/cycloon/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": {
    "use": "bimi"
@@ -9975,6 +10227,7 @@
    "fg": "#FEFDFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -10019,6 +10272,7 @@
    "fg": null,
    "match": true
   },
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -10070,6 +10324,7 @@
    "fg": "#011589",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10116,6 +10371,7 @@
    "fg": "#C20909",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10151,6 +10407,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10193,6 +10450,7 @@
    "fg": "#FDFEFE",
    "match": false
   },
+  "moved": null,
   "checks": [
    "edge",
    "site-differs"
@@ -10237,6 +10495,7 @@
    "fg": "#D57118",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10276,6 +10535,7 @@
    "fg": "#CDD239",
    "match": false
   },
+  "moved": null,
   "checks": [
    "traced",
    "wordmark",
@@ -10320,6 +10580,7 @@
    "fg": "#ED7701",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10356,6 +10617,7 @@
   },
   "appIcon": "sources/ep/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10396,6 +10658,7 @@
    "fg": "#FEFFFF",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10438,6 +10701,7 @@
    "fg": "#E72C9A",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10477,6 +10741,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10518,6 +10783,7 @@
   },
   "appIcon": "sources/holland-barrett/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10554,6 +10820,7 @@
   },
   "appIcon": "sources/de-online-drogist/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10579,6 +10846,7 @@
   "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -10617,6 +10885,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10661,6 +10930,7 @@
    "fg": "#020202",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10698,6 +10968,7 @@
   },
   "appIcon": "sources/ms-mode/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10737,6 +11008,7 @@
   },
   "appIcon": "sources/g-star/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -10751,6 +11023,7 @@
    "world"
   ],
   "domains": [
+   "scotchandsoda.com",
    "scotch-soda.com"
   ],
   "mark": "marks/scotch-soda.svg",
@@ -10773,6 +11046,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10812,6 +11086,7 @@
   },
   "appIcon": "sources/sissy-boy/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10850,6 +11125,7 @@
   },
   "appIcon": "sources/the-sting/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10893,6 +11169,7 @@
    "fg": "#FFFEFD",
    "match": true
   },
+  "moved": null,
   "checks": [
    "traced",
    "wordmark"
@@ -10935,6 +11212,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -10975,6 +11253,7 @@
   },
   "appIcon": "sources/omoda/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11014,6 +11293,7 @@
    "fg": "#010101",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11053,6 +11333,7 @@
   },
   "appIcon": "sources/sacha/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11096,6 +11377,7 @@
    "fg": "#4A4C53",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11141,6 +11423,7 @@
    "fg": "#484949",
    "match": false
   },
+  "moved": null,
   "checks": [
    "site-differs"
   ],
@@ -11158,27 +11441,21 @@
   "domains": [
    "perrysport.nl"
   ],
-  "mark": "marks/perry-sport.svg",
-  "mono": "mono/perry-sport.svg",
-  "source": {
-   "type": "site-logo",
-   "license": "brand's own site",
-   "page": "https://www.sportsworld.nl/",
-   "wikidata": null
-  },
-  "available": [
-   "site-logo"
-  ],
-  "brand": "#ED0000",
-  "bg": "#ED0000",
-  "fg": "#FFFFFF",
-  "colours": {
-   "from": "logo",
-   "shape": "wide"
-  },
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
   "appIcon": null,
   "site": null,
-  "checks": [],
+  "moved": "sportsworld.nl",
+  "checks": [
+   "moved",
+   "missing"
+  ],
   "review": null
  },
  {
@@ -11221,6 +11498,7 @@
    "fg": "#164196",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11257,6 +11535,7 @@
   },
   "appIcon": "sources/anwb/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11271,22 +11550,33 @@
    "BE"
   ],
   "domains": [
-   "dillekamille.nl",
-   "dillekamille.be"
+   "dille-kamille.nl",
+   "dille-kamille.be",
+   "dille-kamille.com"
   ],
-  "mark": null,
-  "mono": null,
-  "source": null,
-  "available": [],
-  "brand": null,
-  "bg": null,
-  "fg": null,
-  "colours": null,
-  "appIcon": null,
+  "mark": "marks/dille-kamille.svg",
+  "mono": "mono/dille-kamille.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.dille-kamille.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": "sources/dille-kamille/app-icon.png",
   "site": null,
-  "checks": [
-   "missing"
-  ],
+  "moved": null,
+  "checks": [],
   "review": null
  },
  {
@@ -11323,6 +11613,7 @@
   },
   "appIcon": "sources/xenos/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11365,6 +11656,7 @@
    "fg": "#FFFEFE",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11402,6 +11694,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11443,6 +11736,7 @@
   },
   "appIcon": "sources/swiss-sense/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11486,6 +11780,7 @@
    "fg": "#191719",
    "match": true
   },
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11503,29 +11798,20 @@
    "flinders.nl",
    "flinders.be"
   ],
-  "mark": "marks/flinders.svg",
-  "mono": "mono/flinders.svg",
-  "source": {
-   "type": "site-icon",
-   "license": "brand's own site",
-   "page": "https://www.connox.be/",
-   "wikidata": null
-  },
-  "available": [
-   "site-icon",
-   "site-logo"
-  ],
-  "brand": "#000000",
-  "bg": "#000000",
-  "fg": "#FFFFFF",
-  "colours": {
-   "from": "logo",
-   "shape": "wordmark"
-  },
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
   "appIcon": null,
   "site": null,
+  "moved": "connox.be",
   "checks": [
-   "wordmark"
+   "moved",
+   "missing"
   ],
   "review": null
  },
@@ -11562,6 +11848,7 @@
   },
   "appIcon": "sources/trendhopper/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "traced",
    "heavy"
@@ -11603,6 +11890,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11642,6 +11930,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11686,6 +11975,7 @@
    "fg": "#020202",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11727,6 +12017,7 @@
    "fg": "#FBFCFB",
    "match": true
   },
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11764,6 +12055,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11805,6 +12097,7 @@
   },
   "appIcon": "sources/zooplus/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [],
   "review": null
  },
@@ -11842,6 +12135,7 @@
   },
   "appIcon": "sources/brekz/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11869,6 +12163,7 @@
   "colours": null,
   "appIcon": "sources/bruna/app-icon.png",
   "site": null,
+  "moved": null,
   "checks": [
    "missing"
   ],
@@ -11907,6 +12202,7 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
@@ -11945,9 +12241,2765 @@
   },
   "appIcon": null,
   "site": null,
+  "moved": null,
   "checks": [
    "wordmark"
   ],
+  "review": null
+ },
+ {
+  "id": "bringme",
+  "name": "Bringme",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "bringme.com"
+  ],
+  "mark": "marks/bringme.svg",
+  "mono": "mono/bringme.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.bringme.com/nl-nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#00FF00",
+  "bg": "#00FF00",
+  "fg": "#000000",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/bringme/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "packaly",
+  "name": "Packaly",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "packaly.com"
+  ],
+  "mark": "marks/packaly.svg",
+  "mono": "mono/packaly.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.packaly.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "hoogvliet",
+  "name": "Hoogvliet",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "hoogvliet.nl",
+   "hoogvliet.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": "#02AAE6",
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": "sources/hoogvliet/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "marley-spoon",
+  "name": "Marley Spoon",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "world"
+  ],
+  "domains": [
+   "marleyspoon.nl",
+   "marleyspoon.com"
+  ],
+  "mark": "marks/marley-spoon.svg",
+  "mono": "mono/marley-spoon.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://marleyspoon.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#FFFF01",
+  "bg": "#FFFF01",
+  "fg": "#585545",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/marley-spoon/app-icon.png",
+  "site": {
+   "bg": "#FFFF01",
+   "fg": "#585545",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "ekomenu",
+  "name": "Ekomenu",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "ekomenu.nl"
+  ],
+  "mark": "marks/ekomenu.svg",
+  "mono": "mono/ekomenu.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.ekomenu.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#B6E096",
+  "bg": "#B6E096",
+  "fg": "#000000",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/ekomenu/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "drankdozijn",
+  "name": "Drankdozijn",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "drankdozijn.nl",
+   "drankdozijn.be"
+  ],
+  "mark": "marks/drankdozijn.svg",
+  "mono": "mono/drankdozijn.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://drankdozijn.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#D30F1C",
+  "bg": "#D30F1C",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "wijnvoordeel",
+  "name": "Wijnvoordeel",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "wijnvoordeel.nl",
+   "wijnvoordeel.be"
+  ],
+  "mark": "marks/wijnvoordeel.svg",
+  "mono": "mono/wijnvoordeel.svg",
+  "source": {
+   "type": "site-trace",
+   "license": "brand's own site",
+   "page": "https://www.wijnvoordeel.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-trace"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "traced",
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "didi",
+  "name": "Didi",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "didi.nl"
+  ],
+  "mark": "marks/didi.svg",
+  "mono": "mono/didi.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.didi.nl/nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fg": "#727962",
+  "colours": {
+   "from": "app icon",
+   "shape": "wide"
+  },
+  "appIcon": "sources/didi/app-icon.png",
+  "site": {
+   "bg": "#FFFFFF",
+   "fg": "#727962",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "costes",
+  "name": "Costes",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "costesfashion.com"
+  ],
+  "mark": "marks/costes.svg",
+  "mono": "mono/costes.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.costesfashion.com/nl-nl/home",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fg": "#141414",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/costes/app-icon.png",
+  "site": {
+   "bg": "#FFFFFF",
+   "fg": "#141414",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "shoeby",
+  "name": "Shoeby",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "shoeby.nl",
+   "shoeby.be"
+  ],
+  "mark": "marks/shoeby.svg",
+  "mono": "mono/shoeby.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoeby-logo.svg",
+   "wikidata": "Q109186138"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fg": "#010101",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/shoeby/app-icon.png",
+  "site": {
+   "bg": "#FFFFFF",
+   "fg": "#010101",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "expresso",
+  "name": "Expresso",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "expresso.nl"
+  ],
+  "mark": "marks/expresso.svg",
+  "mono": "mono/expresso.svg",
+  "source": {
+   "type": "site-trace",
+   "license": "brand's own site",
+   "page": "https://www.expresso.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-trace"
+  ],
+  "brand": "#1D1D1B",
+  "bg": "#1D1D1B",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "traced",
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "claudia-strater",
+  "name": "Claudia Sträter",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "claudiastrater.com"
+  ],
+  "mark": "marks/claudia-strater.svg",
+  "mono": "mono/claudia-strater.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Claudia-strater-logo.svg",
+   "wikidata": "Q52903369"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "open32",
+  "name": "Open32",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "open32.nl"
+  ],
+  "mark": "marks/open32.svg",
+  "mono": "mono/open32.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.open32.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#ED1C24",
+  "bg": "#ED1C24",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/open32/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "mr-marvis",
+  "name": "MR MARVIS",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "mrmarvis.com"
+  ],
+  "mark": "marks/mr-marvis.svg",
+  "mono": "mono/mr-marvis.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi",
+   "site-render"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "miss-etam",
+  "name": "Miss Etam",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "missetam.nl"
+  ],
+  "mark": "marks/miss-etam.svg",
+  "mono": "mono/miss-etam.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.missetam.nl/nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#2B1054",
+  "bg": "#2B1054",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "steps",
+  "name": "Steps",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "steps.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "manfield",
+  "name": "Manfield",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "manfield.com"
+  ],
+  "mark": "marks/manfield.svg",
+  "mono": "mono/manfield.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.manfield.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fg": "#888888",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/manfield/app-icon.png",
+  "site": {
+   "bg": "#FFFFFF",
+   "fg": "#888888",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "schuurman",
+  "name": "Schuurman Schoenen",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "schuurman-schoenen.nl"
+  ],
+  "mark": "marks/schuurman.svg",
+  "mono": "mono/schuurman.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi",
+   "site-logo"
+  ],
+  "brand": "#303E47",
+  "bg": "#303E47",
+  "fg": "#FDFDFD",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/schuurman/app-icon.png",
+  "site": {
+   "bg": "#303E47",
+   "fg": "#FDFDFD",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "daily-paper",
+  "name": "Daily Paper",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "dailypaperclothing.com"
+  ],
+  "mark": "marks/daily-paper.svg",
+  "mono": "mono/daily-paper.svg",
+  "source": {
+   "type": "site-trace",
+   "license": "brand's own site",
+   "page": "https://dailypaperclothing.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-trace"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "traced",
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "filling-pieces",
+  "name": "Filling Pieces",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "fillingpieces.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.fillingpieces.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "invisible"
+  ],
+  "review": null
+ },
+ {
+  "id": "patta",
+  "name": "Patta",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "patta.nl"
+  ],
+  "mark": "marks/patta.svg",
+  "mono": "mono/patta.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://patta.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#EE1A25",
+  "bg": "#EE1A25",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "otrium",
+  "name": "Otrium",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "world"
+  ],
+  "domains": [
+   "otrium.nl",
+   "otrium.com"
+  ],
+  "mark": "marks/otrium.svg",
+  "mono": "mono/otrium.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi",
+   "site-icon"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "bimi",
+   "shape": "bimi"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "esprit",
+  "name": "Esprit",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "BE",
+   "world"
+  ],
+  "domains": [
+   "esprit.nl",
+   "esprit.com"
+  ],
+  "mark": "marks/esprit.svg",
+  "mono": "mono/esprit.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Esprit_Logo_neu.svg",
+   "wikidata": "Q532746"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "brand": "#BA0C2F",
+  "bg": "#BA0C2F",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "tommy-hilfiger",
+  "name": "Tommy Hilfiger",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "tommy.com"
+  ],
+  "mark": "marks/tommy-hilfiger.svg",
+  "mono": "mono/tommy-hilfiger.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tommy_hilfig_vectorlogo.svg",
+   "wikidata": "Q634881"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#000C2D",
+  "bg": "#02154E",
+  "fg": "#D61233",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/tommy-hilfiger/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "wibra",
+  "name": "Wibra",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "wibra.nl",
+   "wibra.be"
+  ],
+  "mark": "marks/wibra.svg",
+  "mono": "mono/wibra.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.wibra.nl/",
+   "wikidata": "Q943405"
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#F0291A",
+  "bg": "#EF2800",
+  "fg": "#FFE900",
+  "colours": {
+   "from": "app icon",
+   "shape": "wide"
+  },
+  "appIcon": "sources/wibra/app-icon.png",
+  "site": {
+   "bg": "#EF2800",
+   "fg": "#FFE900",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "big-bazar",
+  "name": "Big Bazar",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "bigbazar.eu"
+  ],
+  "mark": "marks/big-bazar.svg",
+  "mono": "mono/big-bazar.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Big_Bazar_Logo.svg",
+   "wikidata": "Q15873104"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "brand": "#FE5000",
+  "bg": "#FE5000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "normal",
+  "name": "Normal",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR"
+  ],
+  "domains": [
+   "normalstores.com",
+   "normal.nl"
+  ],
+  "mark": "marks/normal.svg",
+  "mono": "mono/normal.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.normalstores.com/nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#1D1D1B",
+  "bg": "#1D1D1B",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "flying-tiger",
+  "name": "Flying Tiger Copenhagen",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "flyingtiger.com"
+  ],
+  "mark": "marks/flying-tiger.svg",
+  "mono": "mono/flying-tiger.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://flyingtiger.com/",
+   "wikidata": "Q2786319"
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "sostrene-grene",
+  "name": "Søstrene Grene",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "sostrenegrene.com"
+  ],
+  "mark": "marks/sostrene-grene.svg",
+  "mono": "mono/sostrene-grene.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://sostrenegrene.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "brand": "#504139",
+  "bg": "#504139",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "tall"
+  },
+  "appIcon": "sources/sostrene-grene/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "lush",
+  "name": "Lush",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "lush.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "notino",
+  "name": "Notino",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "world"
+  ],
+  "domains": [
+   "notino.nl",
+   "notino.be"
+  ],
+  "mark": "marks/notino.svg",
+  "mono": "mono/notino.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "block"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "lookfantastic",
+  "name": "LOOKFANTASTIC",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "GB",
+   "world"
+  ],
+  "domains": [
+   "lookfantastic.nl",
+   "lookfantastic.com"
+  ],
+  "mark": "marks/lookfantastic.svg",
+  "mono": "mono/lookfantastic.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.lookfantastic.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#000014",
+  "bg": "#000014",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "myprotein",
+  "name": "Myprotein",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "GB",
+   "world"
+  ],
+  "domains": [
+   "myprotein.nl",
+   "myprotein.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://nl.myprotein.com/",
+   "wikidata": "Q20709719"
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "invisible"
+  ],
+  "review": null
+ },
+ {
+  "id": "bodyandfit",
+  "name": "Body & Fit",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE"
+  ],
+  "domains": [
+   "bodyandfit.com"
+  ],
+  "mark": "marks/bodyandfit.svg",
+  "mono": "mono/bodyandfit.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.bodyandfit.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#00314F",
+  "bg": "#00314F",
+  "fg": "#FEFEFE",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/bodyandfit/app-icon.png",
+  "site": {
+   "bg": "#00314F",
+   "fg": "#FEFEFE",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "xxl-nutrition",
+  "name": "XXL Nutrition",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "xxlnutrition.com"
+  ],
+  "mark": "marks/xxl-nutrition.svg",
+  "mono": "mono/xxl-nutrition.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi"
+  ],
+  "brand": "#DB2D27",
+  "bg": "#231F20",
+  "fg": "#DB2D27",
+  "colours": {
+   "from": "bimi",
+   "shape": "bimi"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "vitaminstore",
+  "name": "Vitaminstore",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "vitaminstore.nl"
+  ],
+  "mark": "marks/vitaminstore.svg",
+  "mono": "mono/vitaminstore.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": "Q123535847"
+  },
+  "available": [
+   "bimi",
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#FF6F00",
+  "bg": "#FF6F00",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/vitaminstore/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "pandora",
+  "name": "Pandora",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "pandora.net"
+  ],
+  "mark": "marks/pandora.svg",
+  "mono": "mono/pandora.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pandora_Logo_2019.svg",
+   "wikidata": "Q2241604"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "paradigit",
+  "name": "Paradigit",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "paradigit.nl"
+  ],
+  "mark": "marks/paradigit.svg",
+  "mono": "mono/paradigit.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.paradigit.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#44367C",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/paradigit/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "informatique",
+  "name": "Informatique",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "informatique.nl"
+  ],
+  "mark": "marks/informatique.svg",
+  "mono": "mono/informatique.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.informatique.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#016AB6",
+  "bg": "#016AB6",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/informatique/app-icon.png",
+  "site": {
+   "bg": "#016AB6",
+   "fg": "#FFFFFF",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "mobiel-nl",
+  "name": "Mobiel.nl",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "mobiel.nl"
+  ],
+  "mark": "marks/mobiel-nl.svg",
+  "mono": "mono/mobiel-nl.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi",
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#1D3A8F",
+  "bg": "#1A2B8F",
+  "fg": "#FF8717",
+  "colours": {
+   "from": "bimi",
+   "shape": "bimi"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "kpn",
+  "name": "KPN",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "kpn.com"
+  ],
+  "mark": "marks/kpn.svg",
+  "mono": "mono/kpn.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": "Q338633"
+  },
+  "available": [
+   "bimi",
+   "site-icon",
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#00C300",
+  "bg": "#00C300",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "bimi",
+   "shape": "bimi"
+  },
+  "appIcon": "sources/kpn/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "odido",
+  "name": "Odido",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "odido.nl"
+  ],
+  "mark": "marks/odido.svg",
+  "mono": "mono/odido.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.odido.nl",
+   "wikidata": "Q28406140"
+  },
+  "available": [
+   "simple-icons",
+   "site-logo"
+  ],
+  "brand": "#FBBA54",
+  "bg": "#000000",
+  "fg": "#FBBA54",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/odido/app-icon.png",
+  "site": {
+   "bg": "#000000",
+   "fg": "#FBBA54",
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "vodafone",
+  "name": "Vodafone",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "vodafone.nl",
+   "vodafone.com"
+  ],
+  "mark": "marks/vodafone.svg",
+  "mono": "mono/vodafone.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": "Q122141"
+  },
+  "available": [
+   "bimi",
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "brand": "#E60000",
+  "bg": "#E60000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "app icon",
+   "shape": "tall"
+  },
+  "appIcon": "sources/vodafone/app-icon.png",
+  "site": {
+   "bg": "#E60000",
+   "fg": "#FFFFFF",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "auping",
+  "name": "Auping",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE"
+  ],
+  "domains": [
+   "auping.com"
+  ],
+  "mark": "marks/auping.svg",
+  "mono": "mono/auping.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Auping-Logo.svg",
+   "wikidata": "Q1689453"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#00539F",
+  "bg": "#4766A0",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "goossens",
+  "name": "Goossens",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "goossens.nl"
+  ],
+  "mark": "marks/goossens.svg",
+  "mono": "mono/goossens.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.goossenswonen.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#492D23",
+  "bg": "#492D23",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "loods-5",
+  "name": "Loods 5",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "loods5.nl"
+  ],
+  "mark": "marks/loods-5.svg",
+  "mono": "mono/loods-5.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://loods5.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/loods-5/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "vidaxl",
+  "name": "vidaXL",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "vidaxl.nl",
+   "vidaxl.com"
+  ],
+  "mark": "marks/vidaxl.svg",
+  "mono": "mono/vidaxl.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.vidaxl.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#94087F",
+  "bg": "#94087F",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "app icon",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/vidaxl/app-icon.png",
+  "site": {
+   "bg": "#94087F",
+   "fg": null,
+   "match": true
+  },
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "lampenlicht",
+  "name": "Lampenlicht",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "lampenlicht.nl",
+   "lampenlicht.be"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "bakker-com",
+  "name": "Bakker",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR"
+  ],
+  "domains": [
+   "bakker.com"
+  ],
+  "mark": "marks/bakker-com.svg",
+  "mono": "mono/bakker-com.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://fr-fr.bakker.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#EF785E",
+  "bg": "#EF785E",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/bakker-com/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "fleurop",
+  "name": "Fleurop",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "fleurop.nl"
+  ],
+  "mark": "marks/fleurop.svg",
+  "mono": "mono/fleurop.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.fleurop.nl/",
+   "wikidata": "Q692179"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "brand": "#CAAD59",
+  "bg": "#000000",
+  "fg": "#CAAD59",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "bloomon",
+  "name": "Bloomon",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "BE"
+  ],
+  "domains": [
+   "bloomon.nl",
+   "bloomon.com"
+  ],
+  "mark": "marks/bloomon.svg",
+  "mono": "mono/bloomon.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.bloomon.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#121212",
+  "bg": "#121212",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/bloomon/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "top1toys",
+  "name": "Top1Toys",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "top1toys.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": null,
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "babypark",
+  "name": "Babypark",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "babypark.nl"
+  ],
+  "mark": "marks/babypark.svg",
+  "mono": "mono/babypark.svg",
+  "source": {
+   "type": "site-trace",
+   "license": "brand's own site",
+   "page": "https://www.babypark.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-trace"
+  ],
+  "brand": "#E2007A",
+  "bg": "#ED008C",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "traced",
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "baby-dump",
+  "name": "Baby-Dump",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "baby-dump.nl",
+   "babydump.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": "#2FA836",
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "plutosport",
+  "name": "Plutosport",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "plutosport.nl",
+   "plutosport.be"
+  ],
+  "mark": "marks/plutosport.svg",
+  "mono": "mono/plutosport.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.plutosport.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#E96D21",
+  "bg": "#E96D21",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "vanmoof",
+  "name": "VanMoof",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "vanmoof.com"
+  ],
+  "mark": "marks/vanmoof.svg",
+  "mono": "mono/vanmoof.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.vanmoof.com/nl-NL",
+   "wikidata": "Q5881409"
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#000000",
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "libris",
+  "name": "Libris",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "libris.nl"
+  ],
+  "mark": "marks/libris.svg",
+  "mono": "mono/libris.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://libris.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#ED1A21",
+  "bg": "#FFFFFF",
+  "fg": "#ED1A21",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "boekenvoordeel",
+  "name": "Boekenvoordeel",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "boekenvoordeel.nl"
+  ],
+  "mark": "marks/boekenvoordeel.svg",
+  "mono": "mono/boekenvoordeel.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.boekenvoordeel.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#E30613",
+  "bg": "#E30613",
+  "fg": "#FFFEFE",
+  "colours": {
+   "from": "app icon",
+   "shape": "tall"
+  },
+  "appIcon": "sources/boekenvoordeel/app-icon.png",
+  "site": {
+   "bg": "#E30613",
+   "fg": "#FFFEFE",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "readshop",
+  "name": "The Read Shop",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "readshop.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "brand": "#00AA13",
+  "bg": null,
+  "fg": null,
+  "colours": null,
+  "appIcon": "sources/readshop/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "primera",
+  "name": "Primera",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "primera.nl"
+  ],
+  "mark": "marks/primera.svg",
+  "mono": "mono/primera.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.primera.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#FFD400",
+  "bg": "#FFD400",
+  "fg": "#000000",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "pets-place",
+  "name": "Pets Place",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "petsplace.nl"
+  ],
+  "mark": "marks/pets-place.svg",
+  "mono": "mono/pets-place.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.petsplace.nl/",
+   "wikidata": "Q116951772"
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#DD0611",
+  "bg": "#DD0611",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "medpets",
+  "name": "Medpets",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "medpets.nl",
+   "medpets.be"
+  ],
+  "mark": "marks/medpets.svg",
+  "mono": "mono/medpets.svg",
+  "source": {
+   "type": "bimi",
+   "license": "brand's own (BIMI)",
+   "page": null,
+   "wikidata": null
+  },
+  "available": [
+   "bimi",
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#0C4879",
+  "bg": "#0C4879",
+  "fg": "#BAD1E7",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/medpets/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "ace-and-tate",
+  "name": "Ace & Tate",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "aceandtate.com"
+  ],
+  "mark": "marks/ace-and-tate.svg",
+  "mono": "mono/ace-and-tate.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ace_%26_Tate_Logo.svg",
+   "wikidata": "Q110516413"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#010202",
+  "bg": "#010202",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/ace-and-tate/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "pearle",
+  "name": "Pearle",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "pearle.nl"
+  ],
+  "mark": "marks/pearle.svg",
+  "mono": "mono/pearle.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.pearle.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#009878",
+  "bg": "#009778",
+  "fg": "#FEFFFF",
+  "colours": {
+   "from": "app icon",
+   "shape": "square"
+  },
+  "appIcon": "sources/pearle/app-icon.png",
+  "site": {
+   "bg": "#009778",
+   "fg": "#FEFFFF",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "hans-anders",
+  "name": "Hans Anders",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "hansanders.nl",
+   "hansanders.be"
+  ],
+  "mark": "marks/hans-anders.svg",
+  "mono": "mono/hans-anders.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Hans_Anders.svg",
+   "wikidata": "Q1884976"
+  },
+  "available": [
+   "wikidata-logo",
+   "site-logo"
+  ],
+  "brand": "#E42313",
+  "bg": "#E42313",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/hans-anders/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "specsavers",
+  "name": "Specsavers",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "GB",
+   "world"
+  ],
+  "domains": [
+   "specsavers.nl",
+   "specsavers.co.uk"
+  ],
+  "mark": "marks/specsavers.svg",
+  "mono": "mono/specsavers.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Specsavers_logo.svg",
+   "wikidata": "Q2000610"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "brand": "#18995D",
+  "bg": "#18995D",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "vistaprint",
+  "name": "Vistaprint",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "vistaprint.nl",
+   "vistaprint.com"
+  ],
+  "mark": "marks/vistaprint.svg",
+  "mono": "mono/vistaprint.svg",
+  "source": {
+   "type": "site-logo",
+   "license": "brand's own site",
+   "page": "https://www.vistaprint.nl/",
+   "wikidata": "Q2128566"
+  },
+  "available": [
+   "site-logo"
+  ],
+  "brand": "#006196",
+  "bg": "#006196",
+  "fg": "#6ECFF5",
+  "colours": {
+   "from": "logo",
+   "shape": "wide"
+  },
+  "appIcon": null,
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "albelli",
+  "name": "albelli",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "albelli.nl",
+   "albelli.be"
+  ],
+  "mark": "marks/albelli.svg",
+  "mono": "mono/albelli.svg",
+  "source": {
+   "type": "site-render",
+   "license": "brand's own site",
+   "page": "https://www.albelli.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-render"
+  ],
+  "brand": "#F4633A",
+  "bg": "#F4633A",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/albelli/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "smartphoto",
+  "name": "smartphoto",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "smartphoto.nl",
+   "smartphoto.be"
+  ],
+  "mark": "marks/smartphoto.svg",
+  "mono": "mono/smartphoto.svg",
+  "source": {
+   "type": "site-trace",
+   "license": "brand's own site",
+   "page": "https://www.smartphoto.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-trace"
+  ],
+  "brand": "#1B97CF",
+  "bg": "#1B97CF",
+  "fg": "#1E334A",
+  "colours": {
+   "from": "logo",
+   "shape": "wordmark"
+  },
+  "appIcon": "sources/smartphoto/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [
+   "traced",
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "drukwerkdeal",
+  "name": "Drukwerkdeal",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "drukwerkdeal.nl",
+   "drukwerkdeal.be"
+  ],
+  "mark": "marks/drukwerkdeal.svg",
+  "mono": "mono/drukwerkdeal.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.drukwerkdeal.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "brand": "#E8712C",
+  "bg": "#E8712C",
+  "fg": "#FFFFFF",
+  "colours": {
+   "from": "logo",
+   "shape": "square"
+  },
+  "appIcon": "sources/drukwerkdeal/app-icon.png",
+  "site": null,
+  "moved": null,
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "helloprint",
+  "name": "Helloprint",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "world"
+  ],
+  "domains": [
+   "helloprint.nl",
+   "helloprint.com"
+  ],
+  "mark": "marks/helloprint.svg",
+  "mono": "mono/helloprint.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.helloprint.com/nl-nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon",
+   "site-logo"
+  ],
+  "brand": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fg": "#252222",
+  "colours": {
+   "from": "app icon",
+   "shape": "square"
+  },
+  "appIcon": "sources/helloprint/app-icon.png",
+  "site": {
+   "bg": "#FFFFFF",
+   "fg": "#252222",
+   "match": true
+  },
+  "moved": null,
+  "checks": [],
   "review": null
  }
 ]

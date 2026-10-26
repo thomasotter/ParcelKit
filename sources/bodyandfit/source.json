@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.bodyandfit.com/cdn/shop/files/Body_Fit-line-white.svg?v=1778490608&width=300",
+      "page": "https://www.bodyandfit.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bodyandfit.com/",
+    "colours": {
+      "theme": "#F3EEE5"
+    },
+    "logo": "https://www.bodyandfit.com/cdn/shop/files/Body_Fit-line-white.svg?v=1778490608&width=300",
+    "app": "https://www.bodyandfit.com/cdn/shop/files/B_F-favicon.png?crop=center&height=180&v=1785943896&width=180"
+  },
+  "bimi": null
+}

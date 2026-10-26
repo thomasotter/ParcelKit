@@ -149,6 +149,7 @@ const CHECKS = {
   'site-differs': "Colours differ from the app icon on the brand's site",
   traced: 'Traced from a PNG logo on the site; check the shapes',
   edge: 'The edge of the tile is not one colour, like a frame or strips',
+  moved: "The brand's site sends you to another site, so the brand may be gone or renamed",
 }
 const regions = new Intl.DisplayNames(['en'], { type: 'region' })
 const place = c => c === 'world' ? 'Worldwide' : regions.of(c)

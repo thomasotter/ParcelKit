@@ -1,11 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
+  "files": {
+    "site-render": {
+      "url": "https://www.intertoys.nl/",
+      "page": "https://www.intertoys.nl/",
+      "license": "brand's own site"
+    }
+  },
   "site": {
     "tried": "2026-10-26",
     "page": "https://www.intertoys.nl/",
     "colours": {},
-    "logo": null
+    "logo": null,
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }
