@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://aeropost.com/_vercel/image?url=%2Fimages%2Fredesign%2FLogo.svg&w=1536&q=100",
+      "page": "https://aeropost.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://aeropost.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://aeropost.com/apple-touch-icon.png"
+  },
+  "bimi": null
+}

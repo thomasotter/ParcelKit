@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Logo_-_Po%C8%99ta_Moldovei.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_-_Po%C8%99ta_Moldovei.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.posta.md/ro",
+      "page": "https://www.posta.md/ro",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q2085731",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posta.md/ro",
+    "colours": {},
+    "logo": "https://www.posta.md/ro"
+  },
+  "bimi": null
+}

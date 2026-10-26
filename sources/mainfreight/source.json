@@ -1,0 +1,21 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.mainfreight.com/mf/img/favicon/safari-pinned-tab.svg",
+      "page": "https://www.mainfreight.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mainfreight.com/",
+    "colours": {
+      "pinned": "#0060AA"
+    },
+    "logo": null,
+    "app": "https://www.mainfreight.com/mf/img/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
+}

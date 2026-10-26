@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://api-v1.savarexpress.com.pe/web_dev/wp-content/uploads/2025/01/blanco-300x84-1.png",
+      "page": "https://www.savarexpress.com.pe/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.savarexpress.com.pe/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.savarexpress.com.pe/wp-content/uploads/2025/01/favicon-32x32-1.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

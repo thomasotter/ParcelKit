@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://dao.as/wp-content/uploads/2024/01/DAO-logo-1.svg",
+      "page": "https://dao.as/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://dao.as/",
+    "colours": {},
+    "logo": "https://dao.as/wp-content/uploads/2024/01/DAO-logo-1.svg",
+    "app": "https://dao.as/wp-content/uploads/2024/02/cropped-favicon1-192x192.png"
+  },
+  "bimi": null
+}

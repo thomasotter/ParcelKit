@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.mandae.com.br/wp-content/uploads/2024/07/logo-mandae_.webp",
+      "page": "https://www.mandae.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mandae.com.br/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.mandae.com.br/wp-content/uploads/2024/07/favicon-mandae.webp",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

@@ -7,11 +7,6 @@
       "license": "CC BY-SA 4.0",
       "skipped": "not an SVG"
     },
-    "site-logo": {
-      "url": "https://www.seur.com/images/svg/logo-miseur.svg",
-      "page": "https://www.seur.com/es/index.html",
-      "license": "brand's own site"
-    },
     "bimi": {
       "url": "https://www.seur.com/bimi/seur_bimi.svg",
       "domain": "seur.com",
@@ -21,9 +16,10 @@
   "wikidata": "Q9076554",
   "site": {
     "tried": "2026-10-26",
-    "page": "https://www.seur.com/es/index.html",
+    "page": "https://www.seur.com/",
     "colours": {},
-    "logo": "https://www.seur.com/images/svg/logo-miseur.svg"
+    "logo": null,
+    "rendered": "2026-10-26"
   },
   "bimi": "https://www.seur.com/bimi/seur_bimi.svg"
 }

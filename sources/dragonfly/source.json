@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://dragonflyshipping.ca/en/",
+      "page": "https://dragonflyshipping.ca/en/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://dragonflyshipping.ca/favicon.svg",
+      "page": "https://dragonflyshipping.ca/en/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://dragonflyshipping.ca/en/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#000000"
+    },
+    "logo": "https://dragonflyshipping.ca/en/",
+    "app": "https://dragonflyshipping.ca/apple-touch-icon.png"
+  },
+  "bimi": null
+}

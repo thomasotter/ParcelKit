@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://postapanduri.ro/wp-content/themes/postapanduri/fav/safari-pinned-tab.svg",
+      "page": "https://postapanduri.ro/ro/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://postapanduri.ro/ro/",
+    "colours": {
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://postapanduri.ro/wp-content/themes/postapanduri/fav/apple-touch-icon.png"
+  },
+  "bimi": null
+}

@@ -132,7 +132,7 @@ input[type=color] { width:28px; height:28px; padding:0; border:1px solid var(--l
   <h1>parcelkit</h1>
   <input id="q" class="field" type="search" placeholder="Search" aria-label="Search">
   <div class="seg" role="group" aria-label="Kind">
-    <button data-kind="" aria-pressed="true">All</button><button data-kind="carrier" aria-pressed="false">Carriers</button><button data-kind="shop" aria-pressed="false">Shops</button>
+    <button data-kind="" aria-pressed="true">All</button><button data-kind="carrier" aria-pressed="false">Carriers</button><button data-kind="shop" aria-pressed="false">Shops</button><button data-kind="platform" aria-pressed="false">Platforms</button>
   </div>
   <select id="country" class="field" aria-label="Country"><option value="">All countries</option></select>
   <button id="compare" class="field toggle" aria-pressed="false">Compare with site</button>

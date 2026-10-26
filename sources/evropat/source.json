@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://evropat.bg/wp-content/plugins/gtranslate/flags/svg/bg.svg",
+      "page": "https://evropat.bg/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://evropat.bg/",
+    "colours": {},
+    "logo": null,
+    "app": "https://evropat.bg/wp-content/uploads/2026/09/cropped-logo_evropat_website-192x192.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

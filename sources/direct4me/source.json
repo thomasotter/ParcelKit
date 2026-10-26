@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.direct4.me/",
+      "page": "https://www.direct4.me/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.direct4.me/favicon.svg",
+      "page": "https://www.direct4.me/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.direct4.me/",
+    "colours": {
+      "theme": "#00B1C5",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.direct4.me/",
+    "app": "https://www.direct4.me/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

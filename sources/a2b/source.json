@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://a2b.ba/wp-content/themes/a2b.ba/assets/images/logo.svg",
+      "page": "https://a2b.ba/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://a2b.ba/wp-content/themes/a2b.ba/assets/images/favicon.svg",
+      "page": "https://a2b.ba/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://a2b.ba/",
+    "colours": {
+      "manifestTheme": "#000000",
+      "manifestBackground": "#FFFAFA"
+    },
+    "logo": "https://a2b.ba/wp-content/themes/a2b.ba/assets/images/logo.svg",
+    "app": "https://a2b.ba/wp-content/themes/a2b.ba/assets/images/apple-touch-icon.png"
+  },
+  "bimi": null
+}

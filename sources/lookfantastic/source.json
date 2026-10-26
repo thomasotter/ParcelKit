@@ -1,7 +1,7 @@
 {
   "fetched": "2026-10-26",
   "files": {
-    "site-logo": {
+    "site-render": {
       "url": "https://www.lookfantastic.nl/",
       "page": "https://www.lookfantastic.nl/",
       "license": "brand's own site"
@@ -11,7 +11,8 @@
     "tried": "2026-10-26",
     "page": "https://www.lookfantastic.nl/",
     "colours": {},
-    "logo": "https://www.lookfantastic.nl/"
+    "logo": null,
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }

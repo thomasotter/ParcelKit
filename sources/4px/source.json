@@ -1,12 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
+  "files": {
+    "site-trace": {
+      "url": "https://www.4px.com/image/index-top-logo.png",
+      "page": "https://www.4px.com/view/index.html",
+      "license": "brand's own site"
+    }
+  },
   "site": {
     "tried": "2026-10-26",
     "page": "https://www.4px.com/",
     "colours": {},
-    "logo": null,
-    "rendered": "2026-10-26"
+    "logo": null
   },
   "bimi": null
 }

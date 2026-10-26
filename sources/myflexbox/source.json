@@ -1,0 +1,26 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Myflexbox-logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Myflexbox-logo.svg",
+      "license": "CC0"
+    },
+    "site-logo": {
+      "url": "https://www.myflexbox.com/wp-content/themes/myflexbox/img/myflexbox-logo.svg",
+      "page": "https://www.myflexbox.com/de-de/?choose_country=true",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q117313525",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.myflexbox.com/de-de/?choose_country=true",
+    "colours": {
+      "theme": "#2479C6"
+    },
+    "logo": "https://www.myflexbox.com/wp-content/themes/myflexbox/img/myflexbox-logo.svg",
+    "app": "https://www.myflexbox.com/wp-content/uploads/2023/09/favicon-300x300.png"
+  },
+  "bimi": null
+}

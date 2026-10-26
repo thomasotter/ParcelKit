@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.braspress.com/wp-content/themes/braspress/img/braspress-logo.png",
+      "page": "https://www.braspress.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.braspress.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.aks.rs/wp-content/themes/aks/assets/images/svg/logo.svg",
+      "page": "https://www.aks.rs/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.aks.rs/",
+    "colours": {},
+    "logo": "https://www.aks.rs/wp-content/themes/aks/assets/images/svg/logo.svg",
+    "app": "https://www.aks.rs/wp-content/uploads/2017/05/cropped-favicon.png"
+  },
+  "bimi": null
+}

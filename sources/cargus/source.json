@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/CG_LOGO_OGB_RGB_%281%29.png",
+      "page": "https://commons.wikimedia.org/wiki/File:CG_LOGO_OGB_RGB_(1).png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.cargus.ro/wp-content/uploads/image-7.svg",
+      "page": "https://www.cargus.ro/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.cargus.ro/wp-content/uploads/cargus-bimi.svg",
+      "domain": "cargus.ro",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q12723442",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.cargus.ro/",
+    "colours": {},
+    "logo": "https://www.cargus.ro/wp-content/uploads/image-7.svg"
+  },
+  "bimi": "https://www.cargus.ro/wp-content/uploads/cargus-bimi.svg"
+}

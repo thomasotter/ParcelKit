@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "passport",
+      "title": "Passport",
+      "hex": "34E27A",
+      "source": "https://www.passportjs.org",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-logo": {
+      "url": "https://passportglobal.com/wp-content/uploads/2025/10/logo-footer-new.svg",
+      "page": "https://passportglobal.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://passport-website.s3.us-west-2.amazonaws.com/vmc/passport_global_inc_1393480461.svg",
+      "domain": "passportglobal.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://passportglobal.com/",
+    "colours": {},
+    "logo": "https://passportglobal.com/wp-content/uploads/2025/10/logo-footer-new.svg",
+    "app": "https://passportglobal.com/wp-content/uploads/2024/12/cropped-passport-fav-icon-192x192.webp"
+  },
+  "bimi": "https://passport-website.s3.us-west-2.amazonaws.com/vmc/passport_global_inc_1393480461.svg"
+}

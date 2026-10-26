@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.sat.ua/wp-content/themes/sat/img/logo.svg",
+      "page": "https://www.sat.ua/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sat.ua/",
+    "colours": {},
+    "logo": "https://www.sat.ua/wp-content/themes/sat/img/logo.svg",
+    "app": "https://www.sat.ua/wp-content/uploads/2022/08/cropped-favicon-192x192.png"
+  },
+  "bimi": null
+}

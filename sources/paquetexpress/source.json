@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.paquetexpress.com.mx/",
+      "page": "https://www.paquetexpress.com.mx/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.paquetexpress.com.mx/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.paquetexpress.com.mx/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

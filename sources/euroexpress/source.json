@@ -1,0 +1,21 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.euroexpress.ba/",
+      "page": "https://www.euroexpress.ba/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.euroexpress.ba/",
+    "colours": {
+      "theme": "#000000",
+      "manifestTheme": "#000000",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null
+  },
+  "bimi": null
+}

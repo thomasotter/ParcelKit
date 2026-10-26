@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.post.lt/themes/posttheme/images/logo.svg",
+      "page": "https://www.post.lt/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.post.lt/themes/posttheme/images/icons/favicon.svg",
+      "domain": "post.lt",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.lt/",
+    "colours": {
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FEDB00",
+      "manifestBackground": "#FEDB00"
+    },
+    "logo": "https://www.post.lt/themes/posttheme/images/logo.svg",
+    "app": "https://www.post.lt/android-chrome-192x192.png"
+  },
+  "bimi": "https://www.post.lt/themes/posttheme/images/icons/favicon.svg"
+}

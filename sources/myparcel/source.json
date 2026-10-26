@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.myparcel.com/images/logo.svg",
+      "page": "https://www.myparcel.com/nl-NL/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.myparcel.com/images/favicon.svg",
+      "page": "https://www.myparcel.com/nl-NL/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.myparcel.com/nl-NL/",
+    "colours": {},
+    "logo": "https://www.myparcel.com/images/logo.svg",
+    "app": "https://www.myparcel.com/images/apple-touch-icon.png"
+  },
+  "bimi": null
+}

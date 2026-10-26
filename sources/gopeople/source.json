@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.gopeople.com.au/wp-content/themes/gopeople/images/logo.png?v=2",
+      "page": "https://www.gopeople.com.au/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.gopeople.com.au/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.gopeople.com.au/wp-content/themes/gopeople/images/apple-touch-icon-precomposed.png?x80189"
+  },
+  "bimi": null
+}

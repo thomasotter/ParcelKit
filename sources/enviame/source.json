@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://enviame.io/wp-content/uploads/2025/05/logo-enviame-light-v3-mobile.svg",
+      "page": "https://enviame.io/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://enviame.io/",
+    "colours": {},
+    "logo": "https://enviame.io/wp-content/uploads/2025/05/logo-enviame-light-v3-mobile.svg",
+    "app": "https://enviame.io/wp-content/uploads/2024/11/cropped-logo-enviame-dark-1-192x192.png"
+  },
+  "bimi": null
+}

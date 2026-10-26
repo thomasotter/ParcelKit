@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Id6zutmH23.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Id6zutmH23.png",
+      "license": "CC0",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.foxpost.hu/img/svg/how-to.svg",
+      "page": "https://www.foxpost.hu/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q126538316",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.foxpost.hu/",
+    "colours": {},
+    "logo": "https://www.foxpost.hu/img/svg/how-to.svg",
+    "app": "https://www.foxpost.hu/android-icon-192x192.png"
+  },
+  "bimi": null
+}

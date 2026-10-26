@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.acscourier.net/lib/cms/img/logo.svg",
+      "page": "https://www.acscourier.net/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.acscourier.net/",
+    "colours": {},
+    "logo": "https://www.acscourier.net/lib/cms/img/logo.svg",
+    "app": "https://www.acscourier.net/apple-touch-icon.png"
+  },
+  "bimi": null
+}

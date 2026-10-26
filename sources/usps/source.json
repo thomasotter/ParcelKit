@@ -17,11 +17,6 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/USPS_-_Color_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:USPS_-_Color_Logo.svg",
       "license": "Public domain"
-    },
-    "site-logo": {
-      "url": "https://www.usps.com/assets/images/election-mail-logo.svg",
-      "page": "https://www.usps.com/",
-      "license": "brand's own site"
     }
   },
   "wikidata": "Q668687",
@@ -29,7 +24,7 @@
     "tried": "2026-10-26",
     "page": "https://www.usps.com/",
     "colours": {},
-    "logo": "https://www.usps.com/assets/images/election-mail-logo.svg"
+    "logo": null
   },
   "bimi": null
 }

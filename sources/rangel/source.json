@@ -1,0 +1,26 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Logo_Rangel.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Rangel.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.rangel.com/fotos/solucoes_medida/solucoes_logisticas_globais_feiras_comerciais_icon_rangel_21068768295c4f2ad634fb8.svg",
+      "page": "https://www.rangel.com/pt/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q10291908",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rangel.com/pt/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://www.rangel.com/fotos/solucoes_medida/solucoes_logisticas_globais_feiras_comerciais_icon_rangel_21068768295c4f2ad634fb8.svg",
+    "app": "https://www.rangel.com/temas/rangel/favicon/android-icon-192x192.png"
+  },
+  "bimi": null
+}

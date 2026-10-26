@@ -1,12 +1,16 @@
 {
   "name": "parcelkit",
-  "version": "1.0.0",
-  "description": "Carriers and shops worldwide with square brand marks",
+  "version": "2.0.0",
+  "description": "Carriers, shops and shipping platforms: square brand tiles, colours, and how to recognise them in mail and follow a parcel",
   "scripts": {
     "fetch": "node scripts/fetch.mjs",
-    "build": "node scripts/build.mjs && node scripts/check.mjs",
+    "build": "node scripts/build.mjs && node scripts/check.mjs && node scripts/package.mjs",
     "review": "node scripts/review.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "package": "node scripts/package.mjs",
+    "site": "node scripts/site.mjs",
+    "changelog": "node scripts/changelog.mjs",
+    "test": "node --test scripts/*.test.mjs && swift test"
   },
   "author": "",
   "license": "ISC",
@@ -18,5 +22,25 @@
     "svg-path-bbox": "^2.1.0",
     "svgo": "^4.1.0"
   },
-  "private": true
+  "private": true,
+  "type": "module",
+  "main": "js/index.js",
+  "types": "js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./js/index.d.ts",
+      "default": "./js/index.js"
+    },
+    "./marks/*": "./marks/*",
+    "./symbols/*": "./symbols/*",
+    "./mono/*": "./mono/*",
+    "./index.json": "./index.json"
+  },
+  "files": [
+    "js",
+    "marks",
+    "symbols",
+    "mono",
+    "index.json"
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://mensajerosurbanos.com/wp-content/uploads/2021/05/header-LOGO_MU-3-1536x430.png",
+      "page": "https://mensajerosurbanos.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://mensajerosurbanos.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://cdn-bkt-prd.s3.us-west-2.amazonaws.com/mu-website/uploads/2022/05/06111750/Nuevo-icono-app-23-1-450x450.png"
+  },
+  "bimi": null
+}

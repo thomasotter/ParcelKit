@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.moova.io/img/misc-hero-02.svg",
+      "page": "https://www.moova.io/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.moova.io/",
+    "colours": {
+      "theme": "#3172F6"
+    },
+    "logo": "https://www.moova.io/img/misc-hero-02.svg",
+    "app": "https://www.moova.io/cropped-icono_moova-192x192.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.delnext.com/includes/templates/delnext/images/delnext_logotype.png",
+      "page": "https://www.delnext.com/NL/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.delnext.com/NL/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

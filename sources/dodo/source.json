@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.idodo.cz/wp-content/themes/inveo/img/logo_white.svg",
+      "page": "https://www.idodo.cz/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.idodo.cz/",
+    "colours": {
+      "theme": "#25A791"
+    },
+    "logo": "https://www.idodo.cz/wp-content/themes/inveo/img/logo_white.svg",
+    "app": "https://www.idodo.cz/wp-content/uploads/2022/06/favicon.png"
+  },
+  "bimi": null
+}

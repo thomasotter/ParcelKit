@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://depo.sk/engine/wp-content/uploads/2020/07/logo-1.svg",
+      "page": "https://depo.sk/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://depo.sk/",
+    "colours": {
+      "theme": "#F36A10"
+    },
+    "logo": "https://depo.sk/engine/wp-content/uploads/2020/07/logo-1.svg",
+    "app": "https://depo.sk/engine/wp-content/uploads/2020/08/cropped-depo-favicon-192x192.png"
+  },
+  "bimi": null
+}

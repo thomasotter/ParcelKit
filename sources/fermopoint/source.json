@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo_BRT.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_BRT.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.fermopoint.it/content/favicons/safari-pinned-tab.svg",
+      "page": "https://www.fermopoint.it/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q134698656",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.fermopoint.it/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.fermopoint.it/Content/favicons/android-chrome-256x256.png"
+  },
+  "bimi": null
+}

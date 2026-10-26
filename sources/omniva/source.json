@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Omniva_lockup_horizontal_orange.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Omniva_lockup_horizontal_orange.svg",
+      "license": "CC BY-SA 4.0"
+    },
+    "site-logo": {
+      "url": "https://www.omniva.ee/wp-content/uploads/sites/6/2024/10/Location-1.svg",
+      "page": "https://www.omniva.ee/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q282457",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.omniva.ee/",
+    "colours": {},
+    "logo": "https://www.omniva.ee/wp-content/uploads/sites/6/2024/10/Location-1.svg",
+    "app": "https://www.omniva.ee/wp-content/uploads/sites/7/2024/02/logo-sign.png"
+  },
+  "bimi": null
+}

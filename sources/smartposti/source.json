@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Smartpost_Itella_pakimajake.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Smartpost_Itella_pakimajake.jpg",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-trace": {
+      "url": "https://www.smartposti.ee/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fdvxpcmq06s7e%2F5LDF7M5UltxLRSteji1IIj%2F66fc61b81e453d12d154fcaceec04e42%2FLogo_SmartPosti.png&w=1920&q=75",
+      "page": "https://www.smartposti.ee/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q7543889",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.smartposti.ee/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

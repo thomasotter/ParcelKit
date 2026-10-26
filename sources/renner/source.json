@@ -10,9 +10,12 @@
   "wikidata": "Q3064071",
   "site": {
     "tried": "2026-10-26",
-    "page": null,
-    "colours": {},
-    "logo": null
+    "page": "https://www.lojasrenner.com.br/",
+    "colours": {
+      "theme": "#000000"
+    },
+    "logo": null,
+    "app": "https://www.lojasrenner.com.br/sr/static/img/logo192.png"
   },
   "bimi": null
 }

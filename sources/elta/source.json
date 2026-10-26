@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.elta.gr/allimages/uploads/media/home/eshop.svg",
+      "page": "https://www.elta.gr/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.elta.gr/",
+    "colours": {},
+    "logo": "https://www.elta.gr/allimages/uploads/media/home/eshop.svg"
+  },
+  "bimi": null
+}

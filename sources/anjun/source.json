@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.anjun.com.br/images/figma/shared/logo.svg",
+      "page": "https://www.anjun.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.anjun.com.br/",
+    "colours": {
+      "theme": "#00A83A"
+    },
+    "logo": "https://www.anjun.com.br/images/figma/shared/logo.svg"
+  },
+  "bimi": null
+}

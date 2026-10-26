@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.posta.ba/wp-content/uploads/2023/05/logo.svg",
+      "page": "https://www.posta.ba/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posta.ba/",
+    "colours": {
+      "theme": "#034EA2"
+    },
+    "logo": "https://www.posta.ba/wp-content/uploads/2023/05/logo.svg",
+    "app": "https://www.posta.ba/wp-content/uploads/2021/10/favicon-posta.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://simpliroute.cdn.prismic.io/simpliroute/aCrvFidWJ-7kSRcg_borderimage.svg?fit=max&w=640&q=100",
+      "page": "https://simpliroute.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://app2.simpliroute.com/isotipo.svg",
+      "domain": "simpliroute.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://simpliroute.com/",
+    "colours": {},
+    "logo": "https://simpliroute.cdn.prismic.io/simpliroute/aCrvFidWJ-7kSRcg_borderimage.svg?fit=max&w=640&q=100"
+  },
+  "bimi": "https://app2.simpliroute.com/isotipo.svg"
+}

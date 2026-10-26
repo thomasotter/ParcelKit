@@ -1,0 +1,21 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.magaluentregas.com.br/assets/brand/logo.svg",
+      "page": "https://www.magaluentregas.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.magaluentregas.com.br/",
+    "colours": {
+      "manifestTheme": "#0086FF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.magaluentregas.com.br/assets/brand/logo.svg",
+    "app": "https://www.magaluentregas.com.br/opengraph-image.png"
+  },
+  "bimi": null
+}

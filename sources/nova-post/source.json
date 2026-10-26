@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://novapost.com/",
+      "page": "https://novapost.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://novapost.com/",
+    "colours": {
+      "theme": "#DA291C",
+      "manifestTheme": "#DA291C",
+      "manifestBackground": "#DA291C"
+    },
+    "logo": null,
+    "app": "https://novapost.com/_np-app-landing/icons/icon_512x512.b439b6.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

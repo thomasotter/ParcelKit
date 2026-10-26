@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://d3l1z5okzzh87y.cloudfront.net/a1d0841644f6/assets/pages/press/logo-cbc-ae77eca470c56cbfe2be6ca8068487645b24dab62cbd0598386a1b00973e7055.svg",
+      "page": "https://chitchats.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://chitchats.com/safari-pinned-tab.svg",
+      "page": "https://chitchats.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://chitchats.com/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#DC2B35",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://d3l1z5okzzh87y.cloudfront.net/a1d0841644f6/assets/pages/press/logo-cbc-ae77eca470c56cbfe2be6ca8068487645b24dab62cbd0598386a1b00973e7055.svg",
+    "app": "https://chitchats.com/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://generoso.com.br/dashboard/images/logo-generoso.svg",
+      "page": "https://generoso.com.br/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://generoso.com.br/",
+    "colours": {},
+    "logo": "https://generoso.com.br/dashboard/images/logo-generoso.svg"
+  },
+  "bimi": null
+}

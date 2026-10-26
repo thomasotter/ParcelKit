@@ -7,7 +7,7 @@
       "license": "Public domain",
       "skipped": "not an SVG"
     },
-    "site-logo": {
+    "site-render": {
       "url": "https://nl.myprotein.com/",
       "page": "https://nl.myprotein.com/",
       "license": "brand's own site"
@@ -18,7 +18,8 @@
     "tried": "2026-10-26",
     "page": "https://nl.myprotein.com/",
     "colours": {},
-    "logo": "https://nl.myprotein.com/"
+    "logo": null,
+    "rendered": "2026-10-26"
   },
   "bimi": null
 }

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Posta_Romana_2025.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Posta_Romana_2025.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q283175",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posta-romana.ro/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.posta-romana.ro/apple-touch-icon.png"
+  },
+  "bimi": null
+}

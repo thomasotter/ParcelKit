@@ -1,0 +1,36 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "shopify",
+      "title": "Shopify",
+      "hex": "7AB55C",
+      "source": "https://www.shopify.com/brand-assets",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopify_logo_2018.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shopify_logo_2018.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/d9340911ca8c679b148dd4a205ad2ffa.svg",
+      "page": "https://www.shopify.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8833b699-1227-41ee-b185-cc2d9a08e213.svg",
+      "domain": "shopify.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q7501150",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.shopify.com/",
+    "colours": {},
+    "logo": "https://cdn.shopify.com/b/shopify-brochure2-assets/d9340911ca8c679b148dd4a205ad2ffa.svg",
+    "app": "https://cdn.shopify.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png"
+  },
+  "bimi": "https://vmc.digicert.com/8833b699-1227-41ee-b185-cc2d9a08e213.svg"
+}

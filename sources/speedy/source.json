@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.speedy.bg/public/assets/images/logo.svg",
+      "page": "https://www.speedy.bg/bg",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://services.speedy.bg/htmlMessages/images/DPD_LOGO.svg",
+      "domain": "speedy.bg",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.speedy.bg/bg",
+    "colours": {},
+    "logo": "https://www.speedy.bg/public/assets/images/logo.svg",
+    "app": "https://www.speedy.bg/apple-touch-icon.png"
+  },
+  "bimi": "https://services.speedy.bg/htmlMessages/images/DPD_LOGO.svg"
+}

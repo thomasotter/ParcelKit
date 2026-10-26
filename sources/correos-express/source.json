@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.correosexpress.es/content/dam/cex-site/imagenes/pictogramas-color/icono_gestion_incidencias.svg",
+      "page": "https://www.correosexpress.es/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.correosexpress.es/",
+    "colours": {},
+    "logo": "https://www.correosexpress.es/content/dam/cex-site/imagenes/pictogramas-color/icono_gestion_incidencias.svg",
+    "app": "https://www.correosexpress.es/content/dam/cex-site/imagenes/recursos-codigo/cex-favicon.png"
+  },
+  "bimi": null
+}

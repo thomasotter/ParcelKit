@@ -1,0 +1,26 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.spring-gds.com/static/spring/images/logo-h-xs.e5b18c2d06bb.svg",
+      "page": "https://www.spring-gds.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.eu.dmarcmanager.app/eu-m9sha5zi/default/spring-gds.svg",
+      "domain": "spring-gds.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.spring-gds.com/",
+    "colours": {
+      "manifestTheme": "#CC3300",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.spring-gds.com/static/spring/images/logo-h-xs.e5b18c2d06bb.svg",
+    "app": "https://www.spring-gds.com/static/spring/favicons/android-chrome-512x512.png"
+  },
+  "bimi": "https://bimi.eu.dmarcmanager.app/eu-m9sha5zi/default/spring-gds.svg"
+}

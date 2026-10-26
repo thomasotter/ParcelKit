@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nova_Poshta_2022_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Nova_Poshta_2022_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-render": {
+      "url": "https://site-assets.novapost.com/039de000-9b95-40a4-9fd7-f62308a9229a.svg",
+      "page": "https://novaposhta.ua/",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://site-assets.novapost.com/039de000-9b95-40a4-9fd7-f62308a9229a.svg",
+      "page": "https://novaposhta.ua/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://novaposhta.ua/_np-app-static/favicon.svg",
+      "page": "https://novaposhta.ua/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q12133863",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://novaposhta.ua/",
+    "colours": {},
+    "logo": "https://site-assets.novapost.com/039de000-9b95-40a4-9fd7-f62308a9229a.svg"
+  },
+  "bimi": null
+}

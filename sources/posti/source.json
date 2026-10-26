@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Posti_Group.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Posti_Group.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.posti.fi/",
+      "page": "https://www.posti.fi/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q843453",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posti.fi/",
+    "colours": {},
+    "logo": "https://www.posti.fi/"
+  },
+  "bimi": null
+}

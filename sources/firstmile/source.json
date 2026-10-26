@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/64cd224f52d06dbfde1bb90f/64cd224f52d06dbfde1bba25_firstmile-logo-only%20(1)1.svg",
+      "page": "https://www.firstmile.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.firstmile.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/64cd224f52d06dbfde1bb90f/64cd224f52d06dbfde1bba25_firstmile-logo-only%20(1)1.svg",
+    "app": "https://cdn.prod.website-files.com/64cd224f52d06dbfde1bb90f/64da7070cabc41e4f4dfd888_6447f78ee53b9982d7f6cfad_63c1a301d6a57ad3a13bbfa1_Frame%20693.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://stallion.ca/wp-content/uploads/2024/08/Black-HorizontalLogo-Stallion.svg",
+      "page": "https://stallion.ca/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://drn2y2murdgj2.cloudfront.net/bimi/stallion.svg",
+      "domain": "stallion.ca",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://stallion.ca/",
+    "colours": {},
+    "logo": "https://stallion.ca/wp-content/uploads/2024/08/Black-HorizontalLogo-Stallion.svg",
+    "app": "https://stallion.ca/wp-content/uploads/2024/09/cropped-favicon2-192x192.png"
+  },
+  "bimi": "https://drn2y2murdgj2.cloudfront.net/bimi/stallion.svg"
+}

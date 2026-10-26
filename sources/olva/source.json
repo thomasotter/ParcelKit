@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.olvacourier.com/wp-content/uploads/2026/02/Vector-1.svg",
+      "page": "https://www.olvacourier.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.olvacourier.com/",
+    "colours": {},
+    "logo": "https://www.olvacourier.com/wp-content/uploads/2026/02/Vector-1.svg",
+    "app": "https://www.olvacourier.com/wp-content/uploads/2026/03/favicon_olva-1-300x300.png"
+  },
+  "bimi": null
+}

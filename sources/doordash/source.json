@@ -1,0 +1,30 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "doordash",
+      "title": "DoorDash",
+      "hex": "FF3008",
+      "source": "https://www.doordash.com/about/",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/DoorDash_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:DoorDash_Logo.svg",
+      "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://amplify.valimail.com/bimi/doordash/fIN6bK9ZMKw-doordash_inc_1317755342.svg",
+      "domain": "doordash.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q20714323",
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://amplify.valimail.com/bimi/doordash/fIN6bK9ZMKw-doordash_inc_1317755342.svg"
+}

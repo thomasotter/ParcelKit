@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/67ea9806761ed1a8c0d47cd5/6835c4ad9246f2b838bd3ef5_apc-logo-full.svg",
+      "page": "https://www.apc-pli.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.apc-pli.com/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/67ea9806761ed1a8c0d47cd5/6835c4ad9246f2b838bd3ef5_apc-logo-full.svg",
+    "app": "https://cdn.prod.website-files.com/67ea9806761ed1a8c0d47cd5/6864112d3b4ea5626637dee6_256x256.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,32 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "toll",
+      "title": "Toll",
+      "hex": "007A68",
+      "source": "https://www.tollgroup.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Toll_Group_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toll_Group_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cms.tollgroup.com/sites/default/files/2022-09/toll-logo.svg",
+      "page": "https://www.tollgroup.com/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1674371",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.tollgroup.com/",
+    "colours": {
+      "theme": "#007A68"
+    },
+    "logo": "https://cms.tollgroup.com/sites/default/files/2022-09/toll-logo.svg"
+  },
+  "bimi": null
+}
