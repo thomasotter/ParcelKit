@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Bonprix_Logo_2023.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bonprix_Logo_2023.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.bonprix.nl/svgicon.svg",
+      "page": "https://www.bonprix.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q892852",
+  "siteTried": "2026-10-26"
+}

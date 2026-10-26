@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CVS_Health_heart.png",
+      "page": "https://commons.wikimedia.org/wiki/File:CVS_Health_heart.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q2078880",
+  "siteTried": "2026-10-26"
+}

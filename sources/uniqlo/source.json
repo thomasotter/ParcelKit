@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "uniqlo",
+      "title": "Uniqlo",
+      "hex": "FF0000",
+      "source": "https://www.uniqlo.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Uniqlo_logo_Japanese.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Uniqlo_logo_Japanese.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q26070",
+  "siteTried": "2026-10-26"
+}

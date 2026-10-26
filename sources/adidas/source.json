@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "adidas",
+      "title": "Adidas",
+      "hex": "000000",
+      "source": "https://www.adidas.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Adidas_2022_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Adidas_2022_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q3895",
+  "siteTried": "2026-10-26"
+}

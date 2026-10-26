@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "ebay",
+      "title": "eBay",
+      "hex": "E53238",
+      "source": "https://go.developer.ebay.com/logos",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:EBay_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q58024",
+  "siteTried": "2026-10-26"
+}

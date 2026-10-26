@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Logo-lojas-centauro.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo-lojas-centauro.jpg",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q28679561",
+  "siteTried": "2026-10-26"
+}

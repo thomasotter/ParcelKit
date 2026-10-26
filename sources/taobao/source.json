@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "taobao",
+      "title": "Taobao",
+      "hex": "E94F20",
+      "source": "https://www.alibabagroup.com/en/ir/reports",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Taobao_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Taobao_Logo.svg",
+      "license": "CC BY-SA 3.0"
+    }
+  },
+  "wikidata": "Q2117484",
+  "siteTried": "2026-10-26"
+}

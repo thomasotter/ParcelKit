@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Purolator_Courier_Logo_2006.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Purolator_Courier_Logo_2006.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.purolator.com/themes/custom/purolator_theme/src/img/favicons/safari-pinned-tab.svg",
+      "page": "https://www.purolator.com/en",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q7261372",
+  "siteTried": "2026-10-26"
+}

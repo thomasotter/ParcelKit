@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "playstation",
+      "title": "PlayStation",
+      "hex": "0070D1",
+      "source": "https://www.playstation.com/en-us/",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-icon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Playstation_icon.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Playstation_icon.png",
+      "license": "CC BY-SA 3.0",
+      "skipped": "not an SVG"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/PlayStation_Wordmark.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:PlayStation_Wordmark.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q10677",
+  "siteTried": "2026-10-26"
+}

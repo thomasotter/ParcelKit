@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "dpd",
+      "title": "DPD",
+      "hex": "DC0032",
+      "source": "https://www.dpd.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/DPD_logo_%282015%29.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:DPD_logo_(2015).svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q541030",
+  "siteTried": "2026-10-26"
+}

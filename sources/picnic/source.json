@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "picnic",
+      "title": "Picnic",
+      "hex": "E1171E",
+      "source": "https://picnic.app/nl/feestdagen/",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Picnic_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Picnic_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q32414703",
+  "siteTried": "2026-10-26"
+}

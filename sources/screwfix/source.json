@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Screwfix_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Screwfix_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.screwfix.com/fusionx/icon.svg?v=2",
+      "page": "https://www.screwfix.com/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q7439115",
+  "siteTried": "2026-10-26"
+}

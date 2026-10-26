@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "rakuten",
+      "title": "Rakuten",
+      "hex": "BF0000",
+      "source": "https://global.rakuten.com/corp/news/media",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rakuten_Global_Brand_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rakuten_Global_Brand_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q7286825",
+  "siteTried": "2026-10-26"
+}

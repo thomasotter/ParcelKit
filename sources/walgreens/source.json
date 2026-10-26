@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Walgreens_2020_initial_W_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_initial_W_logo.svg",
+      "license": "Public domain"
+    },
+    "wikidata-icon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Walgreens_2020_initial_W_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_initial_W_logo.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Walgreens_2020_primary_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_primary_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q1591889",
+  "siteTried": "2026-10-26"
+}

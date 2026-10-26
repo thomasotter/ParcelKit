@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "lidl",
+      "title": "Lidl",
+      "hex": "0050AA",
+      "source": "https://www.lidl.de",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lidl-Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lidl-Logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.lidl.nl/cdn/assets/logos/1.0.1/lidl-logo-shop-cdn.svg",
+      "page": "https://www.lidl.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q151954",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "fedex",
+      "title": "FedEx",
+      "hex": "4D148C",
+      "source": "https://newsroom.fedex.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/FedEx_Corporation_-_2016_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:FedEx_Corporation_-_2016_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q459477",
+  "siteTried": "2026-10-26"
+}

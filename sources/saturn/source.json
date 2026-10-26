@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "saturn",
+      "title": "Saturn",
+      "hex": "EB680B",
+      "source": "https://www.saturn.de",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Saturn-Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Saturn-Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2543504",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "aliexpress",
+      "title": "AliExpress",
+      "hex": "FF4747",
+      "source": "https://www.alibabagroup.com/en/ir/reports",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/AliExpress_2024.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:AliExpress_2024.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q29904317",
+  "siteTried": "2026-10-26"
+}

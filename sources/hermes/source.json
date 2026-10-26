@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Hermes_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Hermes_Europe.jpg",
+      "license": "CC BY-SA 3.0",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.myhermes.de/assets/touchicons/favicon.svg",
+      "page": "https://www.myhermes.de/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1613532",
+  "siteTried": "2026-10-26"
+}

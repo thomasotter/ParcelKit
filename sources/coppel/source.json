@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "coppel",
+      "title": "Coppel",
+      "hex": "0266AE",
+      "source": "https://www.coppel.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Coppel_logo_%282025%29.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Coppel_logo_(2025).png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Coppel_2025.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coppel_2025.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2497795",
+  "siteTried": "2026-10-26"
+}

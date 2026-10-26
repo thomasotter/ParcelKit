@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gamma_logo_2010.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Gamma_logo_2010.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q2294120",
+  "siteTried": "2026-10-26"
+}

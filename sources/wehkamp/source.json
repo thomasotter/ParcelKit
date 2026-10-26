@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Wehkamp_Logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wehkamp_Logo.jpg",
+      "license": "CC BY 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q2644526",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "darty",
+      "title": "Darty",
+      "hex": "EB1B23",
+      "source": "https://www.darty.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Darty.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Darty.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2439098",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jysk_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jysk_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://jysk.nl/themes/custom/jysk_bootstrap/favicon/safari-pinned-tab.svg",
+      "page": "https://jysk.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q138913",
+  "siteTried": "2026-10-26"
+}

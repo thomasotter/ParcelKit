@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/C%26A_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:C%26A_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.c-and-a.com/static/assets/favicon.svg",
+      "page": "https://www.c-and-a.com/nl/nl/shop?showCountrySelector=true",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q701338",
+  "siteTried": "2026-10-26"
+}

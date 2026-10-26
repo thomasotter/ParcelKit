@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Rituals_Cosmetics_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Rituals_Cosmetics_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q62874140",
+  "siteTried": "2026-10-26"
+}

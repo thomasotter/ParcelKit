@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "shopee",
+      "title": "Shopee",
+      "hex": "EE4D2D",
+      "source": "https://shopee.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shopee_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q54863641",
+  "siteTried": "2026-10-26"
+}

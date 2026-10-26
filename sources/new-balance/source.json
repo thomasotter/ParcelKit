@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "newbalance",
+      "title": "New Balance",
+      "hex": "CF0A2C",
+      "source": "https://www.newbalance.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/New_Balance_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q742988",
+  "siteTried": "2026-10-26"
+}

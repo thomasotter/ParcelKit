@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Logotipo_L_CTT_2015.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logotipo_L_CTT_2015.jpg",
+      "license": "CC0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q1024518",
+  "siteTried": "2026-10-26"
+}

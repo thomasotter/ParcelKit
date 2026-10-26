@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "nike",
+      "title": "Nike",
+      "hex": "111111",
+      "source": "https://www.nike.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q483915",
+  "siteTried": "2026-10-26"
+}

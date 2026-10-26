@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "target",
+      "title": "Target",
+      "hex": "CC0000",
+      "source": "https://www.target.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Target_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Target_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q1046951",
+  "siteTried": "2026-10-26"
+}

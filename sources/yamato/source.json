@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kuroneko_Yamato_text_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuroneko_Yamato_text_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q6584353",
+  "siteTried": "2026-10-26"
+}

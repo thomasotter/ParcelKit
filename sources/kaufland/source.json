@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "kaufland",
+      "title": "Kaufland",
+      "hex": "E10915",
+      "source": "https://www.kaufland.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Kaufland_201x_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kaufland_201x_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q685967",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "boulanger",
+      "title": "boulanger",
+      "hex": "FD5300",
+      "source": "https://www.boulanger.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Boulanger_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boulanger_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2921695",
+  "siteTried": "2026-10-26"
+}

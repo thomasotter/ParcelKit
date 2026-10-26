@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "usps",
+      "title": "USPS",
+      "hex": "333366",
+      "source": "https://www.usps.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/USPS_-_Eagle_Icon.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:USPS_-_Eagle_Icon.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/USPS_-_Color_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:USPS_-_Color_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q668687",
+  "siteTried": "2026-10-26"
+}

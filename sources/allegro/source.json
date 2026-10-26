@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "allegro",
+      "title": "Allegro",
+      "hex": "FF5A00",
+      "source": "https://allegro.pl",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Allegro.pl_sklep.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Allegro.pl_sklep.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q58014",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ninjavan.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ninjavan.svg",
+      "license": "CC BY-SA 4.0"
+    },
+    "site-icon": {
+      "url": "https://www.ninjavan.co/favicon/safari-pinned-tab.svg",
+      "page": "https://www.ninjavan.co/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q107272402",
+  "siteTried": "2026-10-26"
+}

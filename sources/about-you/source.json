@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/About_You_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:About_You_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.aboutyou.nl/icon.svg",
+      "page": "https://www.aboutyou.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q51844714",
+  "siteTried": "2026-10-26"
+}

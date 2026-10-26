@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "thenorthface",
+      "title": "The North Face",
+      "hex": "000000",
+      "source": "https://www.thenorthface.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/TheNorthFace_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q152784",
+  "siteTried": "2026-10-26"
+}

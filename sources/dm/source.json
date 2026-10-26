@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "dm",
+      "title": "dm",
+      "hex": "002878",
+      "source": "https://www.dm.de",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Dm-drogerie-Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dm-drogerie-Logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.dm.de/safari-pinned-tab.svg",
+      "page": "https://www.dm.de/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q266572",
+  "siteTried": "2026-10-26"
+}

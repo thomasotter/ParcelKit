@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "samsung",
+      "title": "Samsung",
+      "hex": "1428A0",
+      "source": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Samsung_wordmark.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q20716",
+  "siteTried": "2026-10-26"
+}

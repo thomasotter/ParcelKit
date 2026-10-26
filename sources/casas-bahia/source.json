@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-icon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Casas_Bahia_icon.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Casas_Bahia_icon.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Casas_Bahia_logo_2020.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Casas_Bahia_logo_2020.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q5048048",
+  "siteTried": "2026-10-26"
+}

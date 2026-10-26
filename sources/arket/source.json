@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/ARKET.png",
+      "page": "https://commons.wikimedia.org/wiki/File:ARKET.png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q86668300",
+  "siteTried": "2026-10-26"
+}

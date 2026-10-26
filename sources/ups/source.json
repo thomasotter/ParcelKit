@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "ups",
+      "title": "UPS",
+      "hex": "150400",
+      "source": "https://www.ups.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-small-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/United_Parcel_Service_logo_2014.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/United_Parcel_Service_logo_2014.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q155026",
+  "siteTried": "2026-10-26"
+}

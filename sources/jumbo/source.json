@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jumbo_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jumbo_Logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.jumbo.com/safari-pinned-tab.svg?v=3",
+      "page": "https://www.jumbo.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q2262314",
+  "siteTried": "2026-10-26"
+}

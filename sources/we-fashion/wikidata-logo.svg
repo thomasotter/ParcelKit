@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="503.00912"
+   height="241.4446"
+   viewBox="0 0 503.00913 241.4446"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="WE logo.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.45531629"
+     inkscape:cx="168.01507"
+     inkscape:cy="-29.649719"
+     inkscape:window-width="1920"
+     inkscape:window-height="1001"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     d="M 318.90761,194.16211 V 144.86674 H 503.00912 V 98.589829 H 318.90761 V 46.27692 H 503.00912 V 0 H 314.8844 C 291.74512,2.0120341 278.6677,17.102283 275.64966,44.264797 V 241.44459 H 503.00912 V 195.16728 H 318.90761 Z m -136.81772,2.01161 H 135.81257 V 0 H 92.553711 V 196.17372 H 43.258865 V 0 H 0 v 200.19823 c 2.0120341,24.14444 16.096348,38.2283 42.252802,41.24636 H 226.35429 V 0 h -43.25923 v 196.17372 z"
+     fill="#FFFFFF"
+     id="path1"
+     style="fill:#1a1a1a;stroke-width:12.7077" />
+</svg>

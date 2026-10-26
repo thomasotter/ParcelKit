@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "fnac",
+      "title": "Fnac",
+      "hex": "E1A925",
+      "source": "https://www.fnac.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fnac_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fnac_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q676585",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "macys",
+      "title": "Macy's",
+      "hex": "E21A2C",
+      "source": "https://www.macysinc.com/news-media/media-assets",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Famous_Barr_s.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Famous_Barr_s.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q5433436",
+  "siteTried": "2026-10-26"
+}

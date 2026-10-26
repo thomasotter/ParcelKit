@@ -1,0 +1,7365 @@
+[
+ {
+  "id": "postnl",
+  "name": "PostNL",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "postnl.nl",
+   "postnl.com",
+   "postnl.be"
+  ],
+  "mark": "marks/postnl.svg",
+  "mono": "mono/postnl.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:PostNL_logo_outline.svg",
+   "wikidata": "Q5921598"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#F56900",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "dhl",
+  "name": "DHL",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "dhl.com",
+   "dhl.nl",
+   "dhlparcel.nl",
+   "dhl.de",
+   "dhlparcel.be"
+  ],
+  "mark": "marks/dhl.svg",
+  "mono": "mono/dhl.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html",
+   "wikidata": "Q489815"
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#FFCC00",
+  "fg": "#D40511",
+  "checks": [
+   "wordmark",
+   "other-site"
+  ],
+  "review": {
+   "fg": "#D40511"
+  }
+ },
+ {
+  "id": "dpd",
+  "name": "DPD",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "dpd.com",
+   "dpd.nl",
+   "dpd.de",
+   "dpd.co.uk",
+   "dpd.be",
+   "dpd.fr"
+  ],
+  "mark": "marks/dpd.svg",
+  "mono": "mono/dpd.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.dpd.com",
+   "wikidata": "Q541030"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#DC0032",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "gls",
+  "name": "GLS",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR",
+   "ES",
+   "IT",
+   "AT",
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "gls-group.com",
+   "gls-group.eu",
+   "gls-info.nl",
+   "gls-pakete.de",
+   "gls-us.com",
+   "gls-canada.com"
+  ],
+  "mark": "marks/gls.svg",
+  "mono": "mono/gls.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:GLS_Logo_2021.svg",
+   "wikidata": "Q366182"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FDDB3F",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "ups",
+  "name": "UPS",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "ups.com"
+  ],
+  "mark": "marks/ups.svg",
+  "mono": "mono/ups.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.ups.com",
+   "wikidata": "Q155026"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-small-logo",
+   "wikidata-logo"
+  ],
+  "bg": "#150400",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "fedex",
+  "name": "FedEx",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "fedex.com"
+  ],
+  "mark": "marks/fedex.svg",
+  "mono": "mono/fedex.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://newsroom.fedex.com",
+   "wikidata": "Q459477"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#4D148C",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "tnt",
+  "name": "TNT",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "tnt.com"
+  ],
+  "mark": "marks/tnt.svg",
+  "mono": "mono/tnt.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:TNT_Logo.svg",
+   "wikidata": "Q1105744"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FF6600",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "budbee",
+  "name": "Budbee",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "SE",
+   "DK",
+   "FI"
+  ],
+  "domains": [
+   "budbee.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "trunkrs",
+  "name": "Trunkrs",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "trunkrs.nl"
+  ],
+  "mark": "marks/trunkrs.svg",
+  "mono": "mono/trunkrs.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://trunkrs.nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#2CE27E",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "homerr",
+  "name": "Homerr",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "homerr.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "red-je-pakketje",
+  "name": "Red je Pakketje",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "redjepakketje.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "bpost",
+  "name": "bpost",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BE"
+  ],
+  "domains": [
+   "bpost.be"
+  ],
+  "mark": "marks/bpost.svg",
+  "mono": "mono/bpost.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bpost_logo.svg",
+   "wikidata": "Q740553"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#D9081F",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "deutsche-post",
+  "name": "Deutsche Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "domains": [
+   "deutschepost.de"
+  ],
+  "mark": "marks/deutsche-post.svg",
+  "mono": "mono/deutsche-post.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.deutschepost.de",
+   "wikidata": "Q5266289"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#FFCC00",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "hermes",
+  "name": "Hermes",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "myhermes.de",
+   "hermesworld.com",
+   "hermes-europe.co.uk"
+  ],
+  "mark": "marks/hermes.svg",
+  "mono": "mono/hermes.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.myhermes.de/",
+   "wikidata": "Q1613532"
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "evri",
+  "name": "Evri",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "evri.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "royal-mail",
+  "name": "Royal Mail",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "royalmail.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "parcelforce",
+  "name": "Parcelforce",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "parcelforce.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "yodel",
+  "name": "Yodel",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "yodel.co.uk"
+  ],
+  "mark": "marks/yodel.svg",
+  "mono": "mono/yodel.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Yodel_(company)_logo.svg",
+   "wikidata": "Q17020712"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#99CC00",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "an-post",
+  "name": "An Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IE"
+  ],
+  "domains": [
+   "anpost.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "la-poste",
+  "name": "La Poste",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "laposte.fr",
+   "laposte.net"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "colissimo",
+  "name": "Colissimo",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "colissimo.fr"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "chronopost",
+  "name": "Chronopost",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "chronopost.fr"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "mondial-relay",
+  "name": "Mondial Relay",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR",
+   "BE",
+   "NL",
+   "ES"
+  ],
+  "domains": [
+   "mondialrelay.fr",
+   "mondialrelay.com",
+   "mondialrelay.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "relais-colis",
+  "name": "Relais Colis",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "relaiscolis.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "colis-prive",
+  "name": "Colis Privé",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "colisprive.com",
+   "colisprive.fr"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "correos",
+  "name": "Correos",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "domains": [
+   "correos.es"
+  ],
+  "mark": "marks/correos.svg",
+  "mono": "mono/correos.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_Correos_2019.svg",
+   "wikidata": "Q776605"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#00457D",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "seur",
+  "name": "SEUR",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "domains": [
+   "seur.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "mrw",
+  "name": "MRW",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "ES",
+   "PT"
+  ],
+  "domains": [
+   "mrw.es"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "nacex",
+  "name": "Nacex",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "domains": [
+   "nacex.es",
+   "nacex.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "ctt",
+  "name": "CTT",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "PT"
+  ],
+  "domains": [
+   "ctt.pt"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "poste-italiane",
+  "name": "Poste Italiane",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "domains": [
+   "poste.it"
+  ],
+  "mark": "marks/poste-italiane.svg",
+  "mono": "mono/poste-italiane.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Insegna_Poste_Italiane.svg",
+   "wikidata": "Q495026"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#3130CE",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "brt",
+  "name": "BRT",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "domains": [
+   "brt.it"
+  ],
+  "mark": "marks/brt.svg",
+  "mono": "mono/brt.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_BRT.svg",
+   "wikidata": "Q3632250"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#A80034",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "sda",
+  "name": "SDA",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "domains": [
+   "sda.it"
+  ],
+  "mark": "marks/sda.svg",
+  "mono": "mono/sda.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SDA_poste_logo.svg",
+   "wikidata": "Q3943518"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0047BB",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "swiss-post",
+  "name": "Swiss Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CH"
+  ],
+  "domains": [
+   "post.ch"
+  ],
+  "mark": "marks/swiss-post.svg",
+  "mono": "mono/swiss-post.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Post_logo_2023.svg",
+   "wikidata": "Q614803"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFCC00",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "austrian-post",
+  "name": "Österreichische Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AT"
+  ],
+  "domains": [
+   "post.at"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "inpost",
+  "name": "InPost",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "PL",
+   "GB",
+   "FR",
+   "IT",
+   "ES"
+  ],
+  "domains": [
+   "inpost.pl",
+   "inpost.co.uk",
+   "inpost.eu"
+  ],
+  "mark": "marks/inpost.svg",
+  "mono": "mono/inpost.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:InPost_logo.svg",
+   "wikidata": "Q3182097"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFCB04",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "poczta-polska",
+  "name": "Poczta Polska",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "PL"
+  ],
+  "domains": [
+   "poczta-polska.pl",
+   "pocztapolska.pl"
+  ],
+  "mark": "marks/poczta-polska.svg",
+  "mono": "mono/poczta-polska.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Poczta_Polska.svg",
+   "wikidata": "Q168833"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "postnord",
+  "name": "PostNord",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "SE",
+   "DK"
+  ],
+  "domains": [
+   "postnord.com",
+   "postnord.se",
+   "postnord.dk"
+  ],
+  "mark": "marks/postnord.svg",
+  "mono": "mono/postnord.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:PostNord_wordmark.svg",
+   "wikidata": "Q3181430"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0498BA",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark",
+   "invisible"
+  ],
+  "review": null
+ },
+ {
+  "id": "posten-bring",
+  "name": "Posten Bring",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NO"
+  ],
+  "domains": [
+   "posten.no",
+   "bring.com",
+   "bring.no"
+  ],
+  "mark": "marks/posten-bring.svg",
+  "mono": "mono/posten-bring.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.posten.no/",
+   "wikidata": "Q4565863"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#E32D22",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "usps",
+  "name": "USPS",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "usps.com"
+  ],
+  "mark": "marks/usps.svg",
+  "mono": "mono/usps.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.usps.com",
+   "wikidata": "Q668687"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-small-logo",
+   "wikidata-logo"
+  ],
+  "bg": "#333366",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "ontrac",
+  "name": "OnTrac",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "ontrac.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "veho",
+  "name": "Veho",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "shipveho.com"
+  ],
+  "mark": "marks/veho.svg",
+  "mono": "mono/veho.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.shipveho.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#E84931",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "uniuni",
+  "name": "UniUni",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "uniuni.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "canada-post",
+  "name": "Canada Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "canadapost-postescanada.ca",
+   "canadapost.ca",
+   "postescanada.ca"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "purolator",
+  "name": "Purolator",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "purolator.com"
+  ],
+  "mark": "marks/purolator.svg",
+  "mono": "mono/purolator.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.purolator.com/en",
+   "wikidata": "Q7261372"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "canpar",
+  "name": "Canpar",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "canpar.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "intelcom",
+  "name": "Intelcom",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "intelcom.ca"
+  ],
+  "mark": "marks/intelcom.svg",
+  "mono": "mono/intelcom.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://intelcom.ca/fr/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#1BB197",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "loomis-express",
+  "name": "Loomis Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "loomis-express.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "correios",
+  "name": "Correios",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "correios.com.br"
+  ],
+  "mark": "marks/correios.svg",
+  "mono": "mono/correios.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Correios_(2014).svg",
+   "wikidata": "Q3375004"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#00416B",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "jadlog",
+  "name": "Jadlog",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "jadlog.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "loggi",
+  "name": "Loggi",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "loggi.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "total-express",
+  "name": "Total Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "totalexpress.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "azul-cargo",
+  "name": "Azul Cargo Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "azulcargoexpress.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "jt-express",
+  "name": "J&T Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "BR",
+   "MX",
+   "ID",
+   "MY",
+   "PH",
+   "TH",
+   "SG"
+  ],
+  "domains": [
+   "jtexpress.com",
+   "jtexpress.com.br",
+   "jtexpress.mx"
+  ],
+  "mark": "marks/jt-express.svg",
+  "mono": "mono/jt-express.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:J%26T_Express_logo.svg",
+   "wikidata": "Q95690344"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FF0000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "estafeta",
+  "name": "Estafeta",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "domains": [
+   "estafeta.com"
+  ],
+  "mark": "marks/estafeta.svg",
+  "mono": "mono/estafeta.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_de_Estafeta.svg",
+   "wikidata": "Q108185876"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#C01818",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "australia-post",
+  "name": "Australia Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "auspost.com.au"
+  ],
+  "mark": "marks/australia-post.svg",
+  "mono": "mono/australia-post.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://auspost.com.au/",
+   "wikidata": "Q1142936"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "startrack",
+  "name": "StarTrack",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "startrack.com.au"
+  ],
+  "mark": "marks/startrack.svg",
+  "mono": "mono/startrack.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://auspost.com.au/business/shipping/parcels/startrack",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "sendle",
+  "name": "Sendle",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AU",
+   "US"
+  ],
+  "domains": [
+   "sendle.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "couriersplease",
+  "name": "CouriersPlease",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "couriersplease.com.au"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "nz-post",
+  "name": "NZ Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "NZ"
+  ],
+  "domains": [
+   "nzpost.co.nz"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "aramex",
+  "name": "Aramex",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "AE",
+   "SA",
+   "AU",
+   "NZ"
+  ],
+  "domains": [
+   "aramex.com",
+   "aramex.com.au"
+  ],
+  "mark": "marks/aramex.svg",
+  "mono": "mono/aramex.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aramex_logo.svg",
+   "wikidata": "Q4120390"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#E12626",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "smsa",
+  "name": "SMSA Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "SA"
+  ],
+  "domains": [
+   "smsaexpress.com"
+  ],
+  "mark": "marks/smsa.svg",
+  "mono": "mono/smsa.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SMSA_Express_logo_(English_version).svg",
+   "wikidata": "Q97813574"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#660099",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "japan-post",
+  "name": "Japan Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "domains": [
+   "post.japanpost.jp",
+   "japanpost.jp"
+  ],
+  "mark": "marks/japan-post.svg",
+  "mono": "mono/japan-post.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Post_Service_Logo.svg",
+   "wikidata": "Q907039"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#C40F39",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "yamato",
+  "name": "Yamato Transport",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "domains": [
+   "kuronekoyamato.co.jp",
+   "yamato-hd.co.jp"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "sagawa",
+  "name": "Sagawa Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "domains": [
+   "sagawa-exp.co.jp"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "korea-post",
+  "name": "Korea Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "domains": [
+   "epost.go.kr"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "cj-logistics",
+  "name": "CJ Logistics",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "domains": [
+   "cjlogistics.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "china-post",
+  "name": "China Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "domains": [
+   "chinapost.com.cn"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "sf-express",
+  "name": "SF Express",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "CN",
+   "HK"
+  ],
+  "domains": [
+   "sf-express.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "cainiao",
+  "name": "Cainiao",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "cainiao.com"
+  ],
+  "mark": "marks/cainiao.svg",
+  "mono": "mono/cainiao.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:CainiaoLogo.svg",
+   "wikidata": "Q16947973"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0066FF",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "yunexpress",
+  "name": "YunExpress",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "yunexpress.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "4px",
+  "name": "4PX",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "4px.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "asendia",
+  "name": "Asendia",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "asendia.com"
+  ],
+  "mark": "marks/asendia.svg",
+  "mono": "mono/asendia.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asendia_logo.svg",
+   "wikidata": "Q723691"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFF000",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "india-post",
+  "name": "India Post",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "domains": [
+   "indiapost.gov.in"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "blue-dart",
+  "name": "Blue Dart",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "domains": [
+   "bluedart.com"
+  ],
+  "mark": "marks/blue-dart.svg",
+  "mono": "mono/blue-dart.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Dart_Express_logo.svg",
+   "wikidata": "Q54621493"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#065DAC",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "delhivery",
+  "name": "Delhivery",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "domains": [
+   "delhivery.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "singpost",
+  "name": "SingPost",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "SG"
+  ],
+  "domains": [
+   "singpost.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "ninja-van",
+  "name": "Ninja Van",
+  "kind": [
+   "carrier"
+  ],
+  "countries": [
+   "SG",
+   "MY",
+   "ID",
+   "PH",
+   "TH",
+   "VN"
+  ],
+  "domains": [
+   "ninjavan.co"
+  ],
+  "mark": "marks/ninja-van.svg",
+  "mono": "mono/ninja-van.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.ninjavan.co/",
+   "wikidata": "Q107272402"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "kind": [
+   "shop",
+   "carrier"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "amazon.com",
+   "amazon.nl",
+   "amazon.de",
+   "amazon.co.uk",
+   "amazon.fr",
+   "amazon.es",
+   "amazon.it",
+   "amazon.ca",
+   "amazon.com.br",
+   "amazon.com.mx",
+   "amazon.com.au",
+   "amazon.co.jp",
+   "amazon.com.be",
+   "amazon.in"
+  ],
+  "mark": "marks/amazon.svg",
+  "mono": "mono/amazon.svg",
+  "source": {
+   "type": "wikidata-icon",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_icon.svg",
+   "wikidata": "Q3884"
+  },
+  "available": [
+   "wikidata-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#FF9900",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "aliexpress",
+  "name": "AliExpress",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "aliexpress.com"
+  ],
+  "mark": "marks/aliexpress.svg",
+  "mono": "mono/aliexpress.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.alibabagroup.com/en/ir/reports",
+   "wikidata": "Q29904317"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#FF4747",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark",
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "temu",
+  "name": "Temu",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "temu.com"
+  ],
+  "mark": "marks/temu.svg",
+  "mono": "mono/temu.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Temu_logo.svg",
+   "wikidata": "Q114258161"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FB7701",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "shein",
+  "name": "SHEIN",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "shein.com"
+  ],
+  "mark": "marks/shein.svg",
+  "mono": "mono/shein.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_Logo_2017.svg",
+   "wikidata": "Q107377209"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "ebay",
+  "name": "eBay",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "ebay.com",
+   "ebay.de",
+   "ebay.co.uk",
+   "ebay.ca",
+   "ebay.fr",
+   "ebay.com.au"
+  ],
+  "mark": "marks/ebay.svg",
+  "mono": "mono/ebay.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://go.developer.ebay.com/logos",
+   "wikidata": "Q58024"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E53238",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "etsy",
+  "name": "Etsy",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "etsy.com"
+  ],
+  "mark": "marks/etsy.svg",
+  "mono": "mono/etsy.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.etsy.com/uk/press",
+   "wikidata": "Q1353939"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#F16521",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "apple.com"
+  ],
+  "mark": "marks/apple.svg",
+  "mono": "mono/apple.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.apple.com",
+   "wikidata": "Q312"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "google-store",
+  "name": "Google Store",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "store.google.com"
+  ],
+  "mark": "marks/google-store.svg",
+  "mono": "mono/google-store.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://partnermarketinghub.withgoogle.com",
+   "wikidata": "Q19758689"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#4285F4",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "samsung.com"
+  ],
+  "mark": "marks/samsung.svg",
+  "mono": "mono/samsung.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+   "wikidata": "Q20716"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#1428A0",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "xiaomi",
+  "name": "Xiaomi",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "mi.com"
+  ],
+  "mark": "marks/xiaomi.svg",
+  "mono": "mono/xiaomi.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.mi.com/global",
+   "wikidata": "Q1636958"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#FF6900",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "dyson",
+  "name": "Dyson",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "dyson.com",
+   "dyson.nl",
+   "dyson.co.uk"
+  ],
+  "mark": "marks/dyson.svg",
+  "mono": "mono/dyson.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Dyson_logo.svg",
+   "wikidata": "Q621429"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#231F20",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "nintendo",
+  "name": "Nintendo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "nintendo.com"
+  ],
+  "mark": "marks/nintendo.svg",
+  "mono": "mono/nintendo.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
+   "wikidata": "Q20651008"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#E60012",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "playstation.com"
+  ],
+  "mark": "marks/playstation.svg",
+  "mono": "mono/playstation.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.playstation.com/en-us/",
+   "wikidata": "Q10677"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#0070D1",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "lego",
+  "name": "LEGO",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "lego.com"
+  ],
+  "mark": "marks/lego.svg",
+  "mono": "mono/lego.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:LEGO_logo.svg",
+   "wikidata": "Q1063455"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFFFFF",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "ikea",
+  "name": "IKEA",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "ikea.com"
+  ],
+  "mark": "marks/ikea.svg",
+  "mono": "mono/ikea.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.ikea.com",
+   "wikidata": "Q54078"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#0058A3",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "hm",
+  "name": "H&M",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "hm.com"
+  ],
+  "mark": "marks/hm.svg",
+  "mono": "mono/hm.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www2.hm.com/en_gb/index.html",
+   "wikidata": "Q188326"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E50010",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "zara",
+  "name": "Zara",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "zara.com"
+  ],
+  "mark": "marks/zara.svg",
+  "mono": "mono/zara.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.zara.com",
+   "wikidata": "Q147662"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "bershka",
+  "name": "Bershka",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "bershka.com"
+  ],
+  "mark": "marks/bershka.svg",
+  "mono": "mono/bershka.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bershka_logo_2023.svg",
+   "wikidata": "Q827258"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "pull-and-bear",
+  "name": "Pull&Bear",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "pullandbear.com"
+  ],
+  "mark": "marks/pull-and-bear.svg",
+  "mono": "mono/pull-and-bear.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pull%26Bear_logo_2023.svg",
+   "wikidata": "Q691029"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "massimo-dutti",
+  "name": "Massimo Dutti",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "massimodutti.com"
+  ],
+  "mark": "marks/massimo-dutti.svg",
+  "mono": "mono/massimo-dutti.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Dutti_logo_2024.svg",
+   "wikidata": "Q788231"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "mango",
+  "name": "Mango",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "mango.com"
+  ],
+  "mark": "marks/mango.svg",
+  "mono": "mono/mango.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Mango_(new).svg",
+   "wikidata": "Q136503"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "cos",
+  "name": "COS",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "cos.com",
+   "cosstores.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "arket",
+  "name": "Arket",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "arket.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "uniqlo",
+  "name": "Uniqlo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "uniqlo.com"
+  ],
+  "mark": "marks/uniqlo.svg",
+  "mono": "mono/uniqlo.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.uniqlo.com",
+   "wikidata": "Q26070"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#FF0000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "nike",
+  "name": "Nike",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "nike.com"
+  ],
+  "mark": "marks/nike.svg",
+  "mono": "mono/nike.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.nike.com",
+   "wikidata": "Q483915"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-small-logo",
+   "wikidata-logo"
+  ],
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "adidas",
+  "name": "adidas",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "adidas.com",
+   "adidas.nl",
+   "adidas.de"
+  ],
+  "mark": "marks/adidas.svg",
+  "mono": "mono/adidas.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.adidas.com",
+   "wikidata": "Q3895"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-small-logo",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "puma",
+  "name": "Puma",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "puma.com"
+  ],
+  "mark": "marks/puma.svg",
+  "mono": "mono/puma.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://us.puma.com",
+   "wikidata": "Q157064"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#242B2F",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "new-balance",
+  "name": "New Balance",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "newbalance.com"
+  ],
+  "mark": "marks/new-balance.svg",
+  "mono": "mono/new-balance.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.newbalance.com",
+   "wikidata": "Q742988"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#CF0A2C",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "lululemon",
+  "name": "lululemon",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "lululemon.com"
+  ],
+  "mark": "marks/lululemon.svg",
+  "mono": "mono/lululemon.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg",
+   "wikidata": "Q6702957"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#D41935",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "the-north-face",
+  "name": "The North Face",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "thenorthface.com"
+  ],
+  "mark": "marks/the-north-face.svg",
+  "mono": "mono/the-north-face.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.thenorthface.com",
+   "wikidata": "Q152784"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "patagonia",
+  "name": "Patagonia",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "patagonia.com"
+  ],
+  "mark": "marks/patagonia.svg",
+  "mono": "mono/patagonia.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Patagonia_(Unternehmen)_logo.svg",
+   "wikidata": "Q1660552"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#231F20",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "levis",
+  "name": "Levi's",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "levi.com"
+  ],
+  "mark": "marks/levis.svg",
+  "mono": "mono/levis.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg",
+   "wikidata": "Q127962"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#C41230",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "asos",
+  "name": "ASOS",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "asos.com"
+  ],
+  "mark": "marks/asos.svg",
+  "mono": "mono/asos.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asos.svg",
+   "wikidata": "Q211951"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0B0B0A",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "zalando",
+  "name": "Zalando",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "AT",
+   "CH",
+   "FR",
+   "IT",
+   "ES",
+   "PL",
+   "SE",
+   "DK",
+   "NO",
+   "FI"
+  ],
+  "domains": [
+   "zalando.nl",
+   "zalando.de",
+   "zalando.com",
+   "zalando.be",
+   "zalando.fr"
+  ],
+  "mark": "marks/zalando.svg",
+  "mono": "mono/zalando.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.zalando.co.uk",
+   "wikidata": "Q136570"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#FF6900",
+  "fg": "#000000",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "about-you",
+  "name": "About You",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "aboutyou.com",
+   "aboutyou.nl",
+   "aboutyou.de"
+  ],
+  "mark": "marks/about-you.svg",
+  "mono": "mono/about-you.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.aboutyou.nl/",
+   "wikidata": "Q51844714"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "sephora",
+  "name": "Sephora",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "sephora.com",
+   "sephora.fr",
+   "sephora.ca"
+  ],
+  "mark": "marks/sephora.svg",
+  "mono": "mono/sephora.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sephora_logo.svg",
+   "wikidata": "Q2408041"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "rituals",
+  "name": "Rituals",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "rituals.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "decathlon",
+  "name": "Decathlon",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "decathlon.com",
+   "decathlon.nl",
+   "decathlon.fr",
+   "decathlon.de",
+   "decathlon.com.br",
+   "decathlon.ca"
+  ],
+  "mark": "marks/decathlon.svg",
+  "mono": "mono/decathlon.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Decathlon_-_logo_(France,_2024).svg",
+   "wikidata": "Q509349"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#3642B8",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "lidl",
+  "name": "Lidl",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR",
+   "GB",
+   "ES",
+   "IT",
+   "PL"
+  ],
+  "domains": [
+   "lidl.nl",
+   "lidl.de",
+   "lidl.com",
+   "lidl.be"
+  ],
+  "mark": "marks/lidl.svg",
+  "mono": "mono/lidl.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.lidl.de",
+   "wikidata": "Q151954"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#0050AA",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "vinted",
+  "name": "Vinted",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR",
+   "GB",
+   "ES",
+   "IT",
+   "PL"
+  ],
+  "domains": [
+   "vinted.nl",
+   "vinted.com",
+   "vinted.fr",
+   "vinted.de",
+   "vinted.co.uk"
+  ],
+  "mark": "marks/vinted.svg",
+  "mono": "mono/vinted.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.vinted.com",
+   "wikidata": "Q11935495"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#007782",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "wayfair",
+  "name": "Wayfair",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA",
+   "GB",
+   "DE"
+  ],
+  "domains": [
+   "wayfair.com",
+   "wayfair.ca",
+   "wayfair.co.uk",
+   "wayfair.de"
+  ],
+  "mark": "marks/wayfair.svg",
+  "mono": "mono/wayfair.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Wayfair_2024_logo.svg",
+   "wikidata": "Q3540193"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#7B189F",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "shop-app",
+  "name": "Shop",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "shop.app"
+  ],
+  "mark": "marks/shop-app.svg",
+  "mono": "mono/shop-app.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.shopify.com/brand-assets",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#7AB55C",
+  "fg": "#000000",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "hellofresh",
+  "name": "HelloFresh",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "hellofresh.com",
+   "hellofresh.nl",
+   "hellofresh.de",
+   "hellofresh.ca"
+  ],
+  "mark": "marks/hellofresh.svg",
+  "mono": "mono/hellofresh.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.hellofreshgroup.com/en/newsroom/press-material/brand",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#99CC33",
+  "fg": "#000000",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "bol",
+  "name": "bol",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "bol.com"
+  ],
+  "mark": "marks/bol.svg",
+  "mono": "mono/bol.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bol.com_2019_logo.svg",
+   "wikidata": "Q609913"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0000A4",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "coolblue",
+  "name": "Coolblue",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE"
+  ],
+  "domains": [
+   "coolblue.nl",
+   "coolblue.be",
+   "coolblue.de"
+  ],
+  "mark": "marks/coolblue.svg",
+  "mono": "mono/coolblue.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coolblue_Logo.svg",
+   "wikidata": "Q4992516"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FF6600",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "wehkamp",
+  "name": "Wehkamp",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "wehkamp.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "albert-heijn",
+  "name": "Albert Heijn",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "ah.nl",
+   "ah.be"
+  ],
+  "mark": "marks/albert-heijn.svg",
+  "mono": "mono/albert-heijn.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.ah.nl",
+   "wikidata": "Q1653985"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#04ACE6",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "jumbo",
+  "name": "Jumbo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "jumbo.com"
+  ],
+  "mark": "marks/jumbo.svg",
+  "mono": "mono/jumbo.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.jumbo.com/",
+   "wikidata": "Q2262314"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "picnic",
+  "name": "Picnic",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "FR"
+  ],
+  "domains": [
+   "picnic.app",
+   "picnic.nl"
+  ],
+  "mark": "marks/picnic.svg",
+  "mono": "mono/picnic.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://picnic.app/nl/feestdagen/",
+   "wikidata": "Q32414703"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E1171E",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "hema",
+  "name": "HEMA",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR"
+  ],
+  "domains": [
+   "hema.nl",
+   "hema.com",
+   "hema.be"
+  ],
+  "mark": "marks/hema.svg",
+  "mono": "mono/hema.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:HEMA_Logo.svg",
+   "wikidata": "Q903805"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#E3191C",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "blokker",
+  "name": "Blokker",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "blokker.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "mediamarkt",
+  "name": "MediaMarkt",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "AT",
+   "ES",
+   "IT",
+   "PL"
+  ],
+  "domains": [
+   "mediamarkt.nl",
+   "mediamarkt.de",
+   "mediamarkt.be",
+   "mediamarkt.es"
+  ],
+  "mark": "marks/mediamarkt.svg",
+  "mono": "mono/mediamarkt.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.mediamarkt.de",
+   "wikidata": "Q2381223"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#DF0000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "de-bijenkorf",
+  "name": "de Bijenkorf",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "debijenkorf.nl"
+  ],
+  "mark": "marks/de-bijenkorf.svg",
+  "mono": "mono/de-bijenkorf.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:De_Bijenkorf_logo.svg",
+   "wikidata": "Q2063937"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "douglas",
+  "name": "Douglas",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "AT",
+   "PL",
+   "IT",
+   "ES"
+  ],
+  "domains": [
+   "douglas.nl",
+   "douglas.de",
+   "douglas.com"
+  ],
+  "mark": "marks/douglas.svg",
+  "mono": "mono/douglas.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Douglas_Logo_06.2018.svg",
+   "wikidata": "Q2052213"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#161615",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "kruidvat",
+  "name": "Kruidvat",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "kruidvat.nl",
+   "kruidvat.be"
+  ],
+  "mark": "marks/kruidvat.svg",
+  "mono": "mono/kruidvat.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kruidvat_logo.svg",
+   "wikidata": "Q2226366"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#F6C058",
+  "fg": "#000000",
+  "checks": [
+   "wordmark",
+   "heavy"
+  ],
+  "review": null
+ },
+ {
+  "id": "etos",
+  "name": "Etos",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "etos.nl"
+  ],
+  "mark": "marks/etos.svg",
+  "mono": "mono/etos.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Etos_logo.svg",
+   "wikidata": "Q2609459"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "gamma",
+  "name": "GAMMA",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "gamma.nl",
+   "gamma.be"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "praxis",
+  "name": "Praxis",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "praxis.nl"
+  ],
+  "mark": "marks/praxis.svg",
+  "mono": "mono/praxis.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Praxis_logo_2018.svg",
+   "wikidata": "Q2741995"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#E20019",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "karwei",
+  "name": "Karwei",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "karwei.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "leen-bakker",
+  "name": "Leen Bakker",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "leenbakker.nl",
+   "leenbakker.be"
+  ],
+  "mark": "marks/leen-bakker.svg",
+  "mono": "mono/leen-bakker.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.leenbakker.nl/",
+   "wikidata": "Q3333662"
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#CD0279",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "jysk",
+  "name": "JYSK",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "DK",
+   "SE",
+   "NO",
+   "PL",
+   "CA"
+  ],
+  "domains": [
+   "jysk.nl",
+   "jysk.com",
+   "jysk.de",
+   "jysk.ca"
+  ],
+  "mark": "marks/jysk.svg",
+  "mono": "mono/jysk.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://jysk.nl/",
+   "wikidata": "Q138913"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "intertoys",
+  "name": "Intertoys",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "intertoys.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "fonq",
+  "name": "fonQ",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "fonq.nl",
+   "fonq.be"
+  ],
+  "mark": "marks/fonq.svg",
+  "mono": "mono/fonq.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fonq-logo-new.svg",
+   "wikidata": "Q22018619"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#F18972",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "bax-music",
+  "name": "Bax Music",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE"
+  ],
+  "domains": [
+   "bax-shop.nl",
+   "bax-shop.be",
+   "bax-shop.de"
+  ],
+  "mark": "marks/bax-music.svg",
+  "mono": "mono/bax-music.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bax_Music_logo.svg",
+   "wikidata": "Q133854740"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#C30061",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "azerty",
+  "name": "Azerty",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "azerty.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "alternate",
+  "name": "Alternate",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "DE",
+   "BE"
+  ],
+  "domains": [
+   "alternate.nl",
+   "alternate.de",
+   "alternate.be"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "megekko",
+  "name": "Megekko",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "megekko.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "marktplaats",
+  "name": "Marktplaats",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "marktplaats.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "zeeman",
+  "name": "Zeeman",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE",
+   "FR"
+  ],
+  "domains": [
+   "zeeman.com"
+  ],
+  "mark": "marks/zeeman.svg",
+  "mono": "mono/zeeman.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeeman_logo.svg",
+   "wikidata": "Q184399"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#00519E",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "bever",
+  "name": "Bever",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "domains": [
+   "bever.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "hunkemoller",
+  "name": "Hunkemöller",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE",
+   "DE"
+  ],
+  "domains": [
+   "hunkemoller.com",
+   "hunkemoller.nl"
+  ],
+  "mark": "marks/hunkemoller.svg",
+  "mono": "mono/hunkemoller.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hunkemoeller_Logo.svg",
+   "wikidata": "Q2604175"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "we-fashion",
+  "name": "WE Fashion",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "domains": [
+   "wefashion.com",
+   "wefashion.nl"
+  ],
+  "mark": "marks/we-fashion.svg",
+  "mono": "mono/we-fashion.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:WE_Fashion_logo.svg",
+   "wikidata": "Q1987861"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#1A1A1A",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "suitsupply",
+  "name": "Suitsupply",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "suitsupply.com"
+  ],
+  "mark": "marks/suitsupply.svg",
+  "mono": "mono/suitsupply.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://suitsupply.com/en-nl/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#2D2E2C",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "vanden-borre",
+  "name": "Vanden Borre",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BE"
+  ],
+  "domains": [
+   "vandenborre.be"
+  ],
+  "mark": "marks/vanden-borre.svg",
+  "mono": "mono/vanden-borre.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vanden_Borre_logo_(2017).svg",
+   "wikidata": "Q3554485"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#DD0300",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "krefel",
+  "name": "Krëfel",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BE"
+  ],
+  "domains": [
+   "krefel.be"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "otto",
+  "name": "OTTO",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "domains": [
+   "otto.de"
+  ],
+  "mark": "marks/otto.svg",
+  "mono": "mono/otto.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.ottogroup.com/en/presse/material.php",
+   "wikidata": "Q466688"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#D4021D",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark",
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "saturn",
+  "name": "Saturn",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "domains": [
+   "saturn.de"
+  ],
+  "mark": "marks/saturn.svg",
+  "mono": "mono/saturn.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.saturn.de",
+   "wikidata": "Q2543504"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#EB680B",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "tchibo",
+  "name": "Tchibo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "tchibo.de",
+   "tchibo.nl"
+  ],
+  "mark": "marks/tchibo.svg",
+  "mono": "mono/tchibo.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tchibo_Logo_Kachel_Ohne_Schutzzone_2017.svg",
+   "wikidata": "Q564213"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#003976",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "kaufland",
+  "name": "Kaufland",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "PL",
+   "CZ"
+  ],
+  "domains": [
+   "kaufland.de"
+  ],
+  "mark": "marks/kaufland.svg",
+  "mono": "mono/kaufland.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.kaufland.com",
+   "wikidata": "Q685967"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E10915",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "rossmann",
+  "name": "Rossmann",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "PL"
+  ],
+  "domains": [
+   "rossmann.de"
+  ],
+  "mark": "marks/rossmann.svg",
+  "mono": "mono/rossmann.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.rossmann.de",
+   "wikidata": "Q316004"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#C3002D",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "dm",
+  "name": "dm",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "dm.de",
+   "dm.at"
+  ],
+  "mark": "marks/dm.svg",
+  "mono": "mono/dm.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.dm.de",
+   "wikidata": "Q266572"
+  },
+  "available": [
+   "simple-icons",
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#002878",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "thomann",
+  "name": "Thomann",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "thomann.de",
+   "thomann.nl"
+  ],
+  "mark": "marks/thomann.svg",
+  "mono": "mono/thomann.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomann_logo.svg",
+   "wikidata": "Q1539868"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#00B5BD",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "galaxus",
+  "name": "Galaxus",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CH",
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "galaxus.ch",
+   "galaxus.de",
+   "digitec.ch"
+  ],
+  "mark": "marks/galaxus.svg",
+  "mono": "mono/galaxus.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.galaxus.de",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "home24",
+  "name": "home24",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "NL"
+  ],
+  "domains": [
+   "home24.de",
+   "home24.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "bonprix",
+  "name": "bonprix",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "NL"
+  ],
+  "domains": [
+   "bonprix.de",
+   "bonprix.nl"
+  ],
+  "mark": "marks/bonprix.svg",
+  "mono": "mono/bonprix.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.bonprix.nl/",
+   "wikidata": "Q892852"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "invisible"
+  ],
+  "review": null
+ },
+ {
+  "id": "conrad",
+  "name": "Conrad",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "NL",
+   "AT"
+  ],
+  "domains": [
+   "conrad.de",
+   "conrad.nl"
+  ],
+  "mark": "marks/conrad.svg",
+  "mono": "mono/conrad.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Conrad_Electronic_logo.svg",
+   "wikidata": "Q467136"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#4281FF",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "obi",
+  "name": "OBI",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "AT"
+  ],
+  "domains": [
+   "obi.de"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "hornbach",
+  "name": "Hornbach",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "DE",
+   "NL",
+   "AT"
+  ],
+  "domains": [
+   "hornbach.de",
+   "hornbach.nl"
+  ],
+  "mark": "marks/hornbach.svg",
+  "mono": "mono/hornbach.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hornbach_Logo_black.svg",
+   "wikidata": "Q685926"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#231F20",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "argos",
+  "name": "Argos",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "argos.co.uk"
+  ],
+  "mark": "marks/argos.svg",
+  "mono": "mono/argos.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.argos.co.uk",
+   "wikidata": "Q4789707"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#DA291C",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "john-lewis",
+  "name": "John Lewis",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "johnlewis.com"
+  ],
+  "mark": "marks/john-lewis.svg",
+  "mono": "mono/john-lewis.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.johnlewis.com/",
+   "wikidata": "Q1918981"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "tesco",
+  "name": "Tesco",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "tesco.com"
+  ],
+  "mark": "marks/tesco.svg",
+  "mono": "mono/tesco.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.tesco.com",
+   "wikidata": "Q25172225"
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#00539F",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "currys",
+  "name": "Currys",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "currys.co.uk"
+  ],
+  "mark": "marks/currys.svg",
+  "mono": "mono/currys.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Currys_Logo.svg",
+   "wikidata": "Q3246464"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#4C12A1",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "next",
+  "name": "Next",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "next.co.uk"
+  ],
+  "mark": "marks/next.svg",
+  "mono": "mono/next.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Next_Group_logo.svg",
+   "wikidata": "Q246655"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "marks-and-spencer",
+  "name": "Marks & Spencer",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "marksandspencer.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "boots",
+  "name": "Boots",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "boots.com"
+  ],
+  "mark": "marks/boots.svg",
+  "mono": "mono/boots.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.boots-uk.com",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#05054B",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "very",
+  "name": "Very",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "very.co.uk"
+  ],
+  "mark": "marks/very.svg",
+  "mono": "mono/very.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Very-Group-Logo-2.svg",
+   "wikidata": "Q7501116"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#EB71A5",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "ao",
+  "name": "AO",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "ao.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "boohoo",
+  "name": "boohoo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "boohoo.com"
+  ],
+  "mark": "marks/boohoo.svg",
+  "mono": "mono/boohoo.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.boohoo.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#F7B6CC",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "jd-sports",
+  "name": "JD Sports",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB",
+   "NL"
+  ],
+  "domains": [
+   "jdsports.co.uk",
+   "jdsports.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "screwfix",
+  "name": "Screwfix",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "screwfix.com"
+  ],
+  "mark": "marks/screwfix.svg",
+  "mono": "mono/screwfix.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.screwfix.com/",
+   "wikidata": "Q7439115"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#0053A0",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "b-and-q",
+  "name": "B&Q",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "diy.com"
+  ],
+  "mark": "marks/b-and-q.svg",
+  "mono": "mono/b-and-q.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:B%26Q_company_logo.svg",
+   "wikidata": "Q707602"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FF6600",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "ocado",
+  "name": "Ocado",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "domains": [
+   "ocado.com"
+  ],
+  "mark": "marks/ocado.svg",
+  "mono": "mono/ocado.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocado_Group_Logo.svg",
+   "wikidata": "Q7075640"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#303C42",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "cdiscount",
+  "name": "Cdiscount",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "cdiscount.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "fnac",
+  "name": "Fnac",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR",
+   "BE"
+  ],
+  "domains": [
+   "fnac.com",
+   "fnac.be"
+  ],
+  "mark": "marks/fnac.svg",
+  "mono": "mono/fnac.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.fnac.com",
+   "wikidata": "Q676585"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E1A925",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "darty",
+  "name": "Darty",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "darty.com"
+  ],
+  "mark": "marks/darty.svg",
+  "mono": "mono/darty.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.darty.com",
+   "wikidata": "Q2439098"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#EB1B23",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "boulanger",
+  "name": "Boulanger",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "boulanger.com"
+  ],
+  "mark": "marks/boulanger.svg",
+  "mono": "mono/boulanger.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.boulanger.com",
+   "wikidata": "Q2921695"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#FD5300",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "leroy-merlin",
+  "name": "Leroy Merlin",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR",
+   "ES",
+   "IT",
+   "PL",
+   "BR"
+  ],
+  "domains": [
+   "leroymerlin.fr",
+   "leroymerlin.es",
+   "leroymerlin.com.br"
+  ],
+  "mark": "marks/leroy-merlin.svg",
+  "mono": "mono/leroy-merlin.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.leroymerlin.fr",
+   "wikidata": "Q889624"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#78BE20",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "carrefour",
+  "name": "Carrefour",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR",
+   "ES",
+   "BR"
+  ],
+  "domains": [
+   "carrefour.fr",
+   "carrefour.es",
+   "carrefour.com.br"
+  ],
+  "mark": "marks/carrefour.svg",
+  "mono": "mono/carrefour.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://en.wikipedia.org/wiki/File:Carrefour_logo_no_tag.svg",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#004E9F",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "la-redoute",
+  "name": "La Redoute",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "domains": [
+   "laredoute.fr"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "veepee",
+  "name": "Veepee",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "FR",
+   "NL",
+   "BE",
+   "ES"
+  ],
+  "domains": [
+   "veepee.com",
+   "veepee.fr",
+   "veepee.nl"
+  ],
+  "mark": "marks/veepee.svg",
+  "mono": "mono/veepee.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.veepee.fr",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#EC008C",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "back-market",
+  "name": "Back Market",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "world"
+  ],
+  "domains": [
+   "backmarket.com",
+   "backmarket.fr",
+   "backmarket.nl"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "el-corte-ingles",
+  "name": "El Corte Inglés",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "domains": [
+   "elcorteingles.es"
+  ],
+  "mark": "marks/el-corte-ingles.svg",
+  "mono": "mono/el-corte-ingles.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_Corte_Ingl%C3%A9s.svg",
+   "wikidata": "Q623133"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFFFFF",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "pccomponentes",
+  "name": "PcComponentes",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "domains": [
+   "pccomponentes.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "allegro",
+  "name": "Allegro",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "PL"
+  ],
+  "domains": [
+   "allegro.pl"
+  ],
+  "mark": "marks/allegro.svg",
+  "mono": "mono/allegro.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://allegro.pl",
+   "wikidata": "Q58014"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#FF5A00",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "alza",
+  "name": "Alza",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CZ",
+   "SK",
+   "HU",
+   "AT"
+  ],
+  "domains": [
+   "alza.cz",
+   "alza.sk"
+  ],
+  "mark": "marks/alza.svg",
+  "mono": "mono/alza.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Alza.cz_logo.svg",
+   "wikidata": "Q10786832"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#043266",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "boozt",
+  "name": "Boozt",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "SE",
+   "DK",
+   "NO",
+   "FI"
+  ],
+  "domains": [
+   "boozt.com"
+  ],
+  "mark": "marks/boozt.svg",
+  "mono": "mono/boozt.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.boozt.com/nl/en",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "walmart",
+  "name": "Walmart",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA",
+   "MX"
+  ],
+  "domains": [
+   "walmart.com",
+   "walmart.ca",
+   "walmart.com.mx"
+  ],
+  "mark": "marks/walmart.svg",
+  "mono": "mono/walmart.svg",
+  "source": {
+   "type": "wikidata-small-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Walmart_spark_(2025).svg",
+   "wikidata": "Q483551"
+  },
+  "available": [
+   "wikidata-small-logo",
+   "wikidata-logo"
+  ],
+  "bg": "#FFC220",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "target",
+  "name": "Target",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "target.com"
+  ],
+  "mark": "marks/target.svg",
+  "mono": "mono/target.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.target.com",
+   "wikidata": "Q1046951"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#CC0000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "best-buy",
+  "name": "Best Buy",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "bestbuy.com",
+   "bestbuy.ca"
+  ],
+  "mark": "marks/best-buy.svg",
+  "mono": "mono/best-buy.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Best_Buy_logo_2018.svg",
+   "wikidata": "Q533415"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFED31",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "costco",
+  "name": "Costco",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA",
+   "GB",
+   "AU",
+   "JP",
+   "KR",
+   "MX"
+  ],
+  "domains": [
+   "costco.com",
+   "costco.ca"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "home-depot",
+  "name": "The Home Depot",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA",
+   "MX"
+  ],
+  "domains": [
+   "homedepot.com",
+   "homedepot.ca"
+  ],
+  "mark": "marks/home-depot.svg",
+  "mono": "mono/home-depot.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_logo.svg",
+   "wikidata": "Q864407"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFFFFF",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "lowes",
+  "name": "Lowe's",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "lowes.com"
+  ],
+  "mark": "marks/lowes.svg",
+  "mono": "mono/lowes.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lowes_Companies_Logo.svg",
+   "wikidata": "Q1373493"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#004990",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "macys",
+  "name": "Macy's",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "macys.com"
+  ],
+  "mark": "marks/macys.svg",
+  "mono": "mono/macys.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.macysinc.com/news-media/media-assets",
+   "wikidata": "Q5433436"
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#E21A2C",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "kohls",
+  "name": "Kohl's",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "kohls.com"
+  ],
+  "mark": "marks/kohls.svg",
+  "mono": "mono/kohls.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kohl%27s_logo.svg",
+   "wikidata": "Q967265"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#800033",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark",
+   "invisible"
+  ],
+  "review": null
+ },
+ {
+  "id": "nordstrom",
+  "name": "Nordstrom",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "nordstrom.com"
+  ],
+  "mark": "marks/nordstrom.svg",
+  "mono": "mono/nordstrom.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nordstrom_Logo_2019.svg",
+   "wikidata": "Q174310"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#231F20",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "chewy",
+  "name": "Chewy",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "chewy.com",
+   "chewy.ca"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "newegg",
+  "name": "Newegg",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "newegg.com",
+   "newegg.ca"
+  ],
+  "mark": "marks/newegg.svg",
+  "mono": "mono/newegg.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.newegg.com",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#E05E00",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "bh-photo",
+  "name": "B&H Photo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "bhphotovideo.com"
+  ],
+  "mark": "marks/bh-photo.svg",
+  "mono": "mono/bh-photo.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:B%26H_Photo_Video_logo_2021.svg",
+   "wikidata": "Q2919722"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFC845",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "gap",
+  "name": "Gap",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "gap.com",
+   "gapcanada.ca"
+  ],
+  "mark": "marks/gap.svg",
+  "mono": "mono/gap.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Gap_logo.svg",
+   "wikidata": "Q124981193"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "old-navy",
+  "name": "Old Navy",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "oldnavy.com",
+   "oldnavy.ca"
+  ],
+  "mark": "marks/old-navy.svg",
+  "mono": "mono/old-navy.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Navy_Logo.svg",
+   "wikidata": "Q2735242"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#003874",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "ulta",
+  "name": "Ulta Beauty",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "ulta.com"
+  ],
+  "mark": "marks/ulta.svg",
+  "mono": "mono/ulta.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_logo.svg",
+   "wikidata": "Q7880076"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "cvs",
+  "name": "CVS",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "cvs.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "walgreens",
+  "name": "Walgreens",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "walgreens.com"
+  ],
+  "mark": "marks/walgreens.svg",
+  "mono": "mono/walgreens.svg",
+  "source": {
+   "type": "wikidata-small-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_initial_W_logo.svg",
+   "wikidata": "Q1591889"
+  },
+  "available": [
+   "wikidata-small-logo",
+   "wikidata-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#E62324",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "zappos",
+  "name": "Zappos",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "zappos.com"
+  ],
+  "mark": "marks/zappos.svg",
+  "mono": "mono/zappos.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.zappos.com/",
+   "wikidata": null
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#FFE336",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "dicks",
+  "name": "Dick's Sporting Goods",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "dickssportinggoods.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "rei",
+  "name": "REI",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US"
+  ],
+  "domains": [
+   "rei.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "warby-parker",
+  "name": "Warby Parker",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "warbyparker.com"
+  ],
+  "mark": "marks/warby-parker.svg",
+  "mono": "mono/warby-parker.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Warby_Parker_logo.svg",
+   "wikidata": "Q7968882"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#414B56",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "allbirds",
+  "name": "Allbirds",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "allbirds.com"
+  ],
+  "mark": "marks/allbirds.svg",
+  "mono": "mono/allbirds.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Allbirds_logo.svg",
+   "wikidata": "Q30591057"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "staples",
+  "name": "Staples",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "domains": [
+   "staples.com",
+   "staples.ca"
+  ],
+  "mark": "marks/staples.svg",
+  "mono": "mono/staples.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Staples_2019.svg",
+   "wikidata": "Q785943"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "canadian-tire",
+  "name": "Canadian Tire",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "canadiantire.ca"
+  ],
+  "mark": "marks/canadian-tire.svg",
+  "mono": "mono/canadian-tire.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.canadiantire.ca/en.html",
+   "wikidata": "Q1032400"
+  },
+  "available": [
+   "site-icon"
+  ],
+  "bg": "#009E49",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "indigo",
+  "name": "Indigo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "indigo.ca"
+  ],
+  "mark": "marks/indigo.svg",
+  "mono": "mono/indigo.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.goindigo.in",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#09009B",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "sport-chek",
+  "name": "Sport Chek",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "sportchek.ca"
+  ],
+  "mark": "marks/sport-chek.svg",
+  "mono": "mono/sport-chek.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.sportchek.ca/en.html",
+   "wikidata": "Q3494037"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#262626",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "aritzia",
+  "name": "Aritzia",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA",
+   "US"
+  ],
+  "domains": [
+   "aritzia.com"
+  ],
+  "mark": "marks/aritzia.svg",
+  "mono": "mono/aritzia.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aritzia_logo_(2017).svg",
+   "wikidata": "Q4791147"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "roots",
+  "name": "Roots",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "roots.com"
+  ],
+  "mark": "marks/roots.svg",
+  "mono": "mono/roots.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://roots.io/about/brand/",
+   "wikidata": null
+  },
+  "available": [
+   "simple-icons"
+  ],
+  "bg": "#525DDC",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "simons",
+  "name": "Simons",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "simons.ca"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "shoppers-drug-mart",
+  "name": "Shoppers Drug Mart",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "domains": [
+   "shoppersdrugmart.ca"
+  ],
+  "mark": "marks/shoppers-drug-mart.svg",
+  "mono": "mono/shoppers-drug-mart.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoppers-Drug-Mart-Logo.svg",
+   "wikidata": "Q1820137"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#D62025",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "mercado-libre",
+  "name": "Mercado Libre",
+  "kind": [
+   "shop",
+   "carrier"
+  ],
+  "countries": [
+   "BR",
+   "MX",
+   "AR",
+   "CL",
+   "CO"
+  ],
+  "domains": [
+   "mercadolivre.com.br",
+   "mercadolibre.com",
+   "mercadolibre.com.mx",
+   "mercadolibre.com.ar"
+  ],
+  "mark": "marks/mercado-libre.svg",
+  "mono": "mono/mercado-libre.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.mercadolivre.com.br/",
+   "wikidata": "Q950419"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#FFD100",
+  "fg": "#000000",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "magalu",
+  "name": "Magalu",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "magazineluiza.com.br",
+   "magalu.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "americanas",
+  "name": "Americanas",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "americanas.com.br"
+  ],
+  "mark": "marks/americanas.svg",
+  "mono": "mono/americanas.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Americanas.com_logo.svg",
+   "wikidata": "Q3064093"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#E60014",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "casas-bahia",
+  "name": "Casas Bahia",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "casasbahia.com.br"
+  ],
+  "mark": "marks/casas-bahia.svg",
+  "mono": "mono/casas-bahia.svg",
+  "source": {
+   "type": "wikidata-icon",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Casas_Bahia_icon.svg",
+   "wikidata": "Q5048048"
+  },
+  "available": [
+   "wikidata-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#0033C5",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "shopee",
+  "name": "Shopee",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR",
+   "SG",
+   "MY",
+   "ID",
+   "PH",
+   "TH",
+   "VN"
+  ],
+  "domains": [
+   "shopee.com.br",
+   "shopee.com",
+   "shopee.sg"
+  ],
+  "mark": "marks/shopee.svg",
+  "mono": "mono/shopee.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://shopee.com",
+   "wikidata": "Q54863641"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#EE4D2D",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "netshoes",
+  "name": "Netshoes",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "netshoes.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "centauro",
+  "name": "Centauro",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "centauro.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "renner",
+  "name": "Renner",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "lojasrenner.com.br"
+  ],
+  "mark": "marks/renner.svg",
+  "mono": "mono/renner.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logotipo_das_Lojas_Renner.svg",
+   "wikidata": "Q3064071"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#D72027",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "riachuelo",
+  "name": "Riachuelo",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "riachuelo.com.br"
+  ],
+  "mark": "marks/riachuelo.svg",
+  "mono": "mono/riachuelo.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logotipo_da_Riachuelo_(2026).svg",
+   "wikidata": "Q6668462"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#0C2E2D",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "c-and-a",
+  "name": "C&A",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR",
+   "NL",
+   "BE",
+   "DE",
+   "MX"
+  ],
+  "domains": [
+   "cea.com.br",
+   "c-and-a.com"
+  ],
+  "mark": "marks/c-and-a.svg",
+  "mono": "mono/c-and-a.svg",
+  "source": {
+   "type": "site-icon",
+   "license": "brand's own site",
+   "page": "https://www.c-and-a.com/nl/nl/shop?showCountrySelector=true",
+   "wikidata": "Q701338"
+  },
+  "available": [
+   "site-icon",
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "dafiti",
+  "name": "Dafiti",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "dafiti.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "kabum",
+  "name": "KaBuM!",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "kabum.com.br"
+  ],
+  "mark": "marks/kabum.svg",
+  "mono": "mono/kabum.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logotipo_da_KaBuM!.svg",
+   "wikidata": "Q55361070"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FFFFFF",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "submarino",
+  "name": "Submarino",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "submarino.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "natura",
+  "name": "Natura",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "natura.com.br"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "o-boticario",
+  "name": "O Boticário",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "domains": [
+   "boticario.com.br"
+  ],
+  "mark": "marks/o-boticario.svg",
+  "mono": "mono/o-boticario.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Logotipo_do_O_Botic%C3%A1rio.svg",
+   "wikidata": "Q7073219"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "liverpool",
+  "name": "Liverpool",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "domains": [
+   "liverpool.com.mx"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "coppel",
+  "name": "Coppel",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "domains": [
+   "coppel.com"
+  ],
+  "mark": "marks/coppel.svg",
+  "mono": "mono/coppel.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.coppel.com",
+   "wikidata": "Q2497795"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#0266AE",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "falabella",
+  "name": "Falabella",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CL",
+   "CO",
+   "PE"
+  ],
+  "domains": [
+   "falabella.com"
+  ],
+  "mark": "marks/falabella.svg",
+  "mono": "mono/falabella.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Falabella.svg",
+   "wikidata": "Q5135229"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#AAD63E",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "jb-hi-fi",
+  "name": "JB Hi-Fi",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU",
+   "NZ"
+  ],
+  "domains": [
+   "jbhifi.com.au",
+   "jbhifi.co.nz"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "the-iconic",
+  "name": "The Iconic",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU",
+   "NZ"
+  ],
+  "domains": [
+   "theiconic.com.au"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "myer",
+  "name": "Myer",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "myer.com.au"
+  ],
+  "mark": "marks/myer.svg",
+  "mono": "mono/myer.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Myer_Logo.svg",
+   "wikidata": "Q1110323"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#000000",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "bunnings",
+  "name": "Bunnings",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU",
+   "NZ"
+  ],
+  "domains": [
+   "bunnings.com.au"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "woolworths",
+  "name": "Woolworths",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "woolworths.com.au"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "kogan",
+  "name": "Kogan",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "kogan.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "big-w",
+  "name": "BIG W",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "domains": [
+   "bigw.com.au"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ },
+ {
+  "id": "rakuten",
+  "name": "Rakuten",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "domains": [
+   "rakuten.co.jp",
+   "rakuten.com"
+  ],
+  "mark": "marks/rakuten.svg",
+  "mono": "mono/rakuten.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://global.rakuten.com/corp/news/media",
+   "wikidata": "Q7286825"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#BF0000",
+  "fg": "#FFFFFF",
+  "checks": [],
+  "review": null
+ },
+ {
+  "id": "flipkart",
+  "name": "Flipkart",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "domains": [
+   "flipkart.com"
+  ],
+  "mark": "marks/flipkart.svg",
+  "mono": "mono/flipkart.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Flipkart_logo_(2026).svg",
+   "wikidata": "Q1381966"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#F9D00D",
+  "fg": "#000000",
+  "checks": [
+   "wordmark",
+   "heavy"
+  ],
+  "review": null
+ },
+ {
+  "id": "lazada",
+  "name": "Lazada",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "SG",
+   "MY",
+   "ID",
+   "PH",
+   "TH",
+   "VN"
+  ],
+  "domains": [
+   "lazada.com",
+   "lazada.sg"
+  ],
+  "mark": "marks/lazada.svg",
+  "mono": "mono/lazada.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lazada_(2019).svg",
+   "wikidata": "Q18712406"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#EE0A3F",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "tokopedia",
+  "name": "Tokopedia",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "domains": [
+   "tokopedia.com"
+  ],
+  "mark": "marks/tokopedia.svg",
+  "mono": "mono/tokopedia.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokopedia.svg",
+   "wikidata": "Q12521890"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#42B549",
+  "fg": "#000000",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "coupang",
+  "name": "Coupang",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "domains": [
+   "coupang.com"
+  ],
+  "mark": "marks/coupang.svg",
+  "mono": "mono/coupang.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coupang_logo.svg",
+   "wikidata": "Q12620655"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#894F24",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "taobao",
+  "name": "Taobao",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "domains": [
+   "taobao.com"
+  ],
+  "mark": "marks/taobao.svg",
+  "mono": "mono/taobao.svg",
+  "source": {
+   "type": "simple-icons",
+   "license": "CC0-1.0 (Simple Icons)",
+   "page": "https://www.alibabagroup.com/en/ir/reports",
+   "wikidata": "Q2117484"
+  },
+  "available": [
+   "simple-icons",
+   "wikidata-logo"
+  ],
+  "bg": "#E94F20",
+  "fg": "#FFFFFF",
+  "checks": [
+   "other-site"
+  ],
+  "review": null
+ },
+ {
+  "id": "tmall",
+  "name": "Tmall",
+  "kind": [
+   "shop"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "domains": [
+   "tmall.com"
+  ],
+  "mark": "marks/tmall.svg",
+  "mono": "mono/tmall.svg",
+  "source": {
+   "type": "wikidata-logo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tmall_logo.svg",
+   "wikidata": "Q2829108"
+  },
+  "available": [
+   "wikidata-logo"
+  ],
+  "bg": "#FF0036",
+  "fg": "#FFFFFF",
+  "checks": [
+   "wordmark"
+  ],
+  "review": null
+ },
+ {
+  "id": "jd",
+  "name": "JD.com",
+  "kind": [
+   "shop",
+   "carrier"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "domains": [
+   "jd.com"
+  ],
+  "mark": null,
+  "mono": null,
+  "source": null,
+  "available": [],
+  "bg": null,
+  "fg": null,
+  "checks": [
+   "missing"
+  ],
+  "review": null
+ }
+]

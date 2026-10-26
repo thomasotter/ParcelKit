@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "xiaomi",
+      "title": "Xiaomi",
+      "hex": "FF6900",
+      "source": "https://www.mi.com/global",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q1636958",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/PcComponentes.png",
+      "page": "https://commons.wikimedia.org/wiki/File:PcComponentes.png",
+      "license": "CC BY-SA 1.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q77720596",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "tesco",
+      "title": "Tesco",
+      "hex": "00539F",
+      "source": "https://www.tesco.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2022-08-09_Tesco_Skalka_logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2022-08-09_Tesco_Skalka_logo.jpg",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q25172225",
+  "siteTried": "2026-10-26"
+}

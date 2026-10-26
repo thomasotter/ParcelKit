@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "otto",
+      "title": "Otto",
+      "hex": "D4021D",
+      "source": "https://www.ottogroup.com/en/presse/material.php",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Logo_otto_group.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_otto_group.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://static.otto.de/assets-static/global-favicons/favicon.svg",
+      "page": "https://www.otto.de/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q466688",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Price_Club_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Price_Club_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q3402847",
+  "siteTried": "2026-10-26"
+}

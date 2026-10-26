@@ -1,0 +1,19 @@
+{
+  "name": "parcelkit",
+  "version": "1.0.0",
+  "description": "Carriers and shops worldwide with square brand marks",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs && node scripts/check.mjs",
+    "review": "node scripts/review.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "simple-icons": "^16.36.0",
+    "svg-path-bbox": "^2.1.0",
+    "svgo": "^4.1.0"
+  },
+  "private": true
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_Leenbakker.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Leenbakker.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.leenbakker.nl/images/favicons/safari-pinned-tab.svg",
+      "page": "https://www.leenbakker.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q3333662",
+  "siteTried": "2026-10-26"
+}

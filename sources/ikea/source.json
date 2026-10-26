@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "ikea",
+      "title": "IKEA",
+      "hex": "0058A3",
+      "source": "https://www.ikea.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ikea_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ikea_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q54078",
+  "siteTried": "2026-10-26"
+}

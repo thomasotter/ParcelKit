@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/An_Post_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:An_Post_logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q482490",
+  "siteTried": "2026-10-26"
+}

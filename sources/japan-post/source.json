@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Japan_Post_Service_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Post_Service_Logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.post.japanpost.jp/assets/images/favicon/favicon.svg",
+      "page": "https://www.post.japanpost.jp/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q907039",
+  "siteTried": "2026-10-26"
+}

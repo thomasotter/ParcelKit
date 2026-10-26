@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "albertheijn",
+      "title": "Albert Heijn",
+      "hex": "04ACE6",
+      "source": "https://www.ah.nl",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Albert_Heijn_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Albert_Heijn_Logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://static.ah.nl/ah-static/favicon/safari-pinned-tab.svg",
+      "page": "https://www.ah.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1653985",
+  "siteTried": "2026-10-26"
+}

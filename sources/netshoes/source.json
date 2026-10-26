@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Novo_Logo_Netshoes.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Novo_Logo_Netshoes.jpg",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q7000343",
+  "siteTried": "2026-10-26"
+}

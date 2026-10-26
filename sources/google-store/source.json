@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "google",
+      "title": "Google",
+      "hex": "4285F4",
+      "source": "https://partnermarketinghub.withgoogle.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Google_Store_logo_2026.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Google_Store_logo_2026.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q19758689",
+  "siteTried": "2026-10-26"
+}

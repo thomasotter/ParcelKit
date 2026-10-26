@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "zalando",
+      "title": "Zalando",
+      "hex": "FF6900",
+      "source": "https://www.zalando.co.uk",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Zalando_Logo_2024.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zalando_Logo_2024.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://mosaic01.ztat.net/zds/assets/favicon/favicon-lagom-v3.svg",
+      "page": "https://www.zalando.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q136570",
+  "siteTried": "2026-10-26"
+}

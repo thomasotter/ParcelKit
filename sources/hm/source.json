@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "handm",
+      "title": "H&M",
+      "hex": "E50010",
+      "source": "https://www2.hm.com/en_gb/index.html",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/H%26M-Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:H%26M-Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q188326",
+  "siteTried": "2026-10-26"
+}

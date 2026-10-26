@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Canadian_Tire_logo_2022.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Canadian_Tire_logo_2022.png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.canadiantire.ca/etc.clientlibs/ctcweb-ctr/clientlibs/clientlib-base/resources/favicons/safari-pinned-tab.svg",
+      "page": "https://www.canadiantire.ca/en.html",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1032400",
+  "siteTried": "2026-10-26"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "vinted",
+      "title": "Vinted",
+      "hex": "007782",
+      "source": "https://www.vinted.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Vinted_Logo_2018.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vinted_Logo_2018.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q11935495",
+  "siteTried": "2026-10-26"
+}

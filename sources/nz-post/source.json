@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/NZ_Post_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:NZ_Post_logo.png",
+      "license": "CC0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q1144511",
+  "siteTried": "2026-10-26"
+}

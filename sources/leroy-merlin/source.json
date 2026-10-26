@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "leroymerlin",
+      "title": "Leroy Merlin",
+      "hex": "78BE20",
+      "source": "https://www.leroymerlin.fr",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Leroy_Merlin_-_logo_%28France%2C_1995-%29.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Leroy_Merlin_-_logo_(France,_1995-).svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q889624",
+  "siteTried": "2026-10-26"
+}

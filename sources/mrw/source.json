@@ -1,0 +1,13 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/MRW-Logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:MRW-Logo.png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q23767821",
+  "siteTried": "2026-10-26"
+}

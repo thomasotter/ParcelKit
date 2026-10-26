@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "zara",
+      "title": "Zara",
+      "hex": "000000",
+      "source": "https://www.zara.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Zara_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zara_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q147662",
+  "siteTried": "2026-10-26"
+}

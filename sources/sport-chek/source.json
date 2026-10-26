@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/SportChek_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:SportChek_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.sportchek.ca/etc.clientlibs/ctcweb-sc/clientlibs/clientlib-base/resources/favicons/safari-pinned-tab.svg",
+      "page": "https://www.sportchek.ca/en.html",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q3494037",
+  "siteTried": "2026-10-26"
+}

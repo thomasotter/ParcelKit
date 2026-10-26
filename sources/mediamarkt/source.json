@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "mediamarkt",
+      "title": "MediaMarkt",
+      "hex": "DF0000",
+      "source": "https://www.mediamarkt.de",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Media_Markt_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Media_Markt_logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q2381223",
+  "siteTried": "2026-10-26"
+}

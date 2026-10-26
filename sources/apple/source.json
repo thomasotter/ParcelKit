@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "apple",
+      "title": "Apple",
+      "hex": "000000",
+      "source": "https://www.apple.com",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q312",
+  "siteTried": "2026-10-26"
+}

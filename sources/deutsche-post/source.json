@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "deutschepost",
+      "title": "Deutsche Post",
+      "hex": "FFCC00",
+      "source": "https://www.deutschepost.de",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Deutsche_Post.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Deutsche_Post.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.deutschepost.de/.resources/dpag/webresources/assets/icons/favicons/safari-pinned-tab.svg",
+      "page": "https://www.deutschepost.de/de.html",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q5266289",
+  "siteTried": "2026-10-26"
+}

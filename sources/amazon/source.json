@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-icon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazon_icon.svg",
+      "license": "Public domain"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Amazon_2024.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q3884",
+  "siteTried": "2026-10-26"
+}
