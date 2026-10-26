@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Big_Bazar_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Big_Bazar_Logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q15873104",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bigbazar.eu/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

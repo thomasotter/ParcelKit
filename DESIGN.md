@@ -58,7 +58,7 @@ Tried in this order, and `use` picks another one:
 4. The brand's site: an SVG favicon or pinned-tab icon
 5. Wikidata: small logo, icon, then logo
 6. The logo in the site's header (`site-logo`): an SVG image or inline SVG that carries the brand's name or says "logo", and isn't a social, search, cart, flag or payment icon. It comes late because it's mostly a wide wordmark and sometimes the wrong image.
-7. The logo on the rendered site (`site-render`): for a brand with no SVG at all, the fetch renders the site in a headless browser and takes the image or SVG in the top 200px that links home or carries the name, with the colours the page's CSS gives it.
+7. The logo on the rendered site (`site-render`): for a brand with no SVG at all, the fetch renders the site in a headless browser and takes the image, SVG or CSS background in the top 200px that links home or carries the name, with the colours the page's CSS gives it. Home is the root, a language root like `/nl` or `/nl/nl`, or the page itself.
 8. A traced PNG logo (`site-trace`): when that logo on the rendered site is only a PNG, it is traced to an SVG as a last resort. Flat logos come out well. The tile gets the `traced` check, so look at it, and replace it with a `manual.svg` when the brand has a real one.
 
 The site also gives the app icon (`app-icon.png`, used for colours only, never as the tile) and its declared colours (`source.json` → `site.colours`).
@@ -102,6 +102,7 @@ Shown on the review page:
 - `site-differs`: the tile's colours are not the ones on the app icon from the brand's site
 - `traced`: traced from a PNG logo, so check the shapes
 - `edge`: the tile's outer edge isn't one colour, so it shows strips or a frame
+- `moved`: the brand's site sends you to another brand's site (CoolCat to Wehkamp) or a bot wall, so nothing from that site is used. The brand may be gone or renamed
 - `wordmark`: wider than 2.5:1, so small on a square tile
 - `low-contrast`: mark and tile under 1.5:1
 - `other-site`: the Simple Icons source is on another site, so it may be another brand

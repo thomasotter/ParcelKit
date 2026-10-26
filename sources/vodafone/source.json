@@ -1,0 +1,31 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "simple-icons": {
+      "slug": "vodafone",
+      "title": "Vodafone",
+      "hex": "E60000",
+      "source": "https://web.vodafone.com.eg",
+      "license": "CC0-1.0 (Simple Icons)"
+    },
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Vodafone_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vodafone_Logo.svg",
+      "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://www.ziggo.nl/content/dam/email/bimi/Vodafone_Icon_RGB_RED_tiny_ps.svg",
+      "domain": "vodafone.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q122141",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vodafone.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.vodafone.nl/apple-touch-icon.png"
+  },
+  "bimi": "https://www.ziggo.nl/content/dam/email/bimi/Vodafone_Icon_RGB_RED_tiny_ps.svg"
+}

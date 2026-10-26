@@ -1,0 +1,23 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.otrium.nl/static/favicon.svg",
+      "page": "https://www.otrium.nl/dames",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/bd24ff8f-39bf-4dc9-a68f-7a037ed18dd7.svg",
+      "domain": "otrium.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.otrium.nl/dames",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/bd24ff8f-39bf-4dc9-a68f-7a037ed18dd7.svg"
+}

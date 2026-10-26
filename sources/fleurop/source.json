@@ -1,0 +1,31 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Fleurop_2017_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fleurop_2017_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.fleurop.nl/media/78/d8/e7/1718694057/logo-fleurop-mb.svg?ts=1718694057",
+      "page": "https://www.fleurop.nl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.fleurop.nl/media/16/7c/e3/1627547732/logo-fleurop.svg?ts=1627547732",
+      "page": "https://www.fleurop.nl/",
+      "rel": "apple-touch-icon",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q692179",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.fleurop.nl/",
+    "colours": {
+      "theme": "#FFF"
+    },
+    "logo": "https://www.fleurop.nl/media/78/d8/e7/1718694057/logo-fleurop-mb.svg?ts=1718694057"
+  },
+  "bimi": null
+}

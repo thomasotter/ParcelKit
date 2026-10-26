@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.open32.nl/static/version1793005020/frontend/Open32/Open32/nl_NL/images/logo.svg",
+      "page": "https://www.open32.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.open32.nl/",
+    "colours": {
+      "theme": "#000000",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.open32.nl/static/version1793005020/frontend/Open32/Open32/nl_NL/images/logo.svg",
+    "app": "https://www.open32.nl/static/version1793005020/frontend/Open32/Open32/nl_NL/Magento_Theme/icons/apple-touch-icon.png"
+  },
+  "bimi": null
+}

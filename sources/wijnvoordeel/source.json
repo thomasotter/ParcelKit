@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-trace": {
+      "url": "https://www.wijnvoordeel.nl/media_183f8271a4cafd8a55fd5a26db2f3fae5aff28d15.png?format=webply&optimize=medium&width=1335&height=148",
+      "page": "https://www.wijnvoordeel.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.wijnvoordeel.nl/",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

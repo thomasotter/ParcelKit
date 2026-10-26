@@ -1,6 +1,12 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
+  "files": {
+    "site-trace": {
+      "url": "https://prod.cdn.plein.nl/images/logo-animatie-3120x130.png",
+      "page": "https://www.plein.nl/",
+      "license": "brand's own site"
+    }
+  },
   "site": {
     "tried": "2026-10-26",
     "page": null,

@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Shoeby-logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shoeby-logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.shoeby.nl/on/demandware.static/Sites-NL-Site/-/default/dwba3bf756/img/svg/logo.svg",
+      "page": "https://www.shoeby.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q109186138",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.shoeby.nl/",
+    "colours": {},
+    "logo": "https://www.shoeby.nl/on/demandware.static/Sites-NL-Site/-/default/dwba3bf756/img/svg/logo.svg",
+    "app": "https://www.shoeby.nl/on/demandware.static/Sites-NL-Site/-/default/dw2952ab3c/images/favicon-196x196.png"
+  },
+  "bimi": null
+}

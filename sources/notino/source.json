@@ -1,0 +1,18 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "bimi": {
+      "url": "https://static.mailkit.eu/templates/notino/NB.svg",
+      "domain": "notino.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://static.mailkit.eu/templates/notino/NB.svg"
+}

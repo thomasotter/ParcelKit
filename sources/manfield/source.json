@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.manfield.com/",
+      "page": "https://www.manfield.com/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.manfield.com/safari-pinned-tab.svg",
+      "page": "https://www.manfield.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.manfield.com/",
+    "colours": {
+      "theme": "#000000",
+      "pinned": "#000000",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.manfield.com/",
+    "app": "https://www.manfield.com/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

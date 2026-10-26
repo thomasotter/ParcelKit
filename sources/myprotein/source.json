@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Myprotein-logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Myprotein-logo.jpg",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://nl.myprotein.com/",
+      "page": "https://nl.myprotein.com/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q20709719",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://nl.myprotein.com/",
+    "colours": {},
+    "logo": "https://nl.myprotein.com/"
+  },
+  "bimi": null
+}

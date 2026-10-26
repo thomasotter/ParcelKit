@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-render": {
+      "url": "https://www.ekomenu.nl/assets/images/ekomenu-logo-rgb.svg",
+      "page": "https://www.ekomenu.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ekomenu.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.ekomenu.nl/assets/images/apple-touch-icon.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

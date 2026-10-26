@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Lush_Logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Lush_Logo.png",
+      "license": "CC BY-SA 4.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q1585448",
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

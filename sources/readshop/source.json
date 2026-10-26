@@ -1,0 +1,17 @@
+{
+  "fetched": "2026-10-26",
+  "files": {},
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.readshop.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.readshop.nl/client/assets/android-chrome-512x512.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

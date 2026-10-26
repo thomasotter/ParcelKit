@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tommy_hilfig_vectorlogo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tommy_hilfig_vectorlogo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://nl.tommy.com/",
+      "page": "https://nl.tommy.com/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q634881",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://nl.tommy.com/",
+    "colours": {
+      "theme": "#000C2D",
+      "manifestTheme": "#00174F",
+      "manifestBackground": "#FFF"
+    },
+    "logo": "https://nl.tommy.com/",
+    "app": "https://nl.tommy.com/prod/live/th/shared-assets/active/icons/th/TH_512x512.png"
+  },
+  "bimi": null
+}

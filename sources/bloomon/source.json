@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.bloomon.nl/assets/branded-icons/logo.svg",
+      "page": "https://www.bloomon.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bloomon.nl/",
+    "colours": {
+      "theme": "#FFF"
+    },
+    "logo": "https://www.bloomon.nl/assets/branded-icons/logo.svg",
+    "app": "https://www.bloomon.nl/assets/branded-icons/favicons/favicon-192x192.png"
+  },
+  "bimi": null
+}

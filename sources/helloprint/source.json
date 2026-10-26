@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.helloprint.com/nl-nl/",
+      "page": "https://www.helloprint.com/nl-nl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.helloprint.com/nl-nl/themes/whitelabel/img/favicons/helloprint/safari-pinned-tab.svg",
+      "page": "https://www.helloprint.com/nl-nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.helloprint.com/nl-nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#333333",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.helloprint.com/nl-nl/",
+    "app": "https://www.helloprint.com/nl-nl/themes/whitelabel/img/favicons/helloprint/apple-touch-icon.png"
+  },
+  "bimi": null
+}

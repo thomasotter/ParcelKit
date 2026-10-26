@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Ace_%26_Tate_Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ace_%26_Tate_Logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.aceandtate.com/_next/static/media/bcorp.6e4bef5e.svg",
+      "page": "https://www.aceandtate.com/nl-en",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q110516413",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.aceandtate.com/nl-en",
+    "colours": {},
+    "logo": "https://www.aceandtate.com/_next/static/media/bcorp.6e4bef5e.svg",
+    "app": "https://www.aceandtate.com/static/favicons/favicon-196x196.png"
+  },
+  "bimi": null
+}

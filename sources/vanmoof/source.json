@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/VanMoof-Logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:VanMoof-Logo.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-render": {
+      "url": "https://www.vanmoof.com/nl-NL",
+      "page": "https://www.vanmoof.com/nl-NL",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q5881409",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.vanmoof.com/en-NL",
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

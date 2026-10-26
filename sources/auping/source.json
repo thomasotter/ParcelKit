@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Auping-Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Auping-Logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.auping.com/images/Logo-Auping-white.svg",
+      "page": "https://www.auping.com/nl",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1689453",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.auping.com/nl",
+    "colours": {
+      "theme": "#00539F"
+    },
+    "logo": "https://www.auping.com/images/Logo-Auping-white.svg"
+  },
+  "bimi": null
+}

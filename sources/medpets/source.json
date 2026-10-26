@@ -1,0 +1,34 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://images.onlinepets.com/universal/logos/Logo_NL_nopayoff.svg?auto=format",
+      "page": "https://www.medpets.nl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.medpets.nl/safari-pinned-tab.svg",
+      "page": "https://www.medpets.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.medpets.nl/bimi_logo.svg",
+      "domain": "medpets.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.medpets.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://images.onlinepets.com/universal/logos/Logo_NL_nopayoff.svg?auto=format",
+    "app": "https://www.medpets.nl/android-chrome-512x512.png"
+  },
+  "bimi": "https://www.medpets.nl/bimi_logo.svg"
+}

@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Logo_of_Hans_Anders.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Hans_Anders.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.hansanders.nl/",
+      "page": "https://www.hansanders.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q1884976",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hansanders.nl/",
+    "colours": {},
+    "logo": "https://www.hansanders.nl/",
+    "app": "https://www.hansanders.nl/on/demandware.static/Sites-hansanders-nl-Site/-/default/dwc8e093b2/img/content/favicons/android-icon-192x192.png"
+  },
+  "bimi": null
+}

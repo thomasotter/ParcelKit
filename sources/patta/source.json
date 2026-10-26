@@ -1,0 +1,19 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://patta.nl/cdn/shop/t/260/assets/logo.promo-app.svg?v=14120292021898923831731948341",
+      "page": "https://patta.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://patta.nl/",
+    "colours": {
+      "theme": "#FFF"
+    },
+    "logo": "https://patta.nl/cdn/shop/t/260/assets/logo.promo-app.svg?v=14120292021898923831731948341"
+  },
+  "bimi": null
+}

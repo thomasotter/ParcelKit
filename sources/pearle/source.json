@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://gv-brxm.imgix.net/binaries/_ht_1560345119103/content/gallery/nl-pearle/logos/logo-white-desktop.svg",
+      "page": "https://www.pearle.nl/",
+      "license": "brand's own site"
+    },
+    "site-icon": {
+      "url": "https://www.pearle.nl/favicon/safari-pinned-tab.svg",
+      "page": "https://www.pearle.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.pearle.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#009878",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://gv-brxm.imgix.net/binaries/_ht_1560345119103/content/gallery/nl-pearle/logos/logo-white-desktop.svg",
+    "app": "https://www.pearle.nl/favicon/android-chrome-192x192.png"
+  },
+  "bimi": null
+}
