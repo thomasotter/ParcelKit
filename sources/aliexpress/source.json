@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/AliExpress_2024.svg",
       "page": "https://commons.wikimedia.org/wiki/File:AliExpress_2024.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/226d96d3-a6a3-497e-8294-ce61f428d264.svg",
+      "domain": "aliexpress.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q29904317",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://nl.aliexpress.com/?gatewayAdapt=glo2nld",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/226d96d3-a6a3-497e-8294-ce61f428d264.svg"
 }

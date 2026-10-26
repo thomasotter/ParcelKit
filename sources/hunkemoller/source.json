@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Hunkemoeller_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Hunkemoeller_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.hunkemoller.com/on/demandware.static/-/Library-Sites-hkm-content-global/default/dwcf728530/images/HKM_Logo_Burgundy.svg",
+      "page": "https://www.hunkemoller.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2604175",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hunkemoller.com/",
+    "colours": {
+      "theme": "#FABFC0"
+    },
+    "logo": "https://www.hunkemoller.com/on/demandware.static/-/Library-Sites-hkm-content-global/default/dwcf728530/images/HKM_Logo_Burgundy.svg",
+    "app": "https://www.hunkemoller.com/on/demandware.static/Sites-hunkemoller-us-Site/-/default/dwb83c010b/images/apple-icon-57x57.png"
+  },
+  "bimi": null
 }

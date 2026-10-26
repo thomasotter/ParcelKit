@@ -12,8 +12,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.apple.com/",
+      "page": "https://www.apple.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.apple.com/bimi/v2/apple.svg",
+      "domain": "apple.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q312",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.apple.com/",
+    "colours": {},
+    "logo": "https://www.apple.com/",
+    "app": "https://www.apple.com/apple-touch-icon.png"
+  },
+  "bimi": "https://www.apple.com/bimi/v2/apple.svg"
 }

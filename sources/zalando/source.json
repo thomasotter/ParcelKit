@@ -18,8 +18,25 @@
       "page": "https://www.zalando.nl/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.zalando.nl/",
+      "page": "https://www.zalando.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://demand-cdn.s3.eu-central-1.amazonaws.com/tech-crm/BIMI/fs-V3/order_1503132189_logo.svg",
+      "domain": "zalando.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q136570",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zalando.nl/",
+    "colours": {},
+    "logo": "https://www.zalando.nl/",
+    "app": "https://mosaic02.ztat.net/rnd/ng/webmanifest-assets/zalando-512-87e592099f9f.png"
+  },
+  "bimi": "https://demand-cdn.s3.eu-central-1.amazonaws.com/tech-crm/BIMI/fs-V3/order_1503132189_logo.svg"
 }

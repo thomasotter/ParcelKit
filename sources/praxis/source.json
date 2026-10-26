@@ -5,8 +5,28 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Praxis_logo_2018.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Praxis_logo_2018.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://assets.praxis.nl/public/images/praxis-vdm-white.svg",
+      "page": "https://www.praxis.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://assets.praxis.nl/public/images/praxis-bimi.svg",
+      "domain": "praxis.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2741995",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.praxis.nl/",
+    "colours": {
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://assets.praxis.nl/public/images/praxis-vdm-white.svg",
+    "app": "https://assets.praxis.nl/layout-next/favicons/praxis-192-2b844b5308.png"
+  },
+  "bimi": "https://assets.praxis.nl/public/images/praxis-bimi.svg"
 }

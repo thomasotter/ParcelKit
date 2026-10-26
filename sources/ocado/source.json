@@ -8,5 +8,11 @@
     }
   },
   "wikidata": "Q7075640",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ocado.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

@@ -1,5 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.ontrac.com/wp-content/themes/ontrac/assets/images/logo.svg",
+      "page": "https://www.ontrac.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ontrac.com/",
+    "colours": {},
+    "logo": "https://www.ontrac.com/wp-content/themes/ontrac/assets/images/logo.svg",
+    "app": "https://www.ontrac.com/wp-content/uploads/2023/03/cropped-cropped-faviconArtboard-1-192x192.png"
+  },
+  "bimi": null
 }

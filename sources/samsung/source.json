@@ -12,8 +12,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Samsung_wordmark.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.samsung.com/nl/",
+      "page": "https://www.samsung.com/nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q20716",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.samsung.com/nl/",
+    "colours": {
+      "theme": "#0C4DA2"
+    },
+    "logo": "https://www.samsung.com/nl/",
+    "app": "https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/pwa/icon/pwa_icon_192x192.png"
+  },
+  "bimi": null
 }

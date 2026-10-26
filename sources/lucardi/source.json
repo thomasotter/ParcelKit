@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Logo_Lucardi_Juwelier.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Lucardi_Juwelier.JPG",
+      "license": "CC BY-SA 3.0",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.lucardi.nl/",
+      "page": "https://www.lucardi.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q13774940",
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
+}

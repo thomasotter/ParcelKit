@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Allegro.pl_sklep.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Allegro.pl_sklep.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://allegro.pl/allegro-bimi.svg",
+      "domain": "allegro.pl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q58014",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://allegro.pl/allegro-bimi.svg"
 }

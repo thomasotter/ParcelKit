@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Zeeman_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Zeeman_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://a.storyblok.com/f/278838/143x40/9d66bcf890/zeeman-logo-svg.svg",
+      "page": "https://www.zeeman.com/nl-nl",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q184399",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zeeman.com/nl-nl",
+    "colours": {
+      "theme": "#F8DC00"
+    },
+    "logo": "https://a.storyblok.com/f/278838/143x40/9d66bcf890/zeeman-logo-svg.svg",
+    "app": "https://www.zeeman.com/_static/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
 }

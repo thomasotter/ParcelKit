@@ -1,5 +1,25 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://colisprive.fr/wp-content/themes/colis-prive-newlook/assets/images/logo-paack-bandeau.svg",
+      "page": "https://colisprive.fr/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://app.powerbimi.com/28097/4717fdaa-245d-4700-9b48-a34e4697280b.svg",
+      "domain": "colisprive.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://colisprive.fr/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://colisprive.fr/wp-content/themes/colis-prive-newlook/assets/images/logo-paack-bandeau.svg",
+    "app": "https://colisprive.fr/wp-content/themes/colis-prive-newlook/assets/images/favicon/faviconCP-192x192.png"
+  },
+  "bimi": "https://app.powerbimi.com/28097/4717fdaa-245d-4700-9b48-a34e4697280b.svg"
 }

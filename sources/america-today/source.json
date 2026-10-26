@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Logo_America_Today.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_America_Today.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.america-today.com/on/demandware.static/Sites-AmericaToday-Site/-/default/dwa02a67ba/images/favicons/safari-pinned-tab.svg",
+      "page": "https://www.america-today.com/nl-nl",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.america-today.com/on/demandware.static/-/Sites/default/dw39cf755a/logo/at-logo.svg",
+      "page": "https://www.america-today.com/nl-nl",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q97011125",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.america-today.com/nl-nl",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#5BBAD5",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.america-today.com/on/demandware.static/-/Sites/default/dw39cf755a/logo/at-logo.svg",
+    "app": "https://www.america-today.com/on/demandware.static/Sites-AmericaToday-Site/-/default/dw7214bda1/images/favicons/favicon-196x196.png"
+  },
+  "bimi": null
+}

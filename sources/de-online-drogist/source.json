@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.deonlinedrogist.nl/",
+      "page": "https://www.deonlinedrogist.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.eu/09e75247-a07f-4295-90ee-20807707ad66.svg",
+      "domain": "deonlinedrogist.nl",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.deonlinedrogist.nl/",
+    "colours": {
+      "theme": "#1C8193"
+    },
+    "logo": null,
+    "app": "https://www.deonlinedrogist.nl/img/appicons/apple-touch-icon.png?v=26294",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.eu/09e75247-a07f-4295-90ee-20807707ad66.svg"
+}

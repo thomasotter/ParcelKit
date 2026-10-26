@@ -2,11 +2,26 @@
   "fetched": "2026-10-26",
   "files": {
     "site-icon": {
-      "url": "https://assets2.booztcdn.com/assets/images/desktop/favicons/safari-pinned-tab.svg?20261026090731",
+      "url": "https://assets2.booztcdn.com/assets/images/desktop/favicons/safari-pinned-tab.svg?20261026122416",
       "page": "https://www.boozt.com/nl/en",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://nw.booztcdn.com/bimi/Boozt.svg",
+      "domain": "boozt.com",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.boozt.com/nl/en",
+    "colours": {
+      "theme": "#424242",
+      "pinned": "#5BBAD5"
+    },
+    "logo": null,
+    "app": "https://assets2.booztcdn.com/assets/images/desktop/favicons/android-chrome-192x192.png?20261026122416"
+  },
+  "bimi": "https://nw.booztcdn.com/bimi/Boozt.svg"
 }

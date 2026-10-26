@@ -10,8 +10,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Amazon_2024.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://d3frv9g52qce38.cloudfront.net/amazondefault/order_1424920778_logo.svg",
+      "domain": "amazon.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q3884",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.amazon.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://d3frv9g52qce38.cloudfront.net/amazondefault/order_1424920778_logo.svg"
 }

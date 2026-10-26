@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Magalu_-_novo_logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://wx.mlcdn.com.br/shared/magalu/logo-white.svg",
+      "page": "https://www.magazineluiza.com.br/",
+      "rendered": true,
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q6729763",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/GLS_Logo_2021.svg",
       "page": "https://commons.wikimedia.org/wiki/File:GLS_Logo_2021.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://gls-group.com/",
+      "page": "https://gls-group.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/1d5d431a-5398-4e48-a0a6-cf7c2b5ad6e8.svg",
+      "domain": "gls-pakete.de",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q366182",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://gls-group.com/",
+    "colours": {},
+    "logo": "https://gls-group.com/"
+  },
+  "bimi": "https://vmc.digicert.com/1d5d431a-5398-4e48-a0a6-cf7c2b5ad6e8.svg"
 }

@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bershka_logo_2023.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Bershka_logo_2023.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8c5502b5-f284-4649-8bb7-c6a62441184e.svg",
+      "domain": "bershka.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q827258",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bershka.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/8c5502b5-f284-4649-8bb7-c6a62441184e.svg"
 }

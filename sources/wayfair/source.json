@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Wayfair_2024_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Wayfair_2024_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://secure.img1-ag.wfcdn.com/dm/image/69e27b89-b25e-4972-9e94-c97431f6391f/wfpinwheel_bimi_20201106_1035.svg",
+      "domain": "wayfair.ca",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q3540193",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://secure.img1-ag.wfcdn.com/dm/image/69e27b89-b25e-4972-9e94-c97431f6391f/wfpinwheel_bimi_20201106_1035.svg"
 }

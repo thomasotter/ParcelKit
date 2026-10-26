@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/InPost_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:InPost_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://inpost.pl/themes/custom/inpost/logo.svg?v2025-1",
+      "page": "https://inpost.pl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3182097",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://inpost.pl/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://inpost.pl/themes/custom/inpost/logo.svg?v2025-1",
+    "app": "https://inpost.pl/themes/custom/inpost/images/favicon/android-icon-256x256.png"
+  },
+  "bimi": null
 }

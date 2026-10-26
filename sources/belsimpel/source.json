@@ -1,0 +1,26 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://bsimg.nl/assets/img/shared/branding/belsimpel/favicon/favicon.svg",
+      "page": "https://www.belsimpel.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://bsimg.nl/assets/img/responsive/energy_label/energy_label_a.svg",
+      "page": "https://www.belsimpel.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.belsimpel.nl/",
+    "colours": {
+      "theme": "#009DDF"
+    },
+    "logo": "https://bsimg.nl/assets/img/responsive/energy_label/energy_label_a.svg",
+    "app": "https://bsimg.nl/assets/img/shared/branding/belsimpel/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
+}

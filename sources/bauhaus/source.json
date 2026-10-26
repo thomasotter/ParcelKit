@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bauhaus_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bauhaus_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cdn.prod.website-files.com/65fd689f509b529540782242/6602dfbf12a7c2b0a299d687_bauhaus-logo-white.svg",
+      "page": "https://www.bauhaus.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q672043",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bauhaus.nl/",
+    "colours": {},
+    "logo": "https://cdn.prod.website-files.com/65fd689f509b529540782242/6602dfbf12a7c2b0a299d687_bauhaus-logo-white.svg",
+    "app": "https://cdn.prod.website-files.com/65fd689f509b529540782242/661e6e9101dd2f56adc7c1e4_Favicon-256.png"
+  },
+  "bimi": null
+}

@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.westwing.nl/favicon.svg",
+      "page": "https://www.westwing.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://cdn.shopify.com/oxygen-v2/29148/15816/32621/4854927/assets/AppIcon-DeFe51ho.svg",
+      "page": "https://www.westwing.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.westwing.nl/",
+    "colours": {},
+    "logo": "https://cdn.shopify.com/oxygen-v2/29148/15816/32621/4854927/assets/AppIcon-DeFe51ho.svg",
+    "app": "https://www.westwing.nl/favicon-196x196.png"
+  },
+  "bimi": null
+}

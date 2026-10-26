@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Myer_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Myer_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.myer.com.au/mfestatic/images/brand/MyerPremiumWhite.svg",
+      "page": "https://www.myer.com.au/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1110323",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.myer.com.au/",
+    "colours": {},
+    "logo": "https://www.myer.com.au/mfestatic/images/brand/MyerPremiumWhite.svg",
+    "app": "https://www.myer.com.au/apple-touch-icon.png"
+  },
+  "bimi": null
 }

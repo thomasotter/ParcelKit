@@ -1,5 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "bimi": {
+      "url": "https://assets.kogan.com/bimi/kogan_com_ltd.svg",
+      "domain": "kogan.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://assets.kogan.com/bimi/kogan_com_ltd.svg"
 }

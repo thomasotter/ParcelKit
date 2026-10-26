@@ -1,0 +1,25 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bruna_logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bruna_logo.png",
+      "license": "CC BY-SA 3.0",
+      "skipped": "not an SVG"
+    }
+  },
+  "wikidata": "Q3317555",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bruna.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.bruna.nl/client/assets/android-chrome-512x512.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": null
+}

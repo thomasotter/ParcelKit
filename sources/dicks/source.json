@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:HOS-lockup-long-dark_(1).png",
       "license": "CC BY-SA 4.0",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/a5c2d089-43fb-4f62-b58b-c75686f4b827.svg",
+      "domain": "dickssportinggoods.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q106317170",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/a5c2d089-43fb-4f62-b58b-c75686f4b827.svg"
 }

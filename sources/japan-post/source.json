@@ -11,8 +11,20 @@
       "page": "https://www.post.japanpost.jp/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.post.japanpost.jp/assets/css/fonts/svg/yuid.svg",
+      "page": "https://www.post.japanpost.jp/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q907039",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.japanpost.jp/",
+    "colours": {},
+    "logo": "https://www.post.japanpost.jp/assets/css/fonts/svg/yuid.svg",
+    "app": "https://www.post.japanpost.jp/assets/images/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
 }

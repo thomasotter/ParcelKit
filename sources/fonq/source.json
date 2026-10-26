@@ -8,5 +8,12 @@
     }
   },
   "wikidata": "Q22018619",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.fonq.nl/",
+    "colours": {},
+    "logo": null,
+    "app": "https://cdn.etrias.nl/media/cache/apple_icon_144/content/favicons/favicon.jpg"
+  },
+  "bimi": null
 }

@@ -5,8 +5,27 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/B%26Q_company_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:B%26Q_company_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://ccl-prod.cache.ap.digikfplc.com/icons/BQ_icons-services-clickandcollect-ff6600-nobg.svg",
+      "page": "https://www.diy.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://diy.com/static/bimi/diy.svg",
+      "domain": "diy.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q707602",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.diy.com/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://ccl-prod.cache.ap.digikfplc.com/icons/BQ_icons-services-clickandcollect-ff6600-nobg.svg",
+    "app": "https://www.diy.com/apple-touch-icon.png"
+  },
+  "bimi": "https://diy.com/static/bimi/diy.svg"
 }

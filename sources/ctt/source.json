@@ -6,8 +6,25 @@
       "page": "https://commons.wikimedia.org/wiki/File:Logotipo_L_CTT_2015.jpg",
       "license": "CC0",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.ctt.pt/application/themes/images/logo-ctt.svg",
+      "page": "https://www.ctt.pt/particulares/index",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.ctt.pt/application/themes/images/emails/CTT-bimi-logo.svg",
+      "domain": "ctt.pt",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1024518",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ctt.pt/particulares/index",
+    "colours": {},
+    "logo": "https://www.ctt.pt/application/themes/images/logo-ctt.svg",
+    "app": "https://www.ctt.pt/application/themes/images/icons/apple-touch-icon.png"
+  },
+  "bimi": "https://www.ctt.pt/application/themes/images/emails/CTT-bimi-logo.svg"
 }

@@ -11,8 +11,20 @@
       "page": "https://www.screwfix.com/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.screwfix.com/",
+      "page": "https://www.screwfix.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q7439115",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.screwfix.com/",
+    "colours": {},
+    "logo": "https://www.screwfix.com/",
+    "app": "https://www.screwfix.com/fusionx/apple-touch-icon.png"
+  },
+  "bimi": null
 }

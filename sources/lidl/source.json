@@ -18,8 +18,22 @@
       "page": "https://www.lidl.nl/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.lidl.nl/static/assets/afterpay-riverty-nl-603371.svg",
+      "page": "https://www.lidl.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q151954",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.lidl.nl/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://www.lidl.nl/static/assets/afterpay-riverty-nl-603371.svg",
+    "app": "https://www.lidl.nl/cdn/assets/logos/1.0.1/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

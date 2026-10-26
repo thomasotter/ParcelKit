@@ -1,0 +1,36 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Logo-Xenos-Rubin-Red.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo-Xenos-Rubin-Red.png",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-icon": {
+      "url": "https://www.xenos.nl/safari-pinned-tab.svg",
+      "page": "https://www.xenos.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.xenos.nl/area/web/default/assets/images/xenos.svg",
+      "page": "https://www.xenos.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q16547960",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.xenos.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#FFD700",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.xenos.nl/area/web/default/assets/images/xenos.svg",
+    "app": "https://www.xenos.nl/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

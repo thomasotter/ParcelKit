@@ -11,8 +11,20 @@
       "page": "https://www.mercadolivre.com.br/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/efa3050f-5bb9-4e4a-9c17-61cf69a2d47a.svg",
+      "domain": "mercadolivre.com.br",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q950419",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mercadolivre.com.br/",
+    "colours": {},
+    "logo": null,
+    "app": "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.21.22/mercadolibre/180x180.png"
+  },
+  "bimi": "https://vmc.digicert.com/efa3050f-5bb9-4e4a-9c17-61cf69a2d47a.svg"
 }

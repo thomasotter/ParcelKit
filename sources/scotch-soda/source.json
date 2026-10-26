@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Scotch_and_Soda_logo.gif",
+      "page": "https://commons.wikimedia.org/wiki/File:Scotch_and_Soda_logo.gif",
+      "license": "Public domain",
+      "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.scotchandsoda.com/cdn/shop/files/logo.svg?v=1682956039&width=170",
+      "page": "https://www.scotchandsoda.com/nl-nl",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q17141914",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.scotchandsoda.com/nl-nl",
+    "colours": {},
+    "logo": "https://www.scotchandsoda.com/cdn/shop/files/logo.svg?v=1682956039&width=170"
+  },
+  "bimi": null
+}

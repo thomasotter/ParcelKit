@@ -11,8 +11,25 @@
       "page": "https://www.jumbo.com/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.jumbo.com/",
+      "page": "https://www.jumbo.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2262314",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.jumbo.com/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#EEB717",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.jumbo.com/",
+    "app": "https://www.jumbo.com/android-chrome-512x512.png?v=3"
+  },
+  "bimi": null
 }

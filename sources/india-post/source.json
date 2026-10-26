@@ -1,5 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.indiapost.gov.in/",
+      "page": "https://www.indiapost.gov.in/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.indiapost.gov.in/",
+    "colours": {},
+    "logo": "https://www.indiapost.gov.in/"
+  },
+  "bimi": null
 }

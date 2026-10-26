@@ -1,5 +1,23 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://images.ctfassets.net/prxuf37q3ta2/2lWxBs6pT8khlfbcDWdgVs/de38dc499a7014a576bf0d58352169bb/M_S_Money_Logo.svg",
+      "page": "https://www.marksandspencer.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://d1asg2juabwvri.cloudfront.net/bimi_asset_40767fb1875f7d5dfe79e644142e2ed8.svg",
+      "domain": "marksandspencer.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.marksandspencer.com/",
+    "colours": {},
+    "logo": "https://images.ctfassets.net/prxuf37q3ta2/2lWxBs6pT8khlfbcDWdgVs/de38dc499a7014a576bf0d58352169bb/M_S_Money_Logo.svg",
+    "app": "https://www.marksandspencer.com/apple-touch-icon.png"
+  },
+  "bimi": "https://d1asg2juabwvri.cloudfront.net/bimi_asset_40767fb1875f7d5dfe79e644142e2ed8.svg"
 }

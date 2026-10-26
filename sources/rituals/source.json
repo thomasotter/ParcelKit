@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Rituals_Cosmetics_logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.rituals.com/images/svg/rituals-primary-logo.svg",
+      "page": "https://www.rituals.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q62874140",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.rituals.com/",
+    "colours": {},
+    "logo": "https://www.rituals.com/images/svg/rituals-primary-logo.svg",
+    "app": "https://www.rituals.com/apple-touch-icon.png"
+  },
+  "bimi": null
 }

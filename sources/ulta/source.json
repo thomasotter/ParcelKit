@@ -5,8 +5,21 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ulta_Beauty_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.ulta.com/",
+      "page": "https://www.ulta.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q7880076",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ulta.com/",
+    "colours": {
+      "theme": "#E90B5A"
+    },
+    "logo": "https://www.ulta.com/"
+  },
+  "bimi": null
 }

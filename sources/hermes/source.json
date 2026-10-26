@@ -12,8 +12,23 @@
       "page": "https://www.myhermes.de/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.myhermes.de/",
+      "page": "https://www.myhermes.de/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1613532",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.myhermes.de/",
+    "colours": {
+      "theme": "#0091CD",
+      "pinned": "#0091CD"
+    },
+    "logo": "https://www.myhermes.de/",
+    "app": "https://www.myhermes.de/assets/touchicons/apple-touch-icon-152x152-precomposed.png"
+  },
+  "bimi": null
 }

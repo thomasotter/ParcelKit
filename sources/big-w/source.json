@@ -6,8 +6,24 @@
       "page": "https://commons.wikimedia.org/wiki/File:BIG_W_logo.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.bigw.com.au/static/bigw-logo.svg",
+      "page": "https://www.bigw.com.au/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q4906646",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bigw.com.au/",
+    "colours": {
+      "theme": "#FFFFFE",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.bigw.com.au/static/bigw-logo.svg",
+    "app": "https://www.bigw.com.au/static/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

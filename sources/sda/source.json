@@ -8,5 +8,11 @@
     }
   },
   "wikidata": "Q3943518",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sda.it/wps/portal/sdait.home/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

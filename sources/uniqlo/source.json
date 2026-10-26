@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Uniqlo_logo_Japanese.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Uniqlo_logo_Japanese.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8c7e2501-80ca-4c45-9ca5-b5caa4b2b2df.svg",
+      "domain": "uniqlo.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q26070",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/8c7e2501-80ca-4c45-9ca5-b5caa4b2b2df.svg"
 }

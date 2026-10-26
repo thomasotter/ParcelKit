@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Americanas.com_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Americanas.com_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.americanas.com.br/_next/static/media/storeLogoIcon.0f542fa4.svg",
+      "page": "https://www.americanas.com.br/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q3064093",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.americanas.com.br/",
+    "colours": {},
+    "logo": "https://www.americanas.com.br/_next/static/media/storeLogoIcon.0f542fa4.svg"
+  },
+  "bimi": null
 }

@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:CVS_Health_heart.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "bimi": {
+      "url": "https://def0a2r1nm3zw.cloudfront.net/bimi_asset_2f16699df30a069c3d0646c6b5bc0844.svg",
+      "domain": "cvs.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2078880",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null,
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://def0a2r1nm3zw.cloudfront.net/bimi_asset_2f16699df30a069c3d0646c6b5bc0844.svg"
 }

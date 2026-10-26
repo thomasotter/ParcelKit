@@ -12,8 +12,29 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Media_Markt_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Media_Markt_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cms-images.mmst.eu/jq6pdee2ul1f/33Tzg81ndenxjnDZISYBRc/d947f7276b1e173409e6ffeb73950df4/MM_logo_white__1_.svg?q=80",
+      "page": "https://www.mediamarkt.nl/nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/6c25e98e-1ba1-42eb-bbcf-da573ff1d23e.svg",
+      "domain": "mediamarkt.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2381223",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mediamarkt.nl/nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#DF0000",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://cms-images.mmst.eu/jq6pdee2ul1f/33Tzg81ndenxjnDZISYBRc/d947f7276b1e173409e6ffeb73950df4/MM_logo_white__1_.svg?q=80",
+    "app": "https://www.mediamarkt.nl/assets/manifest/splashscreen-Media-512x512.png"
+  },
+  "bimi": "https://vmc.digicert.com/6c25e98e-1ba1-42eb-bbcf-da573ff1d23e.svg"
 }

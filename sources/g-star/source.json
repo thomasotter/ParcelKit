@@ -1,0 +1,38 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/G-Star_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-Star_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.g-star.com/_fes/gstar/favicons/favicon.svg",
+      "page": "https://www.g-star.com/nl_nl",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.g-star.com/nl_nl",
+      "page": "https://www.g-star.com/nl_nl",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.g-star.com/bimi.svg",
+      "domain": "g-star.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "wikidata": "Q1484081",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.g-star.com/nl_nl",
+    "colours": {
+      "pinned": "#303030",
+      "manifestTheme": "#FFFFFF"
+    },
+    "logo": "https://www.g-star.com/nl_nl",
+    "app": "https://www.g-star.com/_fes/gstar/favicons/android-chrome-512x512.png"
+  },
+  "bimi": "https://www.g-star.com/bimi.svg"
+}

@@ -14,5 +14,12 @@
     }
   },
   "wikidata": "Q4565863",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.posten.no/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.posten.no/_/asset/no.posten.website:000001a158fe3080/favicon/apple-touch-icon.png"
+  },
+  "bimi": null
 }

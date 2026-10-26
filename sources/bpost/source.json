@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bpost_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Bpost_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.bpost.be/sites/default/files/2020-03/pos-ico_0.svg",
+      "page": "https://www.bpost.be/nl",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q740553",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.bpost.be/nl",
+    "colours": {},
+    "logo": "https://www.bpost.be/sites/default/files/2020-03/pos-ico_0.svg"
+  },
+  "bimi": null
 }

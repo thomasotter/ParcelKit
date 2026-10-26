@@ -1,5 +1,18 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.megekko.nl/pages/header/v5/assets/images/megekkoLogo2021.svg",
+      "page": "https://www.megekko.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.megekko.nl/",
+    "colours": {},
+    "logo": "https://www.megekko.nl/pages/header/v5/assets/images/megekkoLogo2021.svg",
+    "app": "https://www.megekko.nl/images/appicon/Icon-192.png"
+  },
+  "bimi": null
 }

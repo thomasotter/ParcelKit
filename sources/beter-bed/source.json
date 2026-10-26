@@ -1,0 +1,20 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/BeterBed-logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:BeterBed-logo.svg",
+      "license": "Public domain"
+    }
+  },
+  "wikidata": "Q831076",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.beterbed.nl/",
+    "colours": {
+      "theme": "#333333"
+    },
+    "logo": null
+  },
+  "bimi": null
+}

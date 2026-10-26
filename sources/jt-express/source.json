@@ -8,5 +8,11 @@
     }
   },
   "wikidata": "Q95690344",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.jtexpress.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

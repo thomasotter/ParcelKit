@@ -1,13 +1,32 @@
 {
   "fetched": "2026-10-26",
   "files": {
-    "simple-icons": {
-      "slug": "shopify",
-      "title": "Shopify",
-      "hex": "7AB55C",
-      "source": "https://www.shopify.com/brand-assets",
-      "license": "CC0-1.0 (Simple Icons)"
+    "manual": {
+      "url": "https://shop.app/",
+      "page": "https://shop.app/",
+      "note": "app icon inline on the home page",
+      "license": "brand's own site",
+      "added": "2026-10-26"
+    },
+    "site-logo": {
+      "url": "https://shop.app/",
+      "page": "https://shop.app/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/f8bbc000-ac64-4b20-beb4-5bf034fbaaf7.svg",
+      "domain": "shop.app",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://shop.app/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://shop.app/",
+    "app": "https://shop.app/icon-128.png"
+  },
+  "bimi": "https://vmc.digicert.com/f8bbc000-ac64-4b20-beb4-5bf034fbaaf7.svg"
 }

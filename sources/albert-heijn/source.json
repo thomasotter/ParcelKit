@@ -18,8 +18,30 @@
       "page": "https://www.ah.nl/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.ah.nl/",
+      "page": "https://www.ah.nl/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/8a8d9101-73d4-44fa-b7f4-2aa894f9dc37.svg",
+      "domain": "ah.nl",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1653985",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ah.nl/",
+    "colours": {
+      "theme": "#00ADE6",
+      "pinned": "#00ADE6",
+      "manifestTheme": "#00ADE6",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.ah.nl/",
+    "app": "https://static.ah.nl/ah-static/favicon/android-chrome-512x512.png"
+  },
+  "bimi": "https://vmc.digicert.com/8a8d9101-73d4-44fa-b7f4-2aa894f9dc37.svg"
 }

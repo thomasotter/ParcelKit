@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Karwei_logo_(2017).png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.karwei.nl/",
+      "page": "https://www.karwei.nl/",
+      "rendered": true,
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2097480",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

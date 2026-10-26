@@ -12,8 +12,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.mi.com/nl/",
+      "page": "https://www.mi.com/nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1636958",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.mi.com/nl/",
+    "colours": {
+      "theme": "#FFF",
+      "manifestTheme": "#FFF",
+      "manifestBackground": "#FFF"
+    },
+    "logo": "https://www.mi.com/nl/",
+    "app": "https://i05.appmifile.com/i18n/images/pwa/512x512.png"
+  },
+  "bimi": null
 }

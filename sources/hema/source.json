@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/HEMA_Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:HEMA_Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.hema.nl/",
+      "page": "https://www.hema.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q903805",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hema.nl/",
+    "colours": {},
+    "logo": "https://www.hema.nl/"
+  },
+  "bimi": null
 }

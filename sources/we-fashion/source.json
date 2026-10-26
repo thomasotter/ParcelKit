@@ -5,8 +5,29 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/WE_Fashion_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:WE_Fashion_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.wefashion.com/",
+      "page": "https://www.wefashion.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://wefashion.slgnt.eu/images/WE/Logo/WE_Logo.svg",
+      "domain": "wefashion.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1987861",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.wefashion.com/",
+    "colours": {
+      "theme": "#000",
+      "manifestTheme": "#000",
+      "manifestBackground": "#000"
+    },
+    "logo": "https://www.wefashion.com/",
+    "app": "https://www.wefashion.com/on/demandware.static/Sites-WE-NL-Site/-/default/dw57844b1d/assets/favicons/apple-touch-icon-1024x1024.png"
+  },
+  "bimi": "https://wefashion.slgnt.eu/images/WE/Logo/WE_Logo.svg"
 }

@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Gamma_logo_2010.png",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.gamma.nl/",
+      "page": "https://www.gamma.nl/",
+      "rendered": true,
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2294120",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

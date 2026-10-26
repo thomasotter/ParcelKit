@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Blokker-Logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Blokker-Logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://cdn.nextchapter-ecommerce.com/Public/blokker_nl/Images/logo.svg",
+      "page": "https://www.blokker.nl/nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q4495642",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.blokker.nl/nl/",
+    "colours": {},
+    "logo": "https://cdn.nextchapter-ecommerce.com/Public/blokker_nl/Images/logo.svg"
+  },
+  "bimi": null
 }

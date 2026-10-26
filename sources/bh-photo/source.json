@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/B%26H_Photo_Video_logo_2021.svg",
       "page": "https://commons.wikimedia.org/wiki/File:B%26H_Photo_Video_logo_2021.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/6d5f7ed4-6f08-4fc7-b448-9aa315584785.svg",
+      "domain": "bhphotovideo.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q2919722",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/6d5f7ed4-6f08-4fc7-b448-9aa315584785.svg"
 }

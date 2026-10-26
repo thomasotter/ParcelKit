@@ -6,7 +6,22 @@
       "page": "https://auspost.com.au/business/shipping/parcels/startrack",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://auspost.com.au/content/dam/global/new-svg-icons/AP_horn.svg",
+      "page": "https://auspost.com.au/business/shipping/parcels/startrack",
+      "license": "brand's own site"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://auspost.com.au/business/shipping/parcels/startrack",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#DC1928"
+    },
+    "logo": "https://auspost.com.au/content/dam/global/new-svg-icons/AP_horn.svg",
+    "app": "https://auspost.com.au/etc.clientlibs/auspost-aemaacs-program/clientlibs/clientlib-site/resources/images/favicons/apple-touch-icon.png"
+  },
+  "bimi": null
 }

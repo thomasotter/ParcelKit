@@ -1,5 +1,8 @@
 {
  "dhl": {
   "fg": "#D40511"
+ },
+ "cycloon": {
+  "use": "bimi"
  }
 }

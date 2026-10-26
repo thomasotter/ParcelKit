@@ -1,5 +1,29 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.jbhifi.com.au/",
+      "page": "https://www.jbhifi.com.au/",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/1515b67d-2524-4c60-89bc-6248b42c18c7.svg",
+      "domain": "jbhifi.com.au",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.jbhifi.com.au/",
+    "colours": {
+      "theme": "#FFEC0F",
+      "manifestTheme": "#FFEC0F",
+      "manifestBackground": "#FFEC0F"
+    },
+    "logo": null,
+    "app": "https://cdn.shopify.com/s/files/1/0030/3235/0789/files/favicon.png?v=1614763566&width=512&height=512",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/1515b67d-2524-4c60-89bc-6248b42c18c7.svg"
 }

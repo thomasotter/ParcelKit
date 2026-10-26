@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kruidvat_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Kruidvat_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://media.kruidvat.nl/medias/sys_master/root/hbc/h10/64895657836574/logo-Kruidvat-2026/logo-Kruidvat-2026.svg",
+      "page": "https://www.kruidvat.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2226366",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.kruidvat.nl/",
+    "colours": {
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://media.kruidvat.nl/medias/sys_master/root/hbc/h10/64895657836574/logo-Kruidvat-2026/logo-Kruidvat-2026.svg",
+    "app": "https://www.kruidvat.nl/assets/icons/icon-512x512.png"
+  },
+  "bimi": null
 }

@@ -6,8 +6,24 @@
       "page": "https://commons.wikimedia.org/wiki/File:NZ_Post_logo.png",
       "license": "CC0",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.nzpost.co.nz/themes/custom/nzpost_kahuku/images/logos/nzpost-logo-k.svg",
+      "page": "https://www.nzpost.co.nz/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://nzpost.co.nz/brand/new_zealand_post_limited.svg",
+      "domain": "nzpost.co.nz",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q1144511",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.nzpost.co.nz/",
+    "colours": {},
+    "logo": "https://www.nzpost.co.nz/themes/custom/nzpost_kahuku/images/logos/nzpost-logo-k.svg"
+  },
+  "bimi": "https://nzpost.co.nz/brand/new_zealand_post_limited.svg"
 }

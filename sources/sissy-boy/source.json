@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sissy-Boy_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sissy-Boy_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.sissy-boy.com/",
+      "page": "https://www.sissy-boy.com/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q17125357",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sissy-boy.com/",
+    "colours": {
+      "theme": "#000000",
+      "pinned": "#000000",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.sissy-boy.com/",
+    "app": "https://www.sissy-boy.com/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

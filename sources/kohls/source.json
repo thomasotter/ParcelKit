@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kohl%27s_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Kohl%27s_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://bimi.entrust.net/kohls.com/logo.svg",
+      "domain": "kohls.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q967265",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi.entrust.net/kohls.com/logo.svg"
 }

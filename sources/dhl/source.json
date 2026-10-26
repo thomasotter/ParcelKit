@@ -13,8 +13,25 @@
       "page": "https://commons.wikimedia.org/wiki/File:DHL_Logo.svg",
       "license": "Public domain",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.dhl.com/content/dam/dhl/global/core/images/logos/dhl-logo.svg",
+      "page": "https://www.dhl.com/nl-nl/home.html?locale=true",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.dhl.com/dhl-email-logo/dhl-bimi.svg",
+      "domain": "dhl.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q489815",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.dhl.com/nl-nl/home.html?locale=true",
+    "colours": {},
+    "logo": "https://www.dhl.com/content/dam/dhl/global/core/images/logos/dhl-logo.svg",
+    "app": "https://www.dhl.com/apple-touch-icon.png"
+  },
+  "bimi": "https://www.dhl.com/dhl-email-logo/dhl-bimi.svg"
 }

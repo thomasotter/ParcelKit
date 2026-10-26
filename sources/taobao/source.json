@@ -15,5 +15,12 @@
     }
   },
   "wikidata": "Q2117484",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.taobao.com/",
+    "colours": {},
+    "logo": null,
+    "app": "https://img.alicdn.com/tps/i3/T1OjaVFl4dXXa.JOZB-114-114.png"
+  },
+  "bimi": null
 }

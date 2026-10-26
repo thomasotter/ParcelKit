@@ -11,8 +11,25 @@
       "page": "https://jysk.nl/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://jysk.nl/themes/custom/jysk_bootstrap/icons/static/jysk-logo.svg",
+      "page": "https://jysk.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q138913",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://jysk.nl/",
+    "colours": {
+      "theme": "#243A86",
+      "pinned": "#143C8A",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://jysk.nl/themes/custom/jysk_bootstrap/icons/static/jysk-logo.svg",
+    "app": "https://jysk.nl/themes/custom/jysk_bootstrap/favicon/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

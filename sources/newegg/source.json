@@ -7,7 +7,18 @@
       "hex": "E05E00",
       "source": "https://www.newegg.com",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/5926caeb-8ff1-4f9b-b9a7-21dce73c211f.svg",
+      "domain": "newegg.com",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/5926caeb-8ff1-4f9b-b9a7-21dce73c211f.svg"
 }

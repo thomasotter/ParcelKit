@@ -8,5 +8,11 @@
       "license": "brand's own site"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.boohoo.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

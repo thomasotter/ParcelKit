@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tokopedia.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Tokopedia.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://p16-assets-sg.tokopedia-static.net/tos-alisg-i-cqp9s0kcd0-sg/assets-tokopedia-lite/v2/zeus/production/e5b8438b.svg",
+      "page": "https://www.tokopedia.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q12521890",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.tokopedia.com/",
+    "colours": {
+      "theme": "#00AA5B",
+      "manifestTheme": "#00AA5B",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://p16-assets-sg.tokopedia-static.net/tos-alisg-i-cqp9s0kcd0-sg/assets-tokopedia-lite/v2/zeus/production/e5b8438b.svg",
+    "app": "https://p16-images-comn-sg.tokopedia-static.net/tos-alisg-i-zr7vqa5nfb-sg/assets-tokopedia-lite/prod/icon512.png~tplv-zr7vqa5nfb-image.image"
+  },
+  "bimi": null
 }

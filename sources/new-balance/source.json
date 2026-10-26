@@ -12,8 +12,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/New_Balance_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.newbalance.com/on/demandware.static/-/Library-Sites-NBUS-NBCA/default/dw3de6aa04/images/homepage/footer/logo.svg",
+      "page": "https://www.newbalance.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/62b016f1-4dbe-45af-a86e-ab2469783e5a.svg",
+      "domain": "newbalance.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q742988",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.newbalance.com/",
+    "colours": {},
+    "logo": "https://www.newbalance.com/on/demandware.static/-/Library-Sites-NBUS-NBCA/default/dw3de6aa04/images/homepage/footer/logo.svg"
+  },
+  "bimi": "https://vmc.digicert.com/62b016f1-4dbe-45af-a86e-ab2469783e5a.svg"
 }

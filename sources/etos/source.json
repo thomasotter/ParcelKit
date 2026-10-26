@@ -5,8 +5,24 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Etos_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Etos_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.etos.nl/on/demandware.static/-/Sites-etos-nl-Library/default/dw710d9f6a/Content/Propositions/truck.svg",
+      "page": "https://www.etos.nl/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q2609459",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.etos.nl/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.etos.nl/on/demandware.static/-/Sites-etos-nl-Library/default/dw710d9f6a/Content/Propositions/truck.svg",
+    "app": "https://www.etos.nl/on/demandware.static/Sites-etos-nl-Site/-/default/dwd8643e67/images/favicons/android-icon-192x192.png"
+  },
+  "bimi": null
 }

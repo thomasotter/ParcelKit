@@ -1,5 +1,22 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://cdn.uniuni.com/wp-content/uploads/2023/08/Web-Logo-v2.0.svg",
+      "page": "https://www.uniuni.com/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.uniuni.com/",
+    "colours": {
+      "theme": "#FF8F1C",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://cdn.uniuni.com/wp-content/uploads/2023/08/Web-Logo-v2.0.svg",
+    "app": "https://www.uniuni.com/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/La_Poste_%28Frankreich%29_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:La_Poste_(Frankreich)_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.laposte.fr/ecom/_nuxt/logo-part-horizontal.BtezbiGr.svg",
+      "page": "https://www.laposte.fr/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q373724",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.laposte.fr/",
+    "colours": {},
+    "logo": "https://www.laposte.fr/ecom/_nuxt/logo-part-horizontal.BtezbiGr.svg"
+  },
+  "bimi": null
 }

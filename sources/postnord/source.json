@@ -8,5 +8,14 @@
     }
   },
   "wikidata": "Q3181430",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.postnord.com/",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://www.postnord.com/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

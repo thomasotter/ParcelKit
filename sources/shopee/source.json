@@ -12,8 +12,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Shopee_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/62b8f1c9-951e-45af-be2e-ebb0b4e4503c.svg",
+      "domain": "shopee.com.br",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q54863641",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://shopee.com.br/",
+    "colours": {},
+    "logo": null,
+    "app": "https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/assets/icon_favicon_1_96.1ce0e05fc18a86e5.png"
+  },
+  "bimi": "https://vmc.digicert.com/62b8f1c9-951e-45af-be2e-ebb0b4e4503c.svg"
 }

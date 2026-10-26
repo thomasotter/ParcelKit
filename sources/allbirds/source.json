@@ -5,8 +5,26 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Allbirds_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Allbirds_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.allbirds.com/",
+      "page": "https://www.allbirds.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/faeed248-398e-4fa8-a86d-c03dc037898a.svg",
+      "domain": "allbirds.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q30591057",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.allbirds.com/",
+    "colours": {
+      "theme": "#ECE9E2"
+    },
+    "logo": "https://www.allbirds.com/"
+  },
+  "bimi": "https://vmc.digicert.com/faeed248-398e-4fa8-a86d-c03dc037898a.svg"
 }

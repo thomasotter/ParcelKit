@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-logo": {
+      "url": "https://www.hollandandbarrett.nl/",
+      "page": "https://www.hollandandbarrett.nl/",
+      "rendered": true,
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/1197f85b-e687-4d24-839b-98ae2f58e736.svg",
+      "domain": "hollandandbarrett.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.hollandandbarrett.nl/",
+    "colours": {
+      "theme": "#00594C",
+      "manifestTheme": "#00594C",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": null,
+    "app": "https://dam.hollandandbarrettimages.co.uk/design-system/_raw/6788cf6e-b35c-45b8-abde-1af321f2cda1/icon-512x512.webp",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://vmc.digicert.com/1197f85b-e687-4d24-839b-98ae2f58e736.svg"
+}

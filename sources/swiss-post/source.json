@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Swiss_Post_logo_2023.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Swiss_Post_logo_2023.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://www.post.ch/static/InxmailCloud/System/BIMI/die_schweizerische_post_ag_1230733476.svg",
+      "domain": "post.ch",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q614803",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.ch/de",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://www.post.ch/static/InxmailCloud/System/BIMI/die_schweizerische_post_ag_1230733476.svg"
 }

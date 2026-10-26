@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/ICI_Paris_XL_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:ICI_Paris_XL_logo.svg",
+      "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://media.iciparisxl.nl/medias/ipxl-logo.svg?context=bWFzdGVyfGltYWdlc3wzNjI4fGltYWdlL3N2Zyt4bWx8YURGa0wyZzFaUzg0T0RneE9UUTJORFl3TVRrd0wybHdlR3d0Ykc5bmJ5NXpkbWN8NDgzNjQyYzNkNWI1YTI3MGI4NTkzYTI5ODVhMjgxOTVjYmYxMzEwYTE0NWU3MzEyNTYxZTVhYWYxN2MyN2VmNw",
+      "page": "https://www.iciparisxl.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q769749",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.iciparisxl.nl/",
+    "colours": {
+      "manifestTheme": "#251F21",
+      "manifestBackground": "#FAFAFA"
+    },
+    "logo": "https://media.iciparisxl.nl/medias/ipxl-logo.svg?context=bWFzdGVyfGltYWdlc3wzNjI4fGltYWdlL3N2Zyt4bWx8YURGa0wyZzFaUzg0T0RneE9UUTJORFl3TVRrd0wybHdlR3d0Ykc5bmJ5NXpkbWN8NDgzNjQyYzNkNWI1YTI3MGI4NTkzYTI5ODVhMjgxOTVjYmYxMzEwYTE0NWU3MzEyNTYxZTVhYWYxN2MyN2VmNw",
+    "app": "https://www.iciparisxl.nl/assets/icons/icon-144x144.png"
+  },
+  "bimi": null
+}

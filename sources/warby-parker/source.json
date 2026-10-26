@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Warby_Parker_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Warby_Parker_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://bimi.warbyparker.com/logo.svg",
+      "domain": "warbyparker.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q7968882",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://bimi.warbyparker.com/logo.svg"
 }

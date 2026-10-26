@@ -5,8 +5,22 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Falabella.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Falabella.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltab26a26c876a78bd/6127f3855e232866ad76ba1f/clock37x39_(1).svg?disposition=inline",
+      "page": "https://www.falabella.com/falabella-cl",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q5135229",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.falabella.com/falabella-cl",
+    "colours": {
+      "theme": "#FFFFFF"
+    },
+    "logo": "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltab26a26c876a78bd/6127f3855e232866ad76ba1f/clock37x39_(1).svg?disposition=inline",
+    "app": "https://images.falabella.com/v3/assets/blt7c5c2f2f888a7cc3/bltfac68fec040ae50d/falabella.com@256px.png"
+  },
+  "bimi": null
 }

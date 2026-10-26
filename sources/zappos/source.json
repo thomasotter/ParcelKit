@@ -6,7 +6,24 @@
       "page": "https://www.zappos.com/",
       "rel": "icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://m.media-amazon.com/images/G/01/Zappos/2025/zappos-logo-new/Newstlogonpadding-zappos-2025-crop_.svg",
+      "page": "https://www.zappos.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://bimi.zappos.network/zappos_ip_llc_571281768.svg",
+      "domain": "zappos.com",
+      "license": "brand's own (BIMI)"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.zappos.com/",
+    "colours": {},
+    "logo": "https://m.media-amazon.com/images/G/01/Zappos/2025/zappos-logo-new/Newstlogonpadding-zappos-2025-crop_.svg",
+    "app": "https://m.media-amazon.com/images/G/01/zappos/ui/apple-touch-icon._CB1752870887_.png"
+  },
+  "bimi": "https://bimi.zappos.network/zappos_ip_llc_571281768.svg"
 }

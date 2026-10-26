@@ -5,8 +5,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Massimo_Dutti_logo_2024.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Massimo_Dutti_logo_2024.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/10ec0783-9dfb-4cac-ab20-f94ffe4fab44.svg",
+      "domain": "massimodutti.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q788231",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.massimodutti.com/",
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.com/10ec0783-9dfb-4cac-ab20-f94ffe4fab44.svg"
 }

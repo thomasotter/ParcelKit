@@ -5,8 +5,33 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Logo_Corte_Ingl%C3%A9s.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_Corte_Ingl%C3%A9s.svg",
       "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://cdn.grupoelcorteingles.es/statics-front/front-msh3-eci-es-cloud/assets//stylesheets/favicons/vuestore/favicon.svg?_MjY6MTAtMDI6MjE6MDc",
+      "page": "https://www.elcorteingles.es/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://cdn.grupoelcorteingles.es/statics-front/front-msh3-eci-es-cloud/assets//stylesheets/images/vuestore/_el_corte_ingles.svg",
+      "page": "https://www.elcorteingles.es/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/b4b99140-e09e-49e2-a25d-09b5e1fb7838.svg",
+      "domain": "elcorteingles.es",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q623133",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.elcorteingles.es/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#000000"
+    },
+    "logo": "https://cdn.grupoelcorteingles.es/statics-front/front-msh3-eci-es-cloud/assets//stylesheets/images/vuestore/_el_corte_ingles.svg"
+  },
+  "bimi": "https://vmc.digicert.com/b4b99140-e09e-49e2-a25d-09b5e1fb7838.svg"
 }

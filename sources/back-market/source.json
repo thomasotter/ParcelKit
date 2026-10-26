@@ -1,5 +1,23 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://front-office.statics.backmarket.com/f7ffc4d4072f74bc2f6533180230099ff770dc66/img/header/Logo.svg",
+      "page": "https://www.backmarket.com/en-us",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.com/c479bd1a-0532-4cb6-88d3-0b17cde6b042.svg",
+      "domain": "backmarket.com",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.backmarket.com/en-us",
+    "colours": {},
+    "logo": "https://front-office.statics.backmarket.com/f7ffc4d4072f74bc2f6533180230099ff770dc66/img/header/Logo.svg",
+    "app": "https://www.backmarket.com/apple-touch-icon.png"
+  },
+  "bimi": "https://vmc.digicert.com/c479bd1a-0532-4cb6-88d3-0b17cde6b042.svg"
 }

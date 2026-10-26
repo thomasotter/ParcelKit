@@ -6,8 +6,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:La_Redoute_logo.png",
       "license": "CC BY-SA 4.0",
       "skipped": "not an SVG"
+    },
+    "site-logo": {
+      "url": "https://www.laredoute.fr/",
+      "page": "https://www.laredoute.fr/",
+      "rendered": true,
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1540740",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

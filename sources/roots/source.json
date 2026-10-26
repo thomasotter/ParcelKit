@@ -7,7 +7,18 @@
       "hex": "525DDC",
       "source": "https://roots.io/about/brand/",
       "license": "CC0-1.0 (Simple Icons)"
+    },
+    "site-logo": {
+      "url": "https://www.roots.com/on/demandware.static/Sites-RootsUS-Site/-/default/dw7fb061c0/images/roots_logo.svg",
+      "page": "https://www.roots.com/us/en/homepage?int=true",
+      "license": "brand's own site"
     }
   },
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.roots.com/us/en/homepage?int=true",
+    "colours": {},
+    "logo": "https://www.roots.com/on/demandware.static/Sites-RootsUS-Site/-/default/dw7fb061c0/images/roots_logo.svg"
+  },
+  "bimi": null
 }

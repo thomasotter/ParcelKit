@@ -5,8 +5,31 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Asos.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Asos.svg",
       "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.asos.com/safari-pinned-tab.svg",
+      "page": "https://www.asos.com/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://assets.asosservices.com/bimi/v2/asosw.svg",
+      "domain": "asos.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q211951",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.asos.com/",
+    "colours": {
+      "theme": "#2D2D2D",
+      "pinned": "#2D2D2D",
+      "manifestTheme": "#0E0F0F",
+      "manifestBackground": "#0E0F0F"
+    },
+    "logo": null,
+    "app": "https://www.asos.com/android-chrome-512x512.png"
+  },
+  "bimi": "https://assets.asosservices.com/bimi/v2/asosw.svg"
 }

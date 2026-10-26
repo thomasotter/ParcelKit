@@ -12,8 +12,25 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ikea_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Ikea_logo.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.ikea.com/global/assets/logos/brand/ikea.svg",
+      "page": "https://www.ikea.com/",
+      "license": "brand's own site"
+    },
+    "bimi": {
+      "url": "https://www.ikea.com/ext/bimi/logo.svg",
+      "domain": "ikea.com",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q54078",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.ikea.com/",
+    "colours": {},
+    "logo": "https://www.ikea.com/global/assets/logos/brand/ikea.svg",
+    "app": "https://www.ikea.com/apple-touch-icon.png"
+  },
+  "bimi": "https://www.ikea.com/ext/bimi/logo.svg"
 }

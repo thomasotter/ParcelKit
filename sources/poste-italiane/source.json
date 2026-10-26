@@ -5,8 +5,21 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Insegna_Poste_Italiane.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Insegna_Poste_Italiane.svg",
       "license": "Public domain"
+    },
+    "manual": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Logo_semplice_Poste_Italiane.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_semplice_Poste_Italiane.svg",
+      "license": "Public domain",
+      "added": "2026-10-26"
     }
   },
   "wikidata": "Q495026",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.poste.it/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.poste.it/assets-custom/favicons/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

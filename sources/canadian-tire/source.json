@@ -12,8 +12,22 @@
       "page": "https://www.canadiantire.ca/en.html",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://media-www.canadiantire.ca/logo/ct-brandmark-standard-primary-rgw-pos-hex-5f6ce5ad-aadc-44da-9d55-a06d4c6273bb.svg",
+      "page": "https://www.canadiantire.ca/en.html",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1032400",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.canadiantire.ca/en.html",
+    "colours": {
+      "pinned": "#5BBAD5"
+    },
+    "logo": "https://media-www.canadiantire.ca/logo/ct-brandmark-standard-primary-rgw-pos-hex-5f6ce5ad-aadc-44da-9d55-a06d4c6273bb.svg",
+    "app": "https://www.canadiantire.ca/etc.clientlibs/ctcweb-ctr/clientlibs/clientlib-base/resources/favicons/apple-touch-512x512.png"
+  },
+  "bimi": null
 }

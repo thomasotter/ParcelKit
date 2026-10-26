@@ -15,5 +15,11 @@
     }
   },
   "wikidata": "Q1353939",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": null
 }

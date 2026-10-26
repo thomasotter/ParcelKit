@@ -11,8 +11,25 @@
       "page": "https://www.johnlewis.com/",
       "rel": "mask-icon",
       "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.johnlewis.com/header-ui-assets/static/images/john-lewis-partners-f6c40704.svg",
+      "page": "https://www.johnlewis.com/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q1918981",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.johnlewis.com/",
+    "colours": {
+      "theme": "#FFFFFF",
+      "pinned": "#000000",
+      "manifestTheme": "#FFF",
+      "manifestBackground": "#FFF"
+    },
+    "logo": "https://www.johnlewis.com/header-ui-assets/static/images/john-lewis-partners-f6c40704.svg",
+    "app": "https://www.johnlewis.com/static/assets/favicon/android-chrome-512x512.png"
+  },
+  "bimi": null
 }

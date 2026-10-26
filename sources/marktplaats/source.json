@@ -1,5 +1,20 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://www.hzcdn.io/bff/static/vendor/hz-web-ui/mp/assets/brand-logo--nlnl.87cc7b14.svg",
+      "page": "https://www.marktplaats.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.marktplaats.nl/",
+    "colours": {
+      "theme": "#EDA566"
+    },
+    "logo": "https://www.hzcdn.io/bff/static/vendor/hz-web-ui/mp/assets/brand-logo--nlnl.87cc7b14.svg",
+    "app": "https://www.hzcdn.io/bff/static/vendor/hz-web-ui/mp/favicons/favicon-192x192.d48b5e19.png"
+  },
+  "bimi": null
 }

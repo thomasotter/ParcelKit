@@ -1,5 +1,17 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "site-logo": {
+      "url": "https://gcp-na-images.contentstack.com/v3/assets/blt339516d00dd80f86/bltff04e77df4051583/673c923f0345b0417d3856c0/liverpool-logo-header-mobile.svg?branch=pro&format=avif&quality=80",
+      "page": "https://www.liverpool.com.mx/tienda/home",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.liverpool.com.mx/tienda/home",
+    "colours": {},
+    "logo": "https://gcp-na-images.contentstack.com/v3/assets/blt339516d00dd80f86/bltff04e77df4051583/673c923f0345b0417d3856c0/liverpool-logo-header-mobile.svg?branch=pro&format=avif&quality=80"
+  },
+  "bimi": null
 }

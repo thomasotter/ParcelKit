@@ -5,8 +5,20 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tchibo_Logo_Kachel_Ohne_Schutzzone_2017.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Tchibo_Logo_Kachel_Ohne_Schutzzone_2017.svg",
       "license": "Public domain"
+    },
+    "site-logo": {
+      "url": "https://www.tchibo.de/static/footer/mc_logo_2025.svg",
+      "page": "https://www.tchibo.de/",
+      "license": "brand's own site"
     }
   },
   "wikidata": "Q564213",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.tchibo.de/",
+    "colours": {},
+    "logo": "https://www.tchibo.de/static/footer/mc_logo_2025.svg",
+    "app": "https://www.tchibo.de/static/apple-touch-icon.png"
+  },
+  "bimi": null
 }

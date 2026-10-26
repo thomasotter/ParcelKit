@@ -12,8 +12,19 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Argos_logo.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Argos_logo.svg",
       "license": "Public domain"
+    },
+    "bimi": {
+      "url": "https://vmc.digicert.eu/92a36167-e817-4f52-aa01-03a699f45524.svg",
+      "domain": "argos.co.uk",
+      "license": "brand's own (BIMI)"
     }
   },
   "wikidata": "Q4789707",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": null,
+    "colours": {},
+    "logo": null
+  },
+  "bimi": "https://vmc.digicert.eu/92a36167-e817-4f52-aa01-03a699f45524.svg"
 }

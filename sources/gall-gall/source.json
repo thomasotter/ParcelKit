@@ -1,0 +1,35 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "wikidata-logo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gall_logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gall_logo.svg",
+      "license": "Public domain"
+    },
+    "site-icon": {
+      "url": "https://www.gall.nl/on/demandware.static/Sites-gall-nl-Site/-/nl_NL/v1793022048403/images/favicons/main/icon.svg",
+      "page": "https://www.gall.nl/",
+      "rel": "icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.gall.nl/on/demandware.static/Sites-gall-nl-Site/-/default/dwbe27e098/images/icons/logo-default.svg",
+      "page": "https://www.gall.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "wikidata": "Q13639185",
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.gall.nl/",
+    "colours": {
+      "theme": "#FFF",
+      "pinned": "#393537",
+      "manifestTheme": "#393537",
+      "manifestBackground": "#FBFAED"
+    },
+    "logo": "https://www.gall.nl/on/demandware.static/Sites-gall-nl-Site/-/default/dwbe27e098/images/icons/logo-default.svg",
+    "app": "https://www.gall.nl/dw/image/v2/BCLJ_PRD/on/demandware.static/Sites-gall-nl-Site/-/default/dw3ebe26d6/images/favicons/main/icon.png?sw=192&sfrm=png"
+  },
+  "bimi": null
+}

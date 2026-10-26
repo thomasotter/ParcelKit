@@ -15,5 +15,14 @@
     }
   },
   "wikidata": "Q1046951",
-  "siteTried": "2026-10-26"
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.target.com/",
+    "colours": {
+      "theme": "#CC0000"
+    },
+    "logo": null,
+    "app": "https://assets.targetimg1.com/static/images/apple-touch-icon-precomposed.png"
+  },
+  "bimi": null
 }

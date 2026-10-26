@@ -1,0 +1,29 @@
+{
+  "fetched": "2026-10-26",
+  "files": {
+    "site-icon": {
+      "url": "https://www.sacha.nl/safari-pinned-tab.svg",
+      "page": "https://www.sacha.nl/",
+      "rel": "mask-icon",
+      "license": "brand's own site"
+    },
+    "site-logo": {
+      "url": "https://www.sacha.nl/",
+      "page": "https://www.sacha.nl/",
+      "license": "brand's own site"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.sacha.nl/",
+    "colours": {
+      "theme": "#000000",
+      "pinned": "#000000",
+      "manifestTheme": "#FFFFFF",
+      "manifestBackground": "#FFFFFF"
+    },
+    "logo": "https://www.sacha.nl/",
+    "app": "https://www.sacha.nl/android-chrome-512x512.png"
+  },
+  "bimi": null
+}

@@ -1,5 +1,19 @@
 {
   "fetched": "2026-10-26",
-  "files": {},
-  "siteTried": "2026-10-26"
+  "files": {
+    "bimi": {
+      "url": "https://assets.post.at/-/media/Dokumente/De/Logos/BIMI_Postlogo_2026.svg",
+      "domain": "post.at",
+      "license": "brand's own (BIMI)"
+    }
+  },
+  "site": {
+    "tried": "2026-10-26",
+    "page": "https://www.post.at/",
+    "colours": {},
+    "logo": null,
+    "app": "https://www.post.at/static/favicon-196x196.png",
+    "rendered": "2026-10-26"
+  },
+  "bimi": "https://assets.post.at/-/media/Dokumente/De/Logos/BIMI_Postlogo_2026.svg"
 }
