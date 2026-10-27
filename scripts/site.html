@@ -105,14 +105,14 @@ dd a, .link { color: var(--accent); text-decoration: underline; text-underline-o
     <h2 id="use-h">Use it in an app</h2>
     <p class="note">The same data and tiles ship for the web, iOS and Android: recognise who sent a mail, find tracking numbers in it, link to the carrier's tracking page, and show the tile, the symbol for small sizes, or the mono mark to tint.</p>
     <div class="cols">
-      <div class="card"><h3>Web</h3><pre>npm install github:thomasotter/parcelkit
+      <div class="card"><h3>Web</h3><pre>npm install github:thomasotter/ParcelKit
 
 import { fromEmail, findTracking, trackingUrl, file } from 'parcelkit'
 const brand = fromEmail('PostNL &lt;noreply@mail.postnl.nl&gt;')
 const [hit] = findTracking(mailText)
 trackingUrl(hit.brand, hit.code, { postcode })
 file(brand, 'symbol') // 'symbols/postnl.svg'</pre></div>
-      <div class="card"><h3>iOS and macOS</h3><pre>// Swift Package: github.com/thomasotter/parcelkit
+      <div class="card"><h3>iOS and macOS</h3><pre>// Swift Package: github.com/thomasotter/ParcelKit
 import ParcelKit
 let brand = ParcelKit.brand(forEmail: sender)
 let hits = ParcelKit.trackingNumbers(in: body)

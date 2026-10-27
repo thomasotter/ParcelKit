@@ -20,7 +20,7 @@ ParcelKit is shipping data for apps that handle parcel mail. It knows 705 carrie
 ### Web
 
 ```sh
-npm install github:thomasotter/parcelkit
+npm install github:thomasotter/ParcelKit
 ```
 
 ```js
@@ -36,7 +36,7 @@ The SVGs are in the package at `parcelkit/marks/<id>.svg`, `parcelkit/symbols/<i
 
 ### iOS and macOS
 
-Add the Swift package `https://github.com/thomasotter/parcelkit`, then:
+Add the Swift package `https://github.com/thomasotter/ParcelKit`, then:
 
 ```swift
 import ParcelKit
