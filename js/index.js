@@ -1,4 +1,4 @@
-// parcelkit for JavaScript: carriers, shops and shipping platforms, how to recognise them in a
+// ParcelKit for JavaScript: carriers, shops and shipping platforms, how to recognise them in a
 // mail and how to follow a parcel. Types are in index.d.ts.
 import brands from './brands.js'
 
