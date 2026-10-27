@@ -68,13 +68,13 @@ const server = http.createServer(async (req, res) => {
 
 for (const port of PORTS) {
   const ok = await new Promise(r => server.once('error', () => r(false)).listen(port, '127.0.0.1', () => r(true)))
-  if (ok) { console.log(`parcelkit: http://127.0.0.1:${port}`); break }
+  if (ok) { console.log(`ParcelKit: http://127.0.0.1:${port}`); break }
   if (port === PORTS.at(-1)) { console.error('Ports 3000–3003 are all taken.'); process.exit(1) }
 }
 
 const PAGE = `<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>parcelkit</title>
+<title>ParcelKit</title>
 <style>
 :root { --bg:#fff; --ink:#18181b; --dim:#71717a; --line:#e4e4e7; --soft:#f4f4f5; --ok:#16a34a; --bad:#dc2626; --flag:#a16207; color-scheme:light }
 @media (prefers-color-scheme: dark) { :root { --bg:#0c0c0d; --ink:#f4f4f5; --dim:#a1a1aa; --line:#2a2a2e; --soft:#1a1a1d; --ok:#4ade80; --bad:#f87171; --flag:#facc15; color-scheme:dark } }
@@ -129,7 +129,7 @@ input[type=color] { width:28px; height:28px; padding:0; border:1px solid var(--l
 @media (max-width:600px) { header { padding:16px } main { padding:8px 16px 32px; grid-template-columns:repeat(auto-fill, minmax(88px, 1fr)) } #q { width:100% } }
 </style>
 <header>
-  <h1>parcelkit</h1>
+  <h1>ParcelKit</h1>
   <input id="q" class="field" type="search" placeholder="Search" aria-label="Search">
   <div class="seg" role="group" aria-label="Kind">
     <button data-kind="" aria-pressed="true">All</button><button data-kind="carrier" aria-pressed="false">Carriers</button><button data-kind="shop" aria-pressed="false">Shops</button><button data-kind="platform" aria-pressed="false">Platforms</button>

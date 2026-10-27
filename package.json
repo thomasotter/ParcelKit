@@ -10,7 +10,8 @@
     "package": "node scripts/package.mjs",
     "site": "node scripts/site.mjs",
     "changelog": "node scripts/changelog.mjs",
-    "test": "node --test scripts/*.test.mjs && swift test"
+    "test": "node --test scripts/*.test.mjs && swift test",
+    "banner": "node scripts/banner.mjs"
   },
   "author": "",
   "license": "ISC",

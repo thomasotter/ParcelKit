@@ -1,4 +1,4 @@
-# parcelkit
+# ParcelKit
 
 Carriers, shops and shipping platforms for apps that handle parcel mail (Spoke's inbox first): a square tile per brand, its colours, how to recognise it in a mail, and how to follow a parcel. `README.md` says what's where, `DESIGN.md` has the tile rules and why. Read both before changing the engine.
 
